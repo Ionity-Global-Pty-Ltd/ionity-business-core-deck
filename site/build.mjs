@@ -262,6 +262,17 @@ if (fs.existsSync(docsDir)) {
   console.log(`[build] ${n} PDF/DOCX documents copied from docs/`);
 }
 
+/* ------------------------------ ORIGINAL source documents (as supplied) → dist/originals/ */
+const origDir = path.join(ROOT, "originals");
+if (fs.existsSync(origDir)) {
+  fs.mkdirSync(path.join(DIST, "originals"), { recursive: true });
+  let n = 0;
+  for (const f of fs.readdirSync(origDir)) {
+    if (/\.(pdf|docx)$/i.test(f)) { fs.copyFileSync(path.join(origDir, f), path.join(DIST, "originals", f)); n++; }
+  }
+  console.log(`[build] ${n} original documents copied from originals/`);
+}
+
 /* --------------------------------------------------------------- check */
 const need = ["index.html", "CNAME", "llms.txt", "llms-full.txt", "business_corpus.json", "sitemap.xml", "robots.txt", ".well-known/ionity-node.json", ...DOCS.map((d) => d.file),
   ...DOCS.map((d) => d.file.replace(/\.md$/, ".pdf")), ...DOCS.map((d) => d.file.replace(/\.md$/, ".docx"))];
