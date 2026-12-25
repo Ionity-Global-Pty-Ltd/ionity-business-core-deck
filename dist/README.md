@@ -61,7 +61,15 @@ node site/build.mjs --check  # rebuild dist/ and validate
 | Type | Name | Content | Proxy |
 |---|---|---|---|
 | CNAME | `deck` | `ionity-global-pty-ltd.github.io` | Proxied |
-| TXT | `_github-pages-challenge-ionity-global-pty-ltd.deck` | *(GitHub verification value)* | DNS only |
+| TXT | `_github-pages-challenge-...` | *(value GitHub shows in Settings → Pages → Custom domain)* | DNS only |
+
+### Live status & one-time activation
+
+- **Live now:** GitHub Pages default URL — `https://ionity-global-pty-ltd.github.io/ionity-business-core-deck/` (Actions `deploy-pages.yml` succeeds on push to `main`).
+- **DNS configured:** `deck.ionity.co.za` CNAME → `ionity-global-pty-ltd.github.io` (proxied).
+- **One-time — verify the custom domain:** GitHub → repo → *Settings → Pages → Custom domain*: add the TXT record GitHub shows in Cloudflare, click *Verify*, save `deck.ionity.co.za`. (Until then GitHub returns 404 for the custom domain; the github.io URL works.)
+- **One-time — publish the GitHub Wiki:** open the repo's *Wiki* tab → *Create the first page* → save; then push `wiki/*.md` to the `.wiki.git` remote (see `wiki/Hosting-and-DNS.md`).
+- **One-time — deploy the index worker:** run `npx wrangler deploy` in `Ionity-Global/ionity-public-rag-index` (main already carries BUSINESS CORE) with a Workers Scripts: Edit token → `/api/nodes`, `/api/rag?q=business+core` (`bc:digest`) and `/wiki/business-core` go live.
 
 ---
 
