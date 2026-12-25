@@ -46,13 +46,21 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Checkout (for post-deploy sync)
+        uses: actions/checkout@v4
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
 
-      - name: Record node manifest + purge Cloudflare cache (optional)
+      - name: Setup Node (post-deploy sync)
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Node status + optional Cloudflare cache purge
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
           CF_PURGE_EVERY_DEPLOY: "1"
-        run: node scripts/sync-index.mjs --purge
+        run: node scripts/sync-index.mjs --purge --soft || true
