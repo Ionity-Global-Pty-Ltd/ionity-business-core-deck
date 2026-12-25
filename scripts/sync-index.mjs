@@ -15,6 +15,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import https from "node:https";
+import { execFileSync } from "node:child_process";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -23,18 +25,49 @@ const args = new Set(process.argv.slice(2));
 const ZONE_ID = process.env.CF_ZONE_ID || "d1c9e85783d714e3e3d5ebac4a558042";
 const TOKEN = process.env.CF_API_TOKEN || process.env.CLOUDFLARE_API_TOKEN || "";
 
+function nodeGet(url, timeoutMs = 15000, redirects = 4) {
+  return new Promise((resolve) => {
+    const req = https.get(url, { headers: { "user-agent": "ionity-business-core-sync/1.0" }, timeout: timeoutMs }, (res) => {
+      if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && redirects > 0) {
+        res.resume();
+        return resolve(nodeGet(new URL(res.headers.location, url).href, timeoutMs, redirects - 1));
+      }
+      let text = ""; res.setEncoding("utf8");
+      res.on("data", (c) => { text += c; });
+      res.on("end", () => resolve({ ok: res.statusCode >= 200 && res.statusCode < 300, status: res.statusCode, text }));
+    });
+    req.on("timeout", () => { req.destroy(new Error("timeout")); });
+    req.on("error", (e) => resolve({ ok: false, status: 0, text: String(e.message || e) }));
+  });
+}
+
 async function get(url, timeoutMs = 15000) {
+  // Node fetch first; fall back to node:https, then to PowerShell (Windows) where Node TLS egress is blocked.
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
     const r = await fetch(url, { signal: ctrl.signal, headers: { "user-agent": "ionity-business-core-sync/1.0" } });
     const text = await r.text();
     return { ok: r.ok, status: r.status, text };
-  } catch (e) {
-    return { ok: false, status: 0, text: String(e.message || e) };
+  } catch {
+    /* fall through */
   } finally {
     clearTimeout(t);
   }
+  const viaHttps = await nodeGet(url, timeoutMs);
+  if (viaHttps.status > 0) return viaHttps;
+  if (process.platform === "win32") {
+    try {
+      const ps = `try { $r = Invoke-WebRequest -Uri '${url.replace(/'/g, "''")}' -UseBasicParsing -TimeoutSec ${Math.round(timeoutMs / 1000)}; [Console]::Out.Write([int]$r.StatusCode + "\`n" + $r.Content) } catch { [Console]::Out.Write(("0\`n" + $_.Exception.Message)) }`;
+      const out = execFileSync("powershell", ["-NoProfile", "-Command", ps], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024, timeout: timeoutMs + 5000 });
+      const nl = out.indexOf("\n");
+      const status = Number(out.slice(0, nl).trim()) || 0;
+      return { ok: status >= 200 && status < 400, status, text: out.slice(nl + 1) };
+    } catch (e) {
+      return { ok: false, status: 0, text: String(e.message || e) };
+    }
+  }
+  return viaHttps;
 }
 
 const status = { node: manifest.node_id, label: manifest.label, url: manifest.url, parent: manifest.parent };
