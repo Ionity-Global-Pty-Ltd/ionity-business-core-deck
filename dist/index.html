@@ -85,7 +85,7 @@ a:hover{color:#7fe6ff}
 header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,25,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .top-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;min-width:0}
-.brand img{height:46px;width:auto;border-radius:10px;background:#fff;padding:4px 8px;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.brand img{height:40px;width:auto;display:block}
 .brand b{display:block;font-size:13px;letter-spacing:.22em;text-transform:uppercase;line-height:1.15}
 .brand small{display:block;font:600 9.5px/1.2 var(--mono);letter-spacing:.2em;color:var(--ion-cyan);text-transform:uppercase;margin-top:3px}
 nav.top-nav{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
@@ -188,7 +188,7 @@ footer .logo-row img{height:40px;background:#fff;border-radius:9px;padding:3px 7
 @media (max-width:640px){
   .cards{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr}
-  .brand img{height:38px}
+  .brand img{height:34px}
   nav.top-nav{display:none}
   .hero{padding-top:30px}
 }
@@ -198,7 +198,7 @@ footer .logo-row img{height:40px;background:#fff;border-radius:9px;padding:3px 7
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#top" aria-label="Ionity Global — Business Core">
-      <img src="./assets/logos/ionity-global-logo-primary.png" alt="Ionity Global logo" />
+      <img class="logo-white" src="./assets/logos/ionity-global-logo-white.png" alt="Ionity Global logo" />
       <span><b>IONITY GLOBAL</b><small>Business Core · Cloud &amp; AI</small></span>
     </a>
     <nav class="top-nav" aria-label="Primary">
