@@ -99,4 +99,9 @@
 - 7. AI & machine-readable discovery
 - 8. Governance & licence
 - 9. Operating runbook
+- 11. Live status & one-time activation steps
+- 11.1 What is live now
+- 11.2 One-time steps (GitHub UI)
+- 11.3 One-time step (Cloudflare Worker deploy for the index)
+- 11.4 Verify
 - 10. Link map

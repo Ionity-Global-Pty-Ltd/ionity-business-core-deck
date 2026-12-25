@@ -1053,6 +1053,49 @@ The BUSINESS CORE node is registered in the Ionity ecosystem index (`https://ind
 
 ---
 
+## 11. Live status & one-time activation steps
+
+### 11.1 What is live now
+
+| Layer | Status |
+|---|---|
+| GitHub repo `Ionity-Global-Pty-Ltd/ionity-business-core-deck` | **LIVE** — `main` pushed; GitHub Actions `Deploy BUSINESS CORE to GitHub Pages` succeeds |
+| GitHub Pages default URL | **LIVE** — `https://ionity-global-pty-ltd.github.io/ionity-business-core-deck/` (200; all files including `llms.txt`, `business_corpus.json`, `.md` documents, `/wiki/`, `/assets/`) |
+| Cloudflare DNS | **CONFIGURED** — `deck.ionity.co.za` **CNAME → `ionity-global-pty-ltd.github.io`** (proxied) in zone `ionity.co.za` |
+| Index repository | **COMMITTED** — `Ionity-Global/ionity-public-rag-index` `main` carries the BUSINESS CORE node (corpus v1.8.0, `/api/nodes`, `/api/business-core`, RAG `bc:digest`, orb node, `wiki/business-core.html`, `llms.txt` section) |
+
+### 11.2 One-time steps (GitHub UI)
+
+1. **Verify the custom domain (one-time).** Open *GitHub → repo → Settings → Pages → Custom domain*: GitHub shows a TXT record name/value for `deck.ionity.co.za`. Add it in Cloudflare DNS (TXT, DNS only, e.g. `_github-pages-challenge-ionity-global-pty-ltd.deck` → the value shown), click *Verify*, then enter `deck.ionity.co.za` as the custom domain and save. The `CNAME` file is already in the repo; *Enforce HTTPS* is on. Until this is done, GitHub Pages returns 404 for the custom domain while the default `github.io` URL works.
+2. **Publish the GitHub Wiki (one-time).** Open the repo's **Wiki** tab → *Create the first page* → save. Then publish the prepared pages:
+   ```bash
+   git clone https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck.wiki.git
+   cp wiki/*.md ionity-business-core-deck.wiki/
+   cd ionity-business-core-deck.wiki && git add . && git commit -m "wiki: BUSINESS CORE" && git push
+   ```
+
+### 11.3 One-time step (Cloudflare Worker deploy for the index)
+
+The live `index.ionity.co.za` runs an older deployed build (`v1.7.0`, no `/api/nodes`, no `/wiki/*`). Deploy the updated index worker from the `ionity-public-rag-index` repo (needs a Cloudflare API token with **Workers Scripts: Edit**):
+
+```bash
+cd ionity-public-rag-index          # main @ business-core commit
+npx wrangler deploy                  # ionity-public-rag-index worker (index.ionity.co.za)
+```
+
+After that deploy: `GET https://index.ionity.co.za/api/nodes` returns the **BUSINESS CORE** node, `/api/rag?q=business+core` returns `bc:digest`, and `https://index.ionity.co.za/wiki/business-core` serves the index wiki page.
+
+### 11.4 Verify
+
+```bash
+curl -sI https://ionity-global-pty-ltd.github.io/ionity-business-core-deck/ | head -1   # 200
+curl -sI https://deck.ionity.co.za | head -1                                               # 200 after §11.2.1
+curl -s https://index.ionity.co.za/api/nodes | head                                       # after §11.3
+node scripts/sync-index.mjs                                                                # status summary
+```
+
+---
+
 ## 10. Link map
 
 | Resource | URL |
