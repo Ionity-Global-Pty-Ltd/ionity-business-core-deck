@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>IONITY GLOBAL — BUSINESS CORE · Cloud &amp; AI Implementation</title>
+<meta name="description" content="Ionity Global (Pty) Ltd — BUSINESS CORE node of the Ionity ecosystem: business overview, Cloud &amp; AI implementation blueprint and GitHub delivery &amp; hosting. Native-AI, Edge IoT, Cloud. Centurion, South Africa." />
+<meta name="author" content="Johan Wilhelm van Antwerp — Ionity Global (Pty) Ltd" />
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+<meta name="theme-color" content="#0a1628" />
+<link rel="canonical" href="https://deck.ionity.co.za/" />
+<link rel="icon" type="image/svg+xml" href="/assets/logos/ionity-global-logo-primary.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Ionity Global — BUSINESS CORE" />
+<meta property="og:title" content="IONITY GLOBAL — BUSINESS CORE · Cloud &amp; AI Implementation" />
+<meta property="og:description" content="The business core of Ionity Global (Pty) Ltd — who we are, what we do, and how Cloud &amp; AI implementation is delivered. Node BUSINESS CORE → index.ionity.co.za" />
+<meta property="og:url" content="https://deck.ionity.co.za/" />
+<meta property="og:image" content="https://deck.ionity.co.za/assets/logos/ionity-brand-hero.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="IONITY GLOBAL — BUSINESS CORE" />
+<meta name="twitter:description" content="Cloud &amp; AI implementation, Native-AI, Edge IoT — Ionity Global (Pty) Ltd, Centurion, South Africa." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.ionity.co.za/#organization",
+      "name": "Ionity Global (Pty) Ltd",
+      "alternateName": ["Ionity Global", "Ionity", "Antwerp Designs", "AEDi"],
+      "url": "https://www.ionity.co.za",
+      "email": "ai@ionity.today",
+      "telephone": "+27 64 699 9877",
+      "foundingDate": "2018",
+      "founder": {"@type": "Person", "name": "Johan Wilhelm van Antwerp", "identifier": "https://orcid.org/0009-0005-7181-0347"},
+      "address": {"@type": "PostalAddress", "addressLocality": "Centurion", "addressRegion": "Gauteng", "addressCountry": "ZA"},
+      "sameAs": ["https://www.ionity.co.za", "https://www.ionity.today", "https://index.ionity.co.za", "https://deck.ionity.co.za", "https://github.com/Ionity-Global-Pty-Ltd", "https://github.com/Ionity-Global", "https://orcid.org/0009-0005-7181-0347"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://deck.ionity.co.za/#website",
+      "name": "Ionity Global — BUSINESS CORE",
+      "url": "https://deck.ionity.co.za/",
+      "publisher": {"@id": "https://www.ionity.co.za/#organization"},
+      "isPartOf": {"@type": "WebSite", "name": "Ionity Ecosystem Index", "url": "https://index.ionity.co.za"}
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "IONITY GLOBAL — Business Core: Business Overview & Cloud and AI Implementation 2026",
+      "datePublished": "2026-12-26",
+      "author": {"@type": "Person", "name": "Johan Wilhelm van Antwerp", "identifier": "https://orcid.org/0009-0005-7181-0347"},
+      "publisher": {"@id": "https://www.ionity.co.za/#organization"},
+      "about": ["Cloud implementation", "Artificial Intelligence implementation", "Native-AI", "Edge AI", "IoT", "MCP", "RAG", "Zero-Trust Security"]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ion-blue:#0079e3; --ion-blue-deep:#0a51ab; --ion-cyan:#00b8e6; --ion-amber:#ff9500;
+  --ink:#0a1628; --ink-2:#0f1f38; --ink-3:#152a47; --line:rgba(120,170,255,.18);
+  --txt:#e9f2ff; --muted:#9db3cf; --card:rgba(15,31,56,.82); --good:#21d07a;
+  --mono:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--ink);color:var(--txt);font:16px/1.65 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:
+   radial-gradient(1100px 620px at 88% -12%,rgba(0,120,227,.34),transparent 60%),
+   radial-gradient(900px 560px at -8% 112%,rgba(255,149,0,.14),transparent 60%),
+   radial-gradient(700px 420px at 50% 40%,rgba(0,184,230,.08),transparent 70%),
+   linear-gradient(180deg,#071120,#040a14 70%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.37;
+  background-image:linear-gradient(rgba(120,170,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(120,170,255,.07) 1px,transparent 1px);
+  background-size:56px 56px;
+  -webkit-mask-image:radial-gradient(ellipse at 50% 8%,#000 0,rgba(0,0,0,.55) 45%,transparent 88%);
+  mask-image:radial-gradient(ellipse at 50% 8%,#000 0,rgba(0,0,0,.55) 45%,transparent 88%)}
+a{color:var(--ion-cyan)}
+a:hover{color:#7fe6ff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,25,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;min-width:0}
+.brand img{height:46px;width:auto;border-radius:10px;background:#fff;padding:4px 8px;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.brand b{display:block;font-size:13px;letter-spacing:.22em;text-transform:uppercase;line-height:1.15}
+.brand small{display:block;font:600 9.5px/1.2 var(--mono);letter-spacing:.2em;color:var(--ion-cyan);text-transform:uppercase;margin-top:3px}
+nav.top-nav{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+nav.top-nav a,nav.top-nav button{font:600 11.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:9px 10px;border:1px solid transparent;border-radius:8px;background:none;cursor:pointer}
+nav.top-nav a:hover,nav.top-nav button:hover{color:#fff;border-color:var(--line);background:rgba(0,120,227,.12)}
+nav.top-nav a.cta{color:#fff;background:linear-gradient(135deg,var(--ion-blue),var(--ion-blue-deep));border-color:transparent}
+nav.top-nav a.cta:hover{filter:brightness(1.12)}
+
+/* hero */
+.hero{padding:54px 0 26px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;font:700 10.5px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--ion-cyan);border:1px solid rgba(0,184,230,.34);background:rgba(0,184,230,.08);padding:7px 11px;border-radius:99px}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--good);box-shadow:0 0 10px var(--good);display:inline-block}
+h1{font-size:clamp(34px,5.2vw,64px);line-height:1.02;margin:16px 0 10px;letter-spacing:-.02em;font-weight:800}
+h1 .ion{background:linear-gradient(90deg,#3ea8ff,#7fe6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .gl{color:var(--ion-amber)}
+.hero p.lede{font-size:clamp(16px,1.6vw,19px);color:#c6d8ee;max-width:62ch;margin:0 0 20px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 12.5px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;text-decoration:none;padding:12px 16px;border-radius:10px;border:1px solid var(--line);color:var(--txt);background:rgba(15,31,56,.7)}
+.btn:hover{border-color:var(--ion-cyan);color:#fff}
+.btn.primary{background:linear-gradient(135deg,var(--ion-blue),var(--ion-blue-deep));border-color:transparent;color:#fff}
+.btn.amber{background:linear-gradient(135deg,#ff9500,#c96a00);border-color:transparent;color:#141414}
+.hero-art{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5);background:#0b1830}
+.hero-art img{display:block;width:100%;height:auto}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
+.fact{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px 14px}
+.fact b{display:block;font:800 22px/1 var(--sans);color:#fff;letter-spacing:-.01em}
+.fact span{display:block;margin-top:6px;font:600 10px/1.35 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* sections */
+section.block{padding:34px 0 8px}
+.eyebrow{font:700 11px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--ion-amber);margin:0 0 8px}
+h2.sec{font-size:clamp(24px,3vw,36px);line-height:1.12;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--muted);max-width:80ch;margin:0 0 18px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{position:relative;border:1px solid var(--line);background:var(--card);border-radius:16px;padding:22px 20px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--ion-blue),var(--ion-cyan) 60%,var(--ion-amber))}
+.card .num{font:800 11px/1 var(--mono);letter-spacing:.14em;color:var(--ion-cyan)}
+.card h3{margin:2px 0 0;font-size:19px;line-height:1.2}
+.card p{margin:0;color:#b9cde3;font-size:14.5px}
+.card .meta{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap;padding-top:10px}
+.tag{font:600 10px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ion-cyan);border:1px solid rgba(0,184,230,.3);border-radius:99px;padding:5px 8px}
+.tag.amber{color:var(--ion-amber);border-color:rgba(255,149,0,.36)}
+.card a.go{margin-top:12px;font:700 11.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:#fff}
+.card a.go:hover{color:var(--ion-cyan)}
+
+/* node link */
+.nodeband{border:1px solid var(--line);background:linear-gradient(135deg,rgba(0,121,227,.18),rgba(10,81,171,.08));border-radius:18px;padding:20px 22px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:26px 0 6px}
+.nodeband .nid{font:700 11px/1 var(--mono);letter-spacing:.2em;color:var(--ion-cyan);text-transform:uppercase}
+.nodeband b{display:block;font-size:20px;margin-top:6px}
+.nodeband small{display:block;color:var(--muted);margin-top:4px;font-size:13px}
+.nodeband .links{display:flex;gap:8px;flex-wrap:wrap}
+
+/* doc panel */
+.doc-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.doc-tab{font:700 11.5px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:rgba(15,31,56,.7);border:1px solid var(--line);border-radius:9px;padding:11px 13px;cursor:pointer}
+.doc-tab:hover{color:#fff}
+.doc-tab.active{color:#fff;border-color:var(--ion-cyan);background:rgba(0,121,227,.22)}
+.doc{display:none}
+.doc.active{display:block}
+.md{font-size:15.5px;color:#d5e3f5;max-width:110ch}
+.md h1{font-size:clamp(26px,3vw,38px);margin:18px 0 8px}
+.md h2{font-size:clamp(21px,2.3vw,28px);margin:34px 0 10px;padding-top:14px;border-top:1px solid var(--line);letter-spacing:-.01em}
+.md h3{font-size:18px;margin:24px 0 8px;color:#fff}
+.md h4{font-size:15px;margin:18px 0 6px;color:var(--ion-cyan);text-transform:uppercase;letter-spacing:.08em}
+.md p{color:#c6d8ee}
+.md strong{color:#fff}
+.md a{word-break:break-word}
+.md blockquote{margin:14px 0;padding:12px 16px;border-left:3px solid var(--ion-amber);background:rgba(255,149,0,.07);border-radius:0 10px 10px 0;color:#e9f2ff}
+.md blockquote p{margin:0;color:#e9f2ff}
+.md ul,.md ol{padding-left:22px}
+.md li{margin:5px 0;color:#c6d8ee}
+.md code{font:12.5px/1.5 var(--mono);background:rgba(0,184,230,.1);border:1px solid rgba(0,184,230,.18);padding:2px 6px;border-radius:6px;color:#9fe8ff}
+.md pre{background:#040a15;border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow:auto;font:12.5px/1.55 var(--mono);color:#bde9dd;margin:14px 0}
+.md pre code{background:none;border:0;padding:0;color:inherit;font-size:inherit}
+.md table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px;display:block;overflow-x:auto}
+.md th,.md td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.md th{background:rgba(0,121,227,.16);color:#fff;font:700 11px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.md tr:nth-child(even) td{background:rgba(15,31,56,.45)}
+.md hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+.md .frontmatter{display:none}
+
+/* footer */
+footer{margin-top:46px;border-top:1px solid var(--line);background:rgba(4,10,20,.7);padding:32px 0 48px}
+.foot-grid{display:grid;grid-template-columns:1.3fr .7fr .7fr;gap:24px}
+footer h4{font:700 10.5px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--ion-cyan);margin:0 0 10px}
+footer a{color:#c6d8ee;text-decoration:none;display:block;padding:3px 0;font-size:13.5px}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .fin{font:600 11px/1.6 var(--mono);letter-spacing:.04em;color:var(--muted);margin-top:22px;border-top:1px solid var(--line);padding-top:14px}
+footer .logo-row{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+footer .logo-row img{height:40px;background:#fff;border-radius:9px;padding:3px 7px}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.top-nav a:not(.cta){display:none}
+}
+@media (max-width:640px){
+  .cards{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .brand img{height:38px}
+  nav.top-nav{display:none}
+  .hero{padding-top:30px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="Ionity Global — Business Core">
+      <img src="/assets/logos/ionity-global-logo-primary.png" alt="Ionity Global logo" />
+      <span><b>IONITY GLOBAL</b><small>Business Core · Cloud &amp; AI</small></span>
+    </a>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="#documents">Documents</a>
+      <a href="#index">Node Index</a>
+      <a href="https://index.ionity.co.za" target="_blank" rel="noopener">index.ionity.co.za ↗</a>
+      <a class="cta" href="#contact">Let's Talk ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker"><i></i> BUSINESS CORE NODE · INDEXED → index.ionity.co.za</span>
+          <h1><span class="ion">IONITY</span> <span class="gl">GLOBAL</span><br/>Business Core</h1>
+          <p class="lede">The complete business information of Ionity Global (Pty) Ltd for <strong>Cloud &amp; AI implementation</strong> — who we are, what we do, how we deliver, and how we index into the wider Ionity ecosystem.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#documents">Open the Documents →</a>
+            <a class="btn" href="/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md" target="_blank" rel="noopener">Raw Markdown ↗</a>
+            <a class="btn amber" href="https://index.ionity.co.za" target="_blank" rel="noopener">Ionity Index ↗</a>
+          </div>
+          <div class="facts">
+            <div class="fact"><b>2018</b><span>Est. Antwerp Designs</span></div>
+            <div class="fact"><b>18</b><span>Services at a glance</span></div>
+            <div class="fact"><b>16</b><span>Specialist capabilities</span></div>
+            <div class="fact"><b>3</b><span>Core documents</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="/assets/logos/ionity-brand-hero.png" alt="Ionity Global — business core" loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="documents">
+      <p class="eyebrow">The BUSINESS CORE document set</p>
+      <h2 class="sec">Three files. One node.</h2>
+      <p class="sub">Each file is available as Markdown on the GitHub repository, as a rendered document below, and as a direct URL on <code>deck.ionity.co.za</code>. The same content is indexed in <code>index.ionity.co.za</code> under the node name <strong>BUSINESS CORE</strong>.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="num">FILE 01 · BUSINESS OVERVIEW</span>
+          <h3>Ionity Global — Business Overview 2026</h3>
+          <p>Who we are, corporate lineage, mission &amp; vision, Native-AI capability, 18 services, 16 specialist capabilities, platforms, industries, tech stack, commercial model, Policy 986 AED, the Dream Team and contact.</p>
+          <div class="meta"><span class="tag">16 sections</span><span class="tag amber">ION-BIZ-CORE-2026-001</span></div>
+          <a class="go" href="https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/blob/main/source/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md" target="_blank" rel="noopener">GitHub source ↗</a>
+          <a class="go" href="/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md" target="_blank" rel="noopener">deck.ionity.co.za URL ↗</a>
+        </article>
+        <article class="card">
+          <span class="num">FILE 02 · CLOUD &amp; AI BLUEPRINT</span>
+          <h3>Cloud &amp; AI Implementation Blueprint 2026</h3>
+          <p>Reference architecture (5 layers), service tiers T0–T4, 10-phase methodology, AEDi native applications, model deployment patterns, cloud, edge, data, zero-trust and AI governance blueprints, SLOs, timeline, KPIs and risk register.</p>
+          <div class="meta"><span class="tag">18 sections</span><span class="tag amber">ION-CAI-BLUEPRINT-2026-001</span></div>
+          <a class="go" href="https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/blob/main/source/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md" target="_blank" rel="noopener">GitHub source ↗</a>
+          <a class="go" href="/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md" target="_blank" rel="noopener">deck.ionity.co.za URL ↗</a>
+        </article>
+        <article class="card">
+          <span class="num">FILE 03 · GITHUB DELIVERY &amp; HOSTING</span>
+          <h3>GitHub Delivery &amp; Hosting README</h3>
+          <p>Repository layout, GitHub Pages hosting, Cloudflare DNS for <code>deck.ionity.co.za</code>, continuous deployment, GitHub Wiki, node indexing into <code>index.ionity.co.za</code> as BUSINESS CORE, AI discovery endpoints, governance and runbook.</p>
+          <div class="meta"><span class="tag">10 sections</span><span class="tag amber">ION-DECK-DELIVERY-2026-001</span></div>
+          <a class="go" href="https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/blob/main/source/03_GITHUB_DELIVERY_AND_HOSTING_README.md" target="_blank" rel="noopener">GitHub source ↗</a>
+          <a class="go" href="/03_GITHUB_DELIVERY_AND_HOSTING_README.md" target="_blank" rel="noopener">deck.ionity.co.za URL ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="index">
+      <div class="nodeband">
+        <div>
+          <span class="nid">NODE REGISTRATION</span>
+          <b>BUSINESS CORE → index.ionity.co.za</b>
+          <small>Registered in the Ionity Ecosystem Index registry · <code>GET https://index.ionity.co.za/api/nodes</code> · wiki page: <code>index.ionity.co.za/wiki/business-core</code></small>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://index.ionity.co.za/api/nodes" target="_blank" rel="noopener">Node registry JSON ↗</a>
+          <a class="btn" href="https://index.ionity.co.za/wiki/business-core" target="_blank" rel="noopener">Index wiki: BUSINESS CORE ↗</a>
+          <a class="btn" href="/.well-known/ionity-node.json" target="_blank" rel="noopener">This node's record ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <p class="eyebrow">Read the documents in-page</p>
+      <h2 class="sec">Documents</h2>
+      <div class="doc-tabs" role="tablist" aria-label="Documents">
+        <button class="doc-tab active" data-doc="doc1" role="tab" aria-selected="true">01 · Business Overview</button>
+        <button class="doc-tab" data-doc="doc2" role="tab" aria-selected="false">02 · Cloud &amp; AI Blueprint</button>
+        <button class="doc-tab" data-doc="doc3" role="tab" aria-selected="false">03 · GitHub Delivery &amp; Hosting</button>
+      </div>
+      <div class="doc active md" id="doc1"><h1 id="ionity-global-business-overview-2026">IONITY GLOBAL — BUSINESS OVERVIEW 2026</h1>
+<blockquote><p><strong>The official business core of Ionity Global (Pty) Ltd</strong> — the single source of truth for who we are, what we do, how we deliver, and how our Cloud &amp; Artificial Intelligence implementation can be deployed into your organisation.</p>
+<p><code>BUSINESS CORE</code> node · <code>https://deck.ionity.co.za</code> · indexed in <code>https://index.ionity.co.za</code> Governance: <strong>Policy 986 AED v7.3.1</strong> · Licenses <strong>AED 900 / AED 990</strong> · <strong>RULES 991</strong> · POPIA by design</p></blockquote>
+<hr />
+<h2 id="0-document-control">0. Document control</h2>
+<table><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Document ID</td><td><code>ION-BIZ-CORE-2026-001</code></td></tr><tr><td>Version</td><td><code>1.0.0</code></td></tr><tr><td>Published</td><td><code>2026-12-26</code></td></tr><tr><td>Classification</td><td>PUBLIC</td></tr><tr><td>Owner</td><td>Ionity Global (Pty) Ltd — Business Core (Deck)</td></tr><tr><td>Founder &amp; Author</td><td>Johan Wilhelm van Antwerp · ORCID <code>0009-0005-7181-0347</code></td></tr><tr><td>Canonical URL</td><td><code>https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md</code></td></tr><tr><td>Indexed in</td><td><code>https://index.ionity.co.za</code> (node: <strong>BUSINESS CORE</strong>)</td></tr><tr><td>Governance</td><td>Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991</td></tr><tr><td>Source documents</td><td><code>Ionity-Global-Portfolio-V7-Rev2.pdf</code> · <code>Copy of Ionity.pdf</code> · <code>Copy of Portfolio_Johan_Wilhelm_van_Antwerp.docx</code></td></tr></tbody></table>
+<p><strong>Disambiguation.</strong> <em>Ionity Global (Pty) Ltd</em> refers exclusively to <code>ionity.co.za</code>, <code>ionity.today</code> and <code>ionity.world</code>. It is <strong>not affiliated</strong> with the European EV-charging venture IONITY GmbH (<code>ionity.com</code>) or any related domains. The academic researcher identifier ORCID <code>0009-0005-7181-0347</code> is distinct from the internal AEDstamp / ORCHID (&quot;Orchid of Antwerp&quot;) registry.</p>
+<hr />
+<h2 id="1-executive-summary">1. Executive summary</h2>
+<p>Ionity Global is a <strong>founder-led, Native-AI engineering company</strong> based in Centurion, Gauteng, South Africa, serving clients nationally and internationally. We build <strong>automated ecosystems</strong> that connect Cloud AI, edge hardware and live data — and we carry digital design all the way through to physical hardware.</p>
+<ul>
+<li><strong>Established lineage:</strong> Antwerp Designs (2018) → AEDI framework (2024) → Ionity Global (Pty) Ltd (2026). Eight years, bootstrapped, zero VC debt.</li>
+<li><strong>Positioning:</strong> At the intersection of <strong>IoT, AI and cloud architecture</strong> — &quot;we do not simply build technology — we engineer intelligence.&quot;</li>
+<li><strong>Core claim:</strong> <strong>Native-AI, not AI-attached</strong> — models and live data are built in from day one, never bolted on.</li>
+<li><strong>Delivery discipline:</strong> every engagement is scoped under a formal <strong>Letter of Engagement</strong> with transparent pricing, measurable deliverables and provable return; findings are ranked by <strong>Level of Effort vs. return (LoE)</strong>; delivery follows the <strong>10-step PDDP</strong> method and the <strong>Policy 986 AED</strong> governance framework.</li>
+<li><strong>Vertical integration:</strong> housing, board, firmware and dashboard are engineered in parallel by one team — &quot;create, don't merely iterate.&quot;</li>
+<li><strong>Hardware reality:</strong> our edge hardware runs on <strong>5 V and 12 V</strong>, <strong>solar-capable</strong>, designed for remote autonomy.</li>
+<li><strong>AI fabric:</strong> powered by <strong>AEDi</strong> (Antwerp Ecosystems Designs Ionity), our in-house AI fabric — <em>with Claude in the loop</em>.</li>
+</ul>
+<p><strong>What we sell in one sentence:</strong> production-grade AI implementation and adoption, custom software, edge IoT and hardware engineering, cloud &amp; digital-twin platforms, cyber-security, audit/forensics and managed SLA support — delivered as standalone engagements or SLA-backed programmes.</p>
+<hr />
+<h2 id="2-company-identity-corporate-lineage">2. Company identity &amp; corporate lineage</h2>
+<table><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody><tr><td>Legal name</td><td>Ionity Global (Pty) Ltd</td></tr><tr><td>Registration</td><td><code>2026/276325/07</code></td></tr><tr><td>Predecessor</td><td>Antwerp Designs — Reg. <code>2018/649581/07</code>, established December 2018</td></tr><tr><td>Framework lineage</td><td>Antwerp Designs (2018) → van Antwerp Engineering / AED Systems (2022) → AEDI / ÆĐï (2024) → Ionity Global (Pty) Ltd (2026)</td></tr><tr><td>Founder, Sole Director &amp; Lead Systems Architect</td><td>Johan Wilhelm van Antwerp (b. 13 Mar 1990, Rustenburg, SA)</td></tr><tr><td>HQ</td><td>Centurion / Pretoria, Gauteng, South Africa (operational presence also Constantia Kloof, Roodepoort)</td></tr><tr><td>Time zone</td><td>SAST / UTC+2 — remote-first, global intent</td></tr><tr><td>Contact</td><td><code>ai@ionity.today</code> · <code>+27 64 699 9877</code> (email preferred)</td></tr><tr><td>Web</td><td><code>www.ionity.co.za</code> · <code>www.ionity.today</code> · <code>www.ionity.world</code> · <code>deck.ionity.co.za</code> · <code>index.ionity.co.za</code></td></tr><tr><td>Governance</td><td>Policy 986 AED v7.3.1 (AEDPOL986M0149) · License AED 900 / AED 990 · RULES 991</td></tr><tr><td>ORCID</td><td><code>0009-0005-7181-0347</code></td></tr><tr><td>GitHub</td><td><code>github.com/Ionity-Global</code> · <code>github.com/Ionity-Global-Pty-Ltd</code> · <code>github.com/AntwerpDesignsIonity</code></td></tr><tr><td>LinkedIn</td><td><code>linkedin.com/in/johanvanantwerp</code></td></tr></tbody></table>
+<h3 id="21-founder-in-brief-johan-wilhelm-van-antwerp">2.1 Founder in brief — Johan Wilhelm van Antwerp</h3>
+<blockquote><p><em>&quot;Toolmaker by trade. Architect by discipline. Product designer by instinct.&quot;</em></p></blockquote>
+<p>Johan closes the hardware–software gap most engineering teams only talk about — and documents every step so clients own what he builds.</p>
+<ul>
+<li>Qualified <strong>Section 26(D) Artisan Toolmaker</strong> (MERSETA, 2013), began underground in mining and studied part-time.</li>
+<li>Machined <strong>spinal implants and precision tooling to a few microns</strong> for medical, aerospace, defence and industrial clients.</li>
+<li>Moved from the shop floor into CNC, R&amp;D and design; lectured at <strong>Sol-Tech</strong> (mechanical engineering &amp; toolmaking; introduced CAD and 3D printing to the curriculum).</li>
+<li>Today: <strong>product designer, IoT engineer, ecosystems architect and AI solutions specialist</strong>, leading a team of engineers and specialists.</li>
+<li>Author of <strong>AEDI</strong> (Antwerp Ecosystems Designs Ionity) and the <strong>Policy 986 AED</strong> governance framework.</li>
+<li>Author of the <strong>10-step PDDP</strong> method (Product Design &amp; Development Process).</li>
+<li>Design Engineer — <strong>EDC Engineering Design Consultants</strong> (2025– ).</li>
+<li>Formal training: N5 Mechanical &amp; Design · N6 Management · CAD | CAM — <em>&quot;Qualifications 2%, on-demand skill set 98%.&quot;</em></li>
+</ul>
+<h3 id="22-timeline">2.2 Timeline</h3>
+<table><thead><tr><th>Period</th><th>Milestone</th></tr></thead><tbody><tr><td>2010–2015</td><td>Mining floor to artisan — part-time study while working underground; qualified Section 26(D) Toolmaker (MERSETA) in 2013.</td></tr><tr><td>2016–2017</td><td>JHPE Engineering — wire and sinker EDM and precision CNC milling for medical, aerospace, defence and banking tooling to ~5 µm.</td></tr><tr><td>2017–2019</td><td>Sol-Tech — lecturer in mechanical engineering and toolmaking; built the curriculum; introduced CAD and 3D printing.</td></tr><tr><td>2018</td><td><strong>Antwerp Designs founded</strong> — product design A–Z, CAD/CAM, prototypes and the first IoT work. Overbooked inside the first year.</td></tr><tr><td>2020</td><td>EnerG Africa, Malawi — plant production engineer; factory workflows, production tooling and mass-market hardware lines.</td></tr><tr><td>2023–2024</td><td>Pax Divitiae — IoT engineer and systems designer; rapid-prototyping lab, hardware–software integration, field sensor deployments.</td></tr><tr><td>2025</td><td><strong>Ionity (Pty) Ltd</strong> — Antwerp Designs becomes Ionity Global. Policy 986 AED published. Appointed Design Engineer at EDC.</td></tr><tr><td>2026</td><td><strong>Native-AI and True Edge AI</strong> — AI-M and PRS01 on Hailo-accelerated edge compute; custom MCP, agents and the AEDi assistant.</td></tr></tbody></table>
+<hr />
+<h2 id="3-mission-vision-values">3. Mission, vision &amp; values</h2>
+<p><strong>Mission</strong> — To deliver dependable, <strong>Cloud &amp; edge-first AI</strong> solutions for industrial, agricultural and domestic environments — empowering businesses to reduce costs and make smarter decisions with technology priced to deliver <strong>realistic return on investment</strong>.</p>
+<p><strong>Vision</strong> — To become the <strong>leading provider of IoT and Edge AI solutions across Southern Africa</strong>, recognised for technological excellence, client-centricity, and measurable impact across every industry we serve.</p>
+<p><strong>Operating principles</strong></p>
+<ol>
+<li><strong>Native-AI</strong> — built around models and live data from day one, never bolted on.</li>
+<li><strong>Evidence-first</strong> — we measure before we claim; every build ranked by effort vs. return (LoE).</li>
+<li><strong>Return-driven</strong> — systems engineered to pay for themselves.</li>
+<li><strong>Precision meets purpose</strong> — technology must serve truth and clarity; every system is measurable, transparent and accountable — built to perform under real-world conditions, not merely in theory. <em>We do not chase trends; we build foundations that last.</em></li>
+<li><strong>Own what we build</strong> — documented handover under Policy 986 AED so clients own what they build.</li>
+</ol>
+<p><strong>The Ionity Difference</strong></p>
+<ul>
+<li>Proprietary design software and IP</li>
+<li>Digitisation roadmaps for enterprise transformation</li>
+<li>Engineering capability backed by operational uplift</li>
+<li>Strategic brand and product development support</li>
+<li>Risk absorption and partnerships</li>
+</ul>
+<hr />
+<h2 id="4-what-we-do-the-automated-ecosystem">4. What we do — the automated ecosystem</h2>
+<p>Ionity Global builds <strong>automated ecosystems</strong> that connect <strong>Cloud AI, edge hardware and live data</strong> — and carries digital design all the way into physical hardware. Intelligence is designed in from the first sketch: <strong>sensing → inference → control → decisions made on reality, not guesswork.</strong></p>
+<pre><code>        ┌──────────────────────────────────────────────────────────────┐
+        │                  IONITY GLOBAL  ·  AEDi FABRIC               │
+        │        Native-AI  ·  MCP  ·  Agents  ·  RAG  ·  Copilots     │
+        └───────────────▲──────────────────────────────▲───────────────┘
+                        │  telemetry · commands · OTA  │
+        ┌───────────────┴──────────────┐  ┌────────────┴───────────────┐
+        │   EDGE  ·  IoT  ·  HARDWARE  │  │   CLOUD  ·  DATA  ·  TWINS  │
+        │ ESP32 / Pico / Hailo / RPi5  │  │ Cloud-native · TimescaleDB  │
+        │ 5 V · 12 V · Solar · LiFePO4 │  │ APIs · pipelines · dashboards│
+        └──────────────────────────────┘  └────────────────────────────┘
+                        │                              │
+        ┌───────────────▼──────────────────────────────▼───────────────┐
+        │             OPERATIONS  ·  PEOPLE  ·  GOVERNANCE              │
+        │  Letter of Engagement · PDDP · Policy 986 AED · POPIA/GDPR    │
+        └───────────────────────────────────────────────────────────────┘</code></pre>
+<h3 id="41-native-ai-applications-aedi">4.1 Native-AI applications (AEDi)</h3>
+<p>Artificial Intelligence is the backbone of modern efficiency. Ionity Global integrates AI models directly into operational workflows — enabling systems to adapt, predict and optimise without human intervention.</p>
+<table><thead><tr><th>#</th><th>AEDi Native-AI application</th><th>What it does</th></tr></thead><tbody><tr><td>1</td><td>Smart task and workflow automation</td><td>Orchestrates multi-step business processes end to end</td></tr><tr><td>2</td><td>AI-assisted reporting and analytics</td><td>Turns raw operational data into decisions and narratives</td></tr><tr><td>3</td><td>Intelligent document processing</td><td>Extracts, classifies, reconciles and routes documents</td></tr><tr><td>4</td><td>Real-time communication and alerting systems</td><td>Detects anomalies and notifies the right people instantly</td></tr><tr><td>5</td><td>Integrated dashboards for operations, compliance and performance</td><td>Single pane of glass for ops, compliance and KPIs</td></tr><tr><td>6</td><td>Security and compliance</td><td>Verified known integrations and encryptions</td></tr><tr><td>7</td><td>Offline and online — edge or cloud — we build anywhere</td><td>Same intelligence whether on-premise, at the edge or in the cloud</td></tr></tbody></table>
+<h3 id="42-localised-ai-for-real-world-environments">4.2 Localised AI for real-world environments</h3>
+<p>Ionity Global builds <strong>localised AI systems that operate directly within your environment</strong> — on-premise, at the edge, or inside your private cloud. Models are trained on <strong>your data, your workflows and your operational context</strong>, ensuring accuracy, privacy and real-time responsiveness.</p>
+<ul>
+<li>On-device and edge-based AI inference</li>
+<li>Private, domain-specific language models</li>
+<li>AI copilots for industry-specific tasks</li>
+<li>Real-time anomaly detection and decision support</li>
+<li>AI that adapts to local rules, constraints and conditions</li>
+</ul>
+<h3 id="43-seamless-ai-integration-across-your-stack">4.3 Seamless AI integration across your stack</h3>
+<p>Ionity Global specialises in integrating AI into existing systems — whether <strong>legacy, hybrid or cloud-native</strong> — so your infrastructure becomes <strong>AI-capable, AI-aware and AI-enhanced without disrupting operations</strong>.</p>
+<ul>
+<li>Intelligent monitoring and alert systems</li>
+<li>Predictive analytics for performance and risk</li>
+<li>Automated decision-making in industrial environments</li>
+<li>AI-native dashboards and control interfaces</li>
+<li><strong>Embedded AI integration</strong> — into ERP, CRM and operational systems</li>
+<li><strong>API orchestration</strong> — API-based AI orchestration</li>
+<li><strong>Data pipeline modernisation</strong> — modernisation for AI readiness</li>
+<li><strong>Real-time inference engines</strong> — for decision automation</li>
+<li><strong>AI governance &amp; lifecycle</strong> — governance, monitoring and lifecycle management</li>
+</ul>
+<hr />
+<h2 id="5-delivery-capability-end-to-end">5. Delivery capability — end to end</h2>
+<p>Every service is available as a <strong>standalone engagement</strong> or as part of a <strong>managed, SLA-backed programme</strong> — with support and maintenance plans that keep systems performing long after handover.</p>
+<table><thead><tr><th>#</th><th>Capability</th><th>Description</th></tr></thead><tbody><tr><td>1</td><td><strong>AI Integration &amp; Localised Models</strong></td><td>Private, domain-trained LLMs, AI copilots and on-premises inference — embedded into ERP, CRM and operational systems.</td></tr><tr><td>2</td><td><strong>Custom Software Engineering</strong></td><td>Web, mobile and desktop applications, API and microservice architecture, and cloud-native platform development.</td></tr><tr><td>3</td><td><strong>IoT &amp; Edge Deployments</strong></td><td>LoRa, Wi-Fi and BLE network design, device provisioning, telemetry dashboards and predictive maintenance.</td></tr><tr><td>4</td><td><strong>Hardware &amp; Firmware Design</strong></td><td>Custom PCB design, ESP32-class edge modules, sensor fusion and embedded firmware engineered in-house.</td></tr><tr><td>5</td><td><strong>Networks &amp; Security</strong></td><td>Zero-trust network architecture, encrypted communication, continuous monitoring and SLA-backed uptime.</td></tr><tr><td>6</td><td><strong>Cloud &amp; DevOps</strong></td><td>Multi-cloud deployment strategies, Infrastructure-as-Code automation and CI/CD pipelines for reliable delivery.</td></tr></tbody></table>
+<h3 id="51-digital-audit-forensics-flagship-engagement">5.1 Digital Audit &amp; Forensics (flagship engagement)</h3>
+<p>Independent audits of your systems, networks, data and processes — covering performance, security posture, cost efficiency and compliance. Each audit is executed under a formal <strong>Letter of Engagement</strong> and returns a <strong>prioritised, evidence-based report</strong> with a clear remediation roadmap.</p>
+<ul>
+<li>Letter of Engagement</li>
+<li><strong>24-hour turnaround</strong></li>
+<li>Evidence-based reporting</li>
+<li>Every finding ranked by <strong>Level of Effort vs. return (LoE)</strong></li>
+</ul>
+<h3 id="52-custom-engineering-integration">5.2 Custom engineering &amp; integration</h3>
+<p>Every client's environment is unique. We specialise in custom system design, integrating hardware, software and data into cohesive solutions tailored to your operational goals.</p>
+<ul>
+<li>Embedded systems and firmware development</li>
+<li>Sensor fusion and data modelling</li>
+<li>Industrial automation and control systems</li>
+<li>Digital twin and simulation environments</li>
+</ul>
+<h3 id="53-system-security-reliability">5.3 System security &amp; reliability</h3>
+<p>Security isn't optional — it is engineered into every layer. Ionity Global implements <strong>zero-trust frameworks, encrypted communication and redundant failover systems</strong> to protect mission-critical operations.</p>
+<ul>
+<li>End-to-end encryption</li>
+<li>Secure device onboarding</li>
+<li>Continuous uptime monitoring</li>
+<li><strong>SLA-based service credits for guaranteed performance</strong></li>
+</ul>
+<h3 id="54-training-ai-as-a-service-handover">5.4 Training, AI as a Service &amp; handover</h3>
+<ul>
+<li><strong>AI as a Service</strong> — managed AI capability consumed as a service</li>
+<li><strong>Digital training</strong> — online and onsite, applied AI upskilling and hands-on skills labs (ION-TRAIN / ITe)</li>
+<li><strong>Software and AI handovers and implementation</strong> — documented, so clients own what they build</li>
+<li><strong>Managed support &amp; SLA plans</strong> — support and maintenance programmes that keep systems performing long after handover</li>
+</ul>
+<hr />
+<h2 id="6-service-catalogue-at-a-glance-18">6. Service catalogue — at a glance (18)</h2>
+<table><thead><tr><th>#</th><th>Service</th><th>Description</th></tr></thead><tbody><tr><td>1</td><td>ICT Services &amp; Support</td><td>Managed IT, infrastructure, networks and end-user support — with SLA-backed uptime.</td></tr><tr><td>2</td><td>System Audits &amp; Advisory</td><td>Evidence-first audits of systems and sites — every finding ranked by Level of Effort vs. return.</td></tr><tr><td>3</td><td>Digital Forensics</td><td>Capture, preserve and interpret digital evidence — clear, decision-ready reporting.</td></tr><tr><td>4</td><td>Floor &amp; Fleet Management</td><td>RTLS tracking, telemetry and control of assets, vehicles and device fleets — floor to field.</td></tr><tr><td>5</td><td>Hardware Sales · Computers</td><td>Workstations, servers, components and edge nodes — supplied, configured and supported.</td></tr><tr><td>6</td><td>Software Sales · Cloud</td><td>Licensing, SaaS subscriptions and managed cloud hosting with backups and monitoring.</td></tr><tr><td>7</td><td>Custom Cloud Development</td><td>Cloud-native platforms, pipelines and APIs engineered around your operation.</td></tr><tr><td>8</td><td>Custom Hardware Integrations</td><td>Sensors, PCBs and edge modules integrated into existing lines — legacy SCADA bridged, not replaced.</td></tr><tr><td>9</td><td>Firmware Engineering</td><td>Embedded firmware for ESP32-class and industrial controllers — with secure OTA updates.</td></tr><tr><td>10</td><td>Software Development</td><td>Full-stack engineering: APIs, microservices, databases and high-performance platforms.</td></tr><tr><td>11</td><td>Application Development</td><td>AI-ready mobile, desktop and workplace applications with modular AI endpoints.</td></tr><tr><td>12</td><td>Web Development &amp; Hosting</td><td>From fast marketing sites to complex portals — designed, built and maintained.</td></tr><tr><td>13</td><td><strong>Native-AI, Agents &amp; Custom MCP</strong></td><td>Custom MCP servers, AI agents, copilots and RAG — wired straight into your stack.</td></tr><tr><td>14</td><td>AIoT &amp; Edge Systems</td><td>Sensing, inference and control at the edge — Wi-Fi sensing, device fleets, telemetry.</td></tr><tr><td>15</td><td>Cloud &amp; Digital Twins</td><td>Live digital twins, data pipelines and observability that mirror your operation.</td></tr><tr><td>16</td><td>Networks &amp; Zero-Trust Security</td><td>Zero-trust architecture, encryption and VPN tunnels — POPIA / GDPR compliant by design.</td></tr><tr><td>17</td><td>Data Services &amp; Storage</td><td>Time-series ingestion, data lakes, BI dashboards, backup and disaster recovery.</td></tr><tr><td>18</td><td>AI Training &amp; Skills Labs</td><td>Onsite and online training, applied AI upskilling and hands-on skills labs.</td></tr></tbody></table>
+<p><em>Every engagement is scoped under a formal Letter of Engagement — transparent pricing, measurable deliverables, provable return.</em></p>
+<h3 id="61-specialist-capabilities-16">6.1 Specialist capabilities (16)</h3>
+<table><thead><tr><th>Capability</th><th>Description</th></tr></thead><tbody><tr><td><strong>AI Implementation &amp; Adoption</strong></td><td>Production deployment, governance and change management — from pilot to adopted, measured outcomes.</td></tr><tr><td><strong>Agent Development</strong></td><td>Autonomous and multi-agent systems that plan, act and report — with guardrails and audit trails.</td></tr><tr><td><strong>Hardware AI Training &amp; Deployment</strong></td><td>Model optimisation and quantisation for edge devices — Hailo, Raspberry Pi and ESP32-class hardware.</td></tr><tr><td><strong>Custom B2B Systems &amp; Dashboards</strong></td><td>Internal tools, portals and remote-management consoles built around your workflows.</td></tr><tr><td><strong>Technical Advisory</strong></td><td>Architecture reviews, technology roadmaps and vendor-neutral guidance for decision-makers.</td></tr><tr><td><strong>Live Edge Lab</strong></td><td>On-device micro-auditing and vision demonstrations — see edge AI run live on real hardware.</td></tr><tr><td><strong>Remote Management &amp; SCADA</strong></td><td>RMS monitoring, control and diagnostics of sites and device fleets — SCADA bridged into modern dashboards.</td></tr><tr><td><strong>Solar &amp; Off-Grid Power Systems</strong></td><td>5 V / 12 V solar-powered nodes and LiFePO4 battery architectures — engineered for remote autonomy.</td></tr><tr><td><strong>PCB Design &amp; Rapid Prototyping</strong></td><td>KiCad schematics and layouts, carrier boards, enclosures and CAD/CAM-ready parts — prototyped in-house.</td></tr><tr><td><strong>Smart Home &amp; Building Automation</strong></td><td>Lighting, access, climate and energy control — local-first automation with app control.</td></tr><tr><td><strong>Energy Monitoring &amp; Metering</strong></td><td>Real-time consumption and solar-yield metering, load analytics and cost dashboards.</td></tr><tr><td><strong>Linux Systems &amp; Containerisation</strong></td><td>Linux server administration, Docker deployments, hardening, backups and monitoring.</td></tr><tr><td><strong>Time-Series &amp; Database Engineering</strong></td><td>TimescaleDB, PostgreSQL and SQLite design — telemetry schemas, retention and performance tuning.</td></tr><tr><td><strong>Managed Support &amp; SLA Plans</strong></td><td>Support and maintenance programmes that keep systems performing long after handover.</td></tr><tr><td><strong>Brand, Media &amp; Creative Design</strong></td><td>Corporate identity, business cards, document templates and marketing visuals — print-ready and on-brand.</td></tr></tbody></table>
+<hr />
+<h2 id="7-flagship-platforms-systems">7. Flagship platforms &amp; systems</h2>
+<table><thead><tr><th>Platform / System</th><th>What it is</th></tr></thead><tbody><tr><td><strong>AEDi — Supervisory System</strong></td><td>The Antwerp Ecosystems Designs Ionity framework: DaQ pipelines, predictive-maintenance machine learning and CMMS, from ingestion through deployment — built to cut legacy OEM maintenance cost.</td></tr><tr><td><strong>AI-M — Artificial Intelligent Monitoring</strong></td><td>Hailo-8 / Hailo-10H edge-accelerated compute paired with HD optical streams. On-device machine vision, anomaly detection and local alerting — no cloud dependency, 5 V rails, solar-capable.</td></tr><tr><td><strong>PRS01 — Preventative Root System</strong></td><td>Ultra-low-power microcontrollers reading high-precision environmental sensors (ZMPT101B, SCT-013, LiFePO4 BMS) into a TimescaleDB backend that catches failures before they happen.</td></tr><tr><td><strong>Edge Networks, RMS &amp; Digital Twins</strong></td><td>Hardened edge appliances with local failover, encrypted tunnels (WireGuard, OpenVPN) and headless remote management — plus the live twins and dashboards that mirror the operation.</td></tr><tr><td><strong>Native-AI, Custom MCP &amp; Agents</strong></td><td>Ionity's own assistant on ionity.co.za; custom MCP servers, RAG and copilots wired into client stacks — including AI ecosystems built around high-profile datasets, private by default.</td></tr><tr><td><strong>Policy 986 AED — Published Standard</strong></td><td>A full governance, licensing and IP-protection framework authored and released after a sustained cyber-attack period. It now governs every Ionity deliverable and client handover.</td></tr><tr><td><strong>Nobify</strong></td><td>24 GHz mmWave and Wi-Fi CSI human-presence sensing on ESP32-S3, with Node server, OTA and a built-in AI assistant.</td></tr><tr><td><strong>Ai F.IT — Forensic IT</strong></td><td>SYS.ID 994-ALPHA: secure, transparent Gen-AI transition using Gemini/Gemma with Wi-Fi CSI and BLE sensing.</td></tr><tr><td><strong>Ionity-EDGE-VIEW</strong></td><td>Raspberry Pi Pico 2W firmware driving a Waveshare 10.1&quot; DVI display for industrial edge dashboards.</td></tr><tr><td><strong>ionity-k10-edge</strong></td><td>UNIHIKER K10 (ESP32-S3) edge-AI firmware backed by a FastAPI &quot;Edge Brain&quot; service.</td></tr><tr><td><strong>Water ATM &amp; Smart Energy Meter</strong></td><td>Metered, coin and RFID-paid water dispensing; ESP32 CT-sensor solar generation tracking.</td></tr><tr><td><strong>Smart AC &amp; Groundwater Monitoring</strong></td><td>HVAC electrical tracking with predictive maintenance; solar-powered LTE dam and reservoir level platform.</td></tr><tr><td><strong>Edge Micro-Audit · Matrix Vision</strong></td><td>Browser-native device and network diagnostics with on-device camera vision — nothing transmitted.</td></tr><tr><td><strong>Meta-Data-AEDI · ProGramerly</strong></td><td>The public machine-readable brand and identity registry; a free cross-platform coding environment for all.</td></tr></tbody></table>
+<h3 id="71-track-record-highlight">7.1 Track record highlight</h3>
+<blockquote><p><strong>&quot;Before AI was — Melo was.&quot;</strong> Robotics work by Antwerp Designs with Pax Divitiae and Stats SA put a humanoid unit on the national government podium during a live <strong>eNCA</strong> broadcast — years before conversational AI went mainstream. The programme earned the <strong>&quot;Anything is Possible — News with Robotics&quot; distinction in Robotics, 2024.</strong></p></blockquote>
+<hr />
+<h2 id="8-industries-we-serve">8. Industries we serve</h2>
+<p>From factory floors to smart homes, Ionity Global deploys the same engineering discipline across every sector we serve — <strong>localised AI, resilient IoT networks and measurable outcomes</strong>.</p>
+<table><thead><tr><th>Industry</th><th>Typical engagements</th></tr></thead><tbody><tr><td>Manufacturing &amp; Industrial Automation</td><td>Predictive maintenance, SCADA bridging, production telemetry, factory automation</td></tr><tr><td>Energy &amp; Utilities</td><td>Energy metering, solar-yield tracking, load analytics, grid/utility monitoring</td></tr><tr><td>Smart Solutions / Home</td><td>Smart home &amp; building automation, local-first control, energy control</td></tr><tr><td>Medical</td><td>Precision tooling heritage, health-monitoring devices, clinical sensing</td></tr><tr><td>Agriculture &amp; Environmental Systems</td><td>Solar-powered environmental sensing, groundwater/dam monitoring, agri-telemetry</td></tr><tr><td>Smart Infrastructure &amp; Real Estate</td><td>Digital twins, building automation, metering, access &amp; climate control</td></tr><tr><td>Aerospace</td><td>Precision components, sensor fusion, high-reliability engineering</td></tr><tr><td>Logistics and Fleet Management</td><td>RTLS tracking, fleet telemetry, geofencing, asset control</td></tr><tr><td>Mining &amp; Harsh Environments</td><td>Rugged telemetry, underground &amp; earthmoving diagnostics</td></tr><tr><td>Defence &amp; Sovereign AI</td><td>On-premises/air-gapped AI, hardened edge appliances, zero-trust networks</td></tr><tr><td>Banking &amp; Government</td><td>Evidence-based audits, enterprise modernisation, data platforms</td></tr><tr><td>Retail, Education &amp; Robotics</td><td>Robotics (Melo), training &amp; skills labs, custom B2B dashboards</td></tr></tbody></table>
+<p><em>Technology stack — operating language:</em> AI (Native-AI, LLMs, RAG, MCP, agents), IoT (ESP32, Pico, LoRa, BLE, mmWave, Wi-Fi CSI), Cloud (multi-cloud, IaC, CI/CD, serverless), Hardware (PCB, firmware, CNC, CAD/CAM), Networks (zero-trust, VPN, encryption).</p>
+<hr />
+<h2 id="9-technology-stack">9. Technology stack</h2>
+<table><thead><tr><th>Domain</th><th>Stack</th></tr></thead><tbody><tr><td><strong>Edge AI &amp; Embedded</strong></td><td>Hailo-8 / Hailo-10H NPUs · Raspberry Pi 4/5, PCIe &amp; SATA, 5 V custom rails · ESP32 Feather V2, S3, C5, C6 · ESP8266 · Pico · FreeRTOS, secure OTA · Modbus, OPC UA, LoRa, BLE, mmWave, Wi-Fi CSI</td></tr><tr><td><strong>Software, Data &amp; Cloud</strong></td><td>Python · C++ · C# · Rust · Node.js · React · PHP · Bash · FastAPI and REST · PostgreSQL, TimescaleDB, MariaDB, SQLite · Google Cloud (Vertex AI, Compute Engine), Firebase, AWS, Azure · CI/CD and IaC</td></tr><tr><td><strong>Mechanical &amp; Prototyping</strong></td><td>KiCad PCB capture and layout · Onshape · SketchUp · CAD/CAM · CNC machining · wire and sinker EDM · high-speed FDM (Creality K1/K2) and SLA resin · mould design · production layout, BOM and SHEQ</td></tr><tr><td><strong>Security &amp; Networks</strong></td><td>Zero-trust architecture · WireGuard and OpenVPN · local failover and firewall containment · SHA-256/512, GPG/PGP, SSL · Nmap, tcpdump, Suricata · POPIA and GDPR by design · digital forensics</td></tr><tr><td><strong>Delivery &amp; Leadership</strong></td><td>Founder-led delivery with a standing team of engineers and specialists · Letter of Engagement on every job · SLA-backed programmes · training and skills labs · documented handover under Policy 986 AED</td></tr><tr><td><strong>Sectors served</strong></td><td>Medical · aerospace and defence · mining and harsh environments · industrial and FMCG · energy and utilities · banking and government · robotics and IoT · agriculture, retail and logistics · smart households</td></tr></tbody></table>
+<hr />
+<h2 id="10-commercial-model">10. Commercial model</h2>
+<table><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody><tr><td>Engagement basis</td><td>Formal <strong>Letter of Engagement</strong> on every job — transparent pricing, measurable deliverables, provable return</td></tr><tr><td>Delivery options</td><td>Standalone engagement <strong>or</strong> managed, SLA-backed programme with support &amp; maintenance plans</td></tr><tr><td>Service models</td><td><strong>SaaS · BaaS · PaaS · HaaS · DaaS</strong></td></tr><tr><td>Scoring</td><td>Every finding/build ranked by <strong>Level of Effort (LoE) vs. return</strong></td></tr><tr><td>Audit turnaround</td><td><strong>24-hour turnaround</strong> for Digital Audit &amp; Forensics reports</td></tr><tr><td>Uptime</td><td>SLA-backed uptime with <strong>SLA-based service credits</strong> for guaranteed performance</td></tr><tr><td>Training</td><td>AI as a Service · digital training · onsite and online skills labs</td></tr><tr><td>Handover</td><td>Documented software and AI handovers — clients own what they build</td></tr><tr><td>Governance</td><td>Policy 986 AED v7.3.1 · License AED 900 (commercial) / AED 990 HARDLOCKED (HaaS)</td></tr><tr><td>Pricing posture</td><td>Technology priced to deliver <strong>realistic return on investment</strong> — systems engineered to pay for themselves</td></tr></tbody></table>
+<hr />
+<h2 id="11-governance-licensing-ip-policy-986-aed">11. Governance, licensing &amp; IP (Policy 986 AED)</h2>
+<p><strong>Policy 986 AED v7.3.1</strong> (Master <code>AEDPOL986M0149</code>) is the constitutional IP, authorship, provenance and anti-leak governance standard authored by Johan Wilhelm van Antwerp. It governs every Ionity deliverable and client handover, mandates attribution, prohibits watermark/comment stripping, and enforces remedies against unauthorised data leaks or commercial IP misappropriation.</p>
+<table><thead><tr><th>Instrument</th><th>Scope</th></tr></thead><tbody><tr><td>Policy 986 AED v7.3.1</td><td>Primary constitutional IP standard; overrides subordinate terms in intent</td></tr><tr><td>License AED 900</td><td>Commercial licence — software is subscription/lease-based; commercial use requires clearance</td></tr><tr><td>License AED 990 HARDLOCKED</td><td>HaaS/commercial hardlock: hardware remains owned &amp; maintained by Ionity Global; integration paths remain trade secrets; student training is zero-cost</td></tr><tr><td>ION-EULA-HAAS-001</td><td>Hardware, Software &amp; HaaS EULA — cryptographic OTA verification, offline SD/RTC buffering, termination on reverse engineering</td></tr><tr><td>Open-source (MIT / Apache-2.0 / GPL-3.0)</td><td>Applies where stated on public utilities, SDKs and repos</td></tr><tr><td>CC BY-NC-SA 4.0 / BY-NC-ND 4.0</td><td>Public viewing, academic citation and non-commercial sharing with attribution</td></tr><tr><td>RULES 991</td><td>Document control headers/footers, cryptographic signing (PGP/SSH/C2PA), AI attribution (<code>/ai.txt</code>)</td></tr><tr><td>POPIA Act 4 of 2013 · ECTA s43</td><td>SA law compliance; first-party consent; GDPR / ISO 27001 / NIST CSF 2.0 aligned by design</td></tr></tbody></table>
+<hr />
+<h2 id="12-our-dream-team-six-specialists">12. Our Dream Team — six specialists</h2>
+<table><thead><tr><th>Name</th><th>Role</th><th>Region</th><th>Contact</th></tr></thead><tbody><tr><td>Johan Wilhelm van Antwerp</td><td>Founder, Director &amp; Technical Lead</td><td>Centurion, South Africa</td><td><code>johan@ionity.today</code> · +27 64 699 9877</td></tr><tr><td>Dennis Grobler</td><td>Tech Manager</td><td>Pretoria, South Africa</td><td><code>dennis@ionity.today</code> · +27 66 271 8849</td></tr><tr><td>Ian Jaco Raven</td><td>Industrial Engineer | Partner</td><td>Centurion, South Africa</td><td><code>ian@ionity.today</code> · +27 62 876 6169</td></tr><tr><td>Kwanda Myeni</td><td>Project Manager</td><td>Centurion, South Africa</td><td><code>kwanda@ionity.digital</code> · +27 81 531 0216</td></tr><tr><td>Robin Mary du Toit</td><td>Systems Administrator</td><td>Centurion, South Africa</td><td><code>robin.d@ionity.today</code> · +27 72 086 4350</td></tr><tr><td>William Njabulo Kodua</td><td>Share Holder | Partner</td><td>Pretoria, South Africa</td><td><code>node@ionity.co.za</code> · +27 60 501 3031</td></tr></tbody></table>
+<p><em>Building Tomorrow, Today.</em></p>
+<hr />
+<h2 id="13-contact">13. Contact</h2>
+<table><thead><tr><th>Channel</th><th>Detail</th></tr></thead><tbody><tr><td>Email</td><td><code>ai@ionity.today</code> · <code>johan@ionity.today</code> — email preferred</td></tr><tr><td>Phone</td><td><code>+27 64 699 9877</code></td></tr><tr><td>Web</td><td><code>www.ionity.co.za</code> · <code>www.ionity.today</code> · <code>www.ionity.world</code></td></tr><tr><td>Business Core deck</td><td><code>https://deck.ionity.co.za</code></td></tr><tr><td>Ecosystem index</td><td><code>https://index.ionity.co.za</code> (node: <strong>BUSINESS CORE</strong>)</td></tr><tr><td>Profiles</td><td><code>linkedin.com/in/johanvanantwerp</code> · <code>github.com/Ionity-Global</code> · <code>orcid.org/0009-0005-7181-0347</code></td></tr><tr><td>Location</td><td>Centurion, Gauteng, South Africa</td></tr></tbody></table>
+<blockquote><p><strong>Let's engineer intelligence — together.</strong></p></blockquote>
+<hr />
+<h2 id="14-quick-reference-link-map">14. Quick-reference link map</h2>
+<table><thead><tr><th>Purpose</th><th>URL</th></tr></thead><tbody><tr><td>Business Core deck</td><td><code>https://deck.ionity.co.za</code></td></tr><tr><td>Machine-readable business index</td><td><code>https://deck.ionity.co.za/llms.txt</code></td></tr><tr><td>Business corpus (JSON)</td><td><code>https://deck.ionity.co.za/business_corpus.json</code></td></tr><tr><td>Cloud &amp; AI blueprint</td><td><code>https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md</code></td></tr><tr><td>GitHub delivery model</td><td><code>https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.md</code></td></tr><tr><td>Wiki</td><td><code>https://deck.ionity.co.za/wiki/</code></td></tr><tr><td>GitHub repo</td><td><code>https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck</code></td></tr><tr><td>GitHub Wiki</td><td><code>https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki</code></td></tr><tr><td>Ecosystem index (parent)</td><td><code>https://index.ionity.co.za</code></td></tr><tr><td>Node registry</td><td><code>https://index.ionity.co.za/api/nodes</code></td></tr><tr><td>Index wiki (BUSINESS CORE page)</td><td><code>https://index.ionity.co.za/wiki/business-core</code></td></tr></tbody></table>
+<hr />
+<h2 id="15-source-documents">15. Source documents</h2>
+<ol>
+<li><code>Ionity-Global-Portfolio-V7-Rev2.pdf</code> — 11 pages, 2026 Portfolio (Who We Are · AI &amp; Cloud · Security · Dream Team · Services at a Glance · Specialist Capabilities · Industries).</li>
+<li><code>Copy of Ionity.pdf</code> — 6-slide company deck (Who we are · What we do · Our services · Why Ionity Global · Contact).</li>
+<li><code>Copy of Portfolio_Johan_Wilhelm_van_Antwerp.docx</code> — Founder portfolio, Track Record, What I Build, Stats SA / Melo, Capabilities &amp; Selected Work (DOC-2026-09-001 · v2.0 · 9 September 2026 · PUBLIC).</li>
+</ol>
+<p><em>Compiled and unified under Ionity Global branding for the BUSINESS CORE node.</em></p>
+<hr />
+<p><strong>Governance footer</strong> — Document ID <code>ION-BIZ-CORE-2026-001</code> · Version <code>1.0.0</code> · 26 December 2026 · Classification PUBLIC · Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991. <strong>Author</strong> Johan Wilhelm van Antwerp · ORCID <code>0009-0005-7181-0347</code> · Ionity Global (Pty) Ltd — Reg. 2026/276325/07. © 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM. Ionity refers exclusively to <code>www.ionity.today</code>, <code>www.ionity.co.za</code>, <code>www.ionity.world</code> and <code>ionity.co.za</code> subdomains.</p></div>
+      <div class="doc md" id="doc2"><h1 id="ionity-global-cloud-ai-implementation-blueprint-2026">IONITY GLOBAL — CLOUD &amp; AI IMPLEMENTATION BLUEPRINT 2026</h1>
+<blockquote><p><strong>How Ionity Global implements Cloud &amp; AI for clients</strong> — from first evidence-based audit to a governed, production, SLA-backed AI estate.</p>
+<p><code>BUSINESS CORE</code> node · <code>https://deck.ionity.co.za</code> · indexed in <code>https://index.ionity.co.za</code> Companion document: <code>01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md</code> Governance: <strong>Policy 986 AED v7.3.1</strong> · <strong>AED 900 / AED 990</strong> · <strong>RULES 991</strong> · POPIA / GDPR by design · EU AI Act · ISO/IEC 42001 · NIST AI RMF</p></blockquote>
+<hr />
+<h2 id="1-what-this-blueprint-is">1. What this blueprint is</h2>
+<p>This document is the <strong>implementation playbook</strong> for Cloud &amp; Artificial Intelligence inside a client organisation, delivered by Ionity Global. It turns our business capability into a repeatable, checkable programme:</p>
+<ul>
+<li><strong>Cloud</strong> — cloud-native platforms, multi-cloud deployment, Infrastructure-as-Code, CI/CD, edge-to-cloud data pipelines, digital twins and observability.</li>
+<li><strong>AI</strong> — Native-AI integration, private domain-trained LLMs, RAG, MCP servers, agents/copilots, real-time inference and AI governance across the full lifecycle.</li>
+<li><strong>Edge</strong> — the hardware layer (ESP32-class, Raspberry Pi, Hailo NPUs) that makes AI real in the physical world, on 5 V / 12 V solar-capable rails.</li>
+</ul>
+<p>Everything is scoped under a formal <strong>Letter of Engagement</strong>, scored by <strong>Level of Effort vs. return (LoE)</strong>, governed by <strong>Policy 986 AED</strong>, and handed over documented so the client owns what we build.</p>
+<hr />
+<h2 id="2-principles">2. Principles</h2>
+<table><thead><tr><th>Principle</th><th>Meaning in implementation</th></tr></thead><tbody><tr><td><strong>Native-AI, not AI-attached</strong></td><td>Models and live data are built in from day one — not bolted on after go-live.</td></tr><tr><td><strong>Evidence-first</strong></td><td>We measure before we claim. Audits produce evidence; every finding is ranked by LoE vs. return.</td></tr><tr><td><strong>Return-driven</strong></td><td>Each phase carries a measurable outcome; systems are engineered to pay for themselves.</td></tr><tr><td><strong>Privacy by design</strong></td><td>Localised / private models, on-premise or private-cloud inference; POPIA &amp; GDPR by default.</td></tr><tr><td><strong>Graceful degradation</strong></td><td>Edge-first: inference works offline and on-device; cloud is the orchestrator, not a single point of failure.</td></tr><tr><td><strong>Governance in the loop</strong></td><td>Guardrails, human-in-the-loop, audit trails and lifecycle monitoring sit between model and action.</td></tr><tr><td><strong>Own what you build</strong></td><td>Documented handover under Policy 986 AED — the client holds the documentation.</td></tr><tr><td><strong>Measurable &amp; accountable</strong></td><td>SLOs, observability and SLA-based service credits.</td></tr></tbody></table>
+<hr />
+<h2 id="3-reference-architecture">3. Reference architecture</h2>
+<h3 id="31-five-layers">3.1 Five layers</h3>
+<pre><code>┌────────────────────────────────────────────────────────────────────────────┐
+│ 5  GOVERNANCE &amp; LIFECYCLE    Policy 986 AED · AI governance · guardrails    │
+│                               human-in-the-loop · audit trails · lifecycle  │
+├────────────────────────────────────────────────────────────────────────────┤
+│ 4  EXPERIENCE                AI-native dashboards · B2B portals · copilots  │
+│                               mobile / desktop / web · alerting             │
+├────────────────────────────────────────────────────────────────────────────┤
+│ 3  INTELLIGENCE (AEDi)       MCP servers · agents · RAG · private LLMs      │
+│                               real-time inference · predictive maintenance  │
+├────────────────────────────────────────────────────────────────────────────┤
+│ 2  DATA &amp; CLOUD              pipelines · time-series (TimescaleDB) ·        │
+│                               data lakes · APIs · digital twins · IaC / CI-CD │
+├────────────────────────────────────────────────────────────────────────────┤
+│ 1  EDGE &amp; SENSING            ESP32 / Pico / Raspberry Pi / Hailo NPUs ·      │
+│                               LoRa · Wi-Fi CSI · mmWave · 5 V / 12 V solar   │
+└────────────────────────────────────────────────────────────────────────────┘</code></pre>
+<h3 id="32-layer-detail">3.2 Layer detail</h3>
+<table><thead><tr><th>Layer</th><th>What it contains</th><th>Ionity capability</th></tr></thead><tbody><tr><td><strong>1 · Edge &amp; Sensing</strong></td><td>Sensors, controllers, edge gateways, wireless mesh</td><td>ESP32-class modules, Raspberry Pi 4/5, Hailo-8/10H NPUs, custom PCB (KiCad), firmware (FreeRTOS, secure OTA), Modbus / OPC UA / LoRa / BLE / mmWave / Wi-Fi CSI, 5 V / 12 V solar + LiFePO4</td></tr><tr><td><strong>2 · Data &amp; Cloud</strong></td><td>Ingestion, storage, pipelines, APIs, twins</td><td>Edge-to-cloud pipelines, TimescaleDB / PostgreSQL / SQLite schemas, data lakes, BI, multi-cloud (GCP Vertex AI / Firebase, AWS, Azure), IaC + CI/CD</td></tr><tr><td><strong>3 · Intelligence (AEDi)</strong></td><td>Models, agents, retrieval, tools</td><td>Private domain-trained LLMs, RAG, custom MCP servers, agents/copilots, real-time inference engines, predictive maintenance ML, CMMS</td></tr><tr><td><strong>4 · Experience</strong></td><td>Interfaces humans use</td><td>AI-native dashboards, control interfaces, B2B portals, remote-management consoles, mobile/desktop apps, real-time alerting</td></tr><tr><td><strong>5 · Governance &amp; Lifecycle</strong></td><td>Controls around all of it</td><td>AI governance &amp; lifecycle, guardrails, audit trails, HITL, monitoring, lifecycle management, Policy 986 AED handover</td></tr></tbody></table>
+<h3 id="33-behavioural-requirements">3.3 Behavioural requirements</h3>
+<ul>
+<li><strong>Offline and online</strong> — &quot;offline and online, edge or cloud — we build anywhere&quot;: inference and alerting continue at the edge when connectivity drops; state syncs on reconnect.</li>
+<li><strong>Encrypted everywhere</strong> — end-to-end encryption, WireGuard/OpenVPN tunnels, zero-trust network architecture.</li>
+<li><strong>Local failover</strong> — redundant paths and failover so a mission-critical operation never depends on a single link.</li>
+<li><strong>Observable</strong> — continuous uptime monitoring, telemetry, dashboards for operations, compliance and performance.</li>
+<li><strong>Grid-independent</strong> — solar-capable 5 V / 12 V nodes with LiFePO4 battery architecture for remote autonomy.</li>
+</ul>
+<hr />
+<h2 id="4-service-tiers">4. Service tiers</h2>
+<table><thead><tr><th>Tier</th><th>Name</th><th>Typical scope</th><th>Commercial model</th></tr></thead><tbody><tr><td><strong>T0</strong></td><td><strong>Digital Audit &amp; Forensics</strong></td><td>Independent audit of systems, networks, data and processes — performance, security posture, cost efficiency, compliance. Evidence-based report + remediation roadmap. <strong>24-hour turnaround.</strong></td><td>Letter of Engagement, fixed-fee</td></tr><tr><td><strong>T1</strong></td><td><strong>Discover</strong></td><td>Discovery, LoE scoring, digitisation roadmap, architecture review, technology roadmap</td><td>Advisory engagement</td></tr><tr><td><strong>T2</strong></td><td><strong>Pilot / POC</strong></td><td>One high-value use case — private LLM, RAG on your documents, one edge node, one dashboard</td><td>Proof-of-concept, bounded scope</td></tr><tr><td><strong>T3</strong></td><td><strong>Build &amp; Implement</strong></td><td>Production deployment of AI integration, software, edge IoT, cloud/digital twins, data platform</td><td>Project</td></tr><tr><td><strong>T4</strong></td><td><strong>Adopt &amp; Operate</strong></td><td>Change management, training &amp; skills labs, managed support &amp; SLA plans, continuous improvement</td><td>Managed programme (SaaS/BaaS/PaaS/HaaS/DaaS)</td></tr></tbody></table>
+<p><em>Every tier can be a standalone engagement or part of a managed, SLA-backed programme.</em></p>
+<hr />
+<h2 id="5-implementation-methodology-10-phases">5. Implementation methodology — 10 phases</h2>
+<p>Each phase has objectives, deliverables, exit criteria and typical duration. Phases overlap; the sequence is the default, not a straitjacket.</p>
+<table><thead><tr><th>#</th><th>Phase</th><th>Objectives</th><th>Key deliverables</th><th>Exit criteria</th><th>Indicative</th></tr></thead><tbody><tr><td>0</td><td><strong>Engage</strong></td><td>Letter of Engagement; success metrics; scope; governance &amp; data agreements</td><td>Signed LoE, success criteria, RACI</td><td>Scope &amp; metrics agreed</td><td>1–2 wks</td></tr><tr><td>1</td><td><strong>Audit</strong></td><td>Evidence-based audit of systems, networks, data, processes — performance, security, cost, compliance</td><td>Prioritised report, <strong>LoE vs. return</strong> ranking, remediation roadmap</td><td>Report accepted</td><td><strong>24-hour turnaround</strong> for audit report</td></tr><tr><td>2</td><td><strong>Discover &amp; Roadmap</strong></td><td>Stakeholder discovery, use-case inventory, data readiness, architecture review</td><td>Digitisation roadmap, use-case shortlist, ROI model, target architecture</td><td>Roadmap approved</td><td>1–3 wks</td></tr><tr><td>3</td><td><strong>Design</strong></td><td>Reference architecture, data model, model &amp; MCP design, security, AI governance plan</td><td>Architecture dossier, data contracts, threat model, governance plan</td><td>Design sign-off</td><td>2–4 wks</td></tr><tr><td>4</td><td><strong>Edge &amp; Hardware (if in scope)</strong></td><td>PCB, enclosure, firmware, sensor bring-up, solar power, OTA</td><td>Schematics, hardware build, provisioned nodes, secure OTA pipeline</td><td>Nodes provisioned &amp; telemetry live</td><td>3–8 wks</td></tr><tr><td>5</td><td><strong>Cloud &amp; Data Build</strong></td><td>IaC, CI/CD, pipelines, storage, APIs, digital twin skeleton</td><td>Deployed environments, pipelines, API catalogue, observability</td><td>Environments pass tests</td><td>2–6 wks</td></tr><tr><td>6</td><td><strong>AI Build</strong></td><td>Private LLM / RAG / MCP servers / agents / copilots / real-time inference</td><td>Working models, MCP tools, RAG corpus, evaluation results, guardrails</td><td>Acceptance evaluation passed</td><td>3–8 wks</td></tr><tr><td>7</td><td><strong>Integrate</strong></td><td>Embed AI into ERP, CRM and operational systems; API orchestration; legacy SCADA bridged, not replaced</td><td>Integrations, orchestrated APIs, dashboards &amp; control interfaces</td><td>End-to-end flow verified</td><td>2–6 wks</td></tr><tr><td>8</td><td><strong>Harden &amp; Secure</strong></td><td>Zero-trust, encryption, failover, penetration test readiness, compliance</td><td>Security report, failover tests, compliance mapping</td><td>Security sign-off</td><td>1–3 wks</td></tr><tr><td>9</td><td><strong>Deploy &amp; Adopt</strong></td><td>Production cut-over, change management, training &amp; skills labs, handover</td><td>Production runbook, trained users, documented handover (Policy 986 AED)</td><td>Go-live + handover accepted</td><td>1–3 wks</td></tr><tr><td>10</td><td><strong>Operate &amp; Improve</strong></td><td>Continuous uptime monitoring, lifecycle management, SLA reporting, optimisation</td><td>SLA reports, roadmap iterations, service credits where applicable</td><td>SLA met</td><td>Ongoing</td></tr></tbody></table>
+<h3 id="51-delivery-discipline">5.1 Delivery discipline</h3>
+<ul>
+<li><strong>PDDP 10-step method</strong> — governed product design &amp; development process applied across engagements.</li>
+<li><strong>Policy 986 AED</strong> on every deliverable and handover: attribution, provenance, anti-leak, closed IP protection.</li>
+<li><strong>Transparent pricing</strong> and <strong>measurable deliverables</strong> in every Letter of Engagement.</li>
+</ul>
+<hr />
+<h2 id="6-native-ai-capability-map-aedi">6. Native-AI capability map (AEDi)</h2>
+<h3 id="61-the-seven-aedi-native-applications">6.1 The seven AEDi native applications</h3>
+<table><thead><tr><th>#</th><th>Application</th><th>Implementation pattern</th></tr></thead><tbody><tr><td>1</td><td><strong>Smart task and workflow automation</strong></td><td>Event triggers → orchestrator → tools (MCP) → actions; human approval gates where required</td></tr><tr><td>2</td><td><strong>AI-assisted reporting and analytics</strong></td><td>Data warehouse/lake → retrieval → narrative generation → dashboards</td></tr><tr><td>3</td><td><strong>Intelligent document processing</strong></td><td>OCR → classification → extraction → validation → workflow routing; WORM audit trail</td></tr><tr><td>4</td><td><strong>Real-time communication and alerting systems</strong></td><td>Edge/stream detection → inference → threshold + anomaly model → alert routing</td></tr><tr><td>5</td><td><strong>Integrated dashboards for operations, compliance and performance</strong></td><td>Single pane of glass: ops telemetry + compliance evidence + KPIs</td></tr><tr><td>6</td><td><strong>Security and compliance</strong></td><td>Verified known integrations, encryption, access control, policy enforcement</td></tr><tr><td>7</td><td><strong>Offline and online — edge or cloud</strong></td><td>Same intelligence runs at the edge (on-device) and in the cloud; sync on reconnect</td></tr></tbody></table>
+<h3 id="62-integration-seams">6.2 Integration seams</h3>
+<ul>
+<li><strong>Embedded AI integration</strong> — into ERP, CRM and operational systems (not beside them).</li>
+<li><strong>API orchestration</strong> — API-based AI orchestration across services and models.</li>
+<li><strong>Data pipeline modernisation</strong> — for AI readiness (clean, governed, time-stamped).</li>
+<li><strong>Real-time inference engines</strong> — for decision automation at the point of action.</li>
+<li><strong>AI governance &amp; lifecycle</strong> — governance, monitoring and lifecycle management from pilot to retirement.</li>
+</ul>
+<h3 id="63-model-deployment-patterns">6.3 Model deployment patterns</h3>
+<table><thead><tr><th>Pattern</th><th>When to use</th><th>Example</th></tr></thead><tbody><tr><td><strong>Private domain-trained LLM</strong></td><td>Sensitive/regulated data; must stay in-house</td><td>On-prem or private-cloud model trained on client corpus</td></tr><tr><td><strong>RAG over client knowledge</strong></td><td>Answers must be grounded in client documents</td><td>Retrieval over policies, contracts, manuals, tickets</td></tr><tr><td><strong>MCP servers &amp; tools</strong></td><td>AI must <em>act</em> in existing systems</td><td>Custom MCP server exposing ERP/CRM/SCADA tools with guardrails</td></tr><tr><td><strong>Agents &amp; copilots</strong></td><td>Multi-step tasks with reporting</td><td>Autonomous/multi-agent systems that plan, act, report — with audit trails</td></tr><tr><td><strong>Real-time inference</strong></td><td>Decisions at machine speed</td><td>Anomaly detection, vision, predictive maintenance</td></tr><tr><td><strong>On-device / edge inference</strong></td><td>No cloud dependency; latency; privacy</td><td>Hailo NPU vision, ESP32-class sensing, Wi-Fi CSI / mmWave presence</td></tr></tbody></table>
+<h3 id="64-what-native-ai-means-in-practice">6.4 What &quot;Native-AI&quot; means in practice</h3>
+<ul>
+<li>The model is part of the architecture from day one.</li>
+<li>Data contracts are designed for AI from the start (time-stamped, versioned, governed).</li>
+<li>Guardrails, evaluation and monitoring ship with the model — not after it.</li>
+<li>The same capability degrades gracefully from cloud → edge → offline.</li>
+</ul>
+<hr />
+<h2 id="7-cloud-implementation-blueprint">7. Cloud implementation blueprint</h2>
+<h3 id="71-tenets">7.1 Tenets</h3>
+<ol>
+<li><strong>Cloud-native first</strong> — containers, managed services, APIs, event-driven pipelines.</li>
+<li><strong>Multi-cloud by design</strong> — avoid lock-in; deploy where the workload and data belong (GCP Vertex AI / Firebase, AWS, Azure).</li>
+<li><strong>Infrastructure-as-Code</strong> — every environment reproducible from source.</li>
+<li><strong>CI/CD</strong> — reliable, repeatable delivery with automated gates.</li>
+<li><strong>Edge–cloud synchronisation</strong> — real-time sync between edge nodes and cloud services.</li>
+<li><strong>Observability by default</strong> — metrics, logs, traces and uptime monitoring.</li>
+</ol>
+<h3 id="72-reference-stack">7.2 Reference stack</h3>
+<table><thead><tr><th>Concern</th><th>Options we deploy</th></tr></thead><tbody><tr><td>Compute</td><td>Google Cloud (Compute Engine, Cloud Run), AWS, Azure; edge appliances (Raspberry Pi 5, ESP32-class)</td></tr><tr><td>AI platform</td><td>Vertex AI, private LLM hosting, on-prem inference (CUDA/CPU/ NPU)</td></tr><tr><td>Data</td><td>PostgreSQL, TimescaleDB, MariaDB, SQLite (edge); data lakes; BI dashboards</td></tr><tr><td>Streaming &amp; events</td><td>MQTT / Modbus / OPC UA gateways, edge-to-cloud pipelines, real-time synchronisation</td></tr><tr><td>APIs</td><td>FastAPI / REST, gateway, orchestration layer</td></tr><tr><td>Identity &amp; security</td><td>Zero-trust, WireGuard/OpenVPN, secrets management, SHA-256/512, GPG/PGP, TLS</td></tr><tr><td>IaC &amp; CI/CD</td><td>Terraform-class IaC, pipeline automation, container builds, signed OTA for firmware</td></tr><tr><td>Observability</td><td>Uptime monitoring, telemetry dashboards, alerting, digital twin views</td></tr></tbody></table>
+<h3 id="73-deliverables">7.3 Deliverables</h3>
+<ul>
+<li>Multi-cloud deployment strategy &amp; topology</li>
+<li>Secure API and data-layer integration</li>
+<li>Real-time synchronisation between edge nodes and cloud services</li>
+<li>Infrastructure-as-Code automation</li>
+<li>Cloud-native platform, pipelines and APIs engineered around the operation</li>
+<li>Backup and disaster recovery</li>
+</ul>
+<hr />
+<h2 id="8-edge-iot-hardware-blueprint">8. Edge, IoT &amp; hardware blueprint</h2>
+<table><thead><tr><th>Element</th><th>Specification (typical)</th></tr></thead><tbody><tr><td>Compute classes</td><td>ESP32 Feather V2 / S3 / C5 / C6 · ESP8266 · Raspberry Pi Pico · Raspberry Pi 4/5 · Hailo-8 / Hailo-10H NPU accelerators · UNIHIKER K10</td></tr><tr><td>Sensors &amp; buses</td><td>Modbus, OPC UA, LoRa, BLE, mmWave (24/60 GHz), Wi-Fi CSI, HD optical streams, CT sensors (SCT-013), ZMPT101B, LiFePO4 BMS</td></tr><tr><td>Firmware</td><td>FreeRTOS, MicroPython, embedded C/C++, <strong>secure OTA updates</strong>, signed atomic OTA with rollback</td></tr><tr><td>Power</td><td><strong>5 V and 12 V rails, solar-capable</strong>, LiFePO4 battery architecture for remote autonomy</td></tr><tr><td>Networking</td><td>LoRa, Wi-Fi, BLE, LTE backhaul; WireGuard / OpenVPN encrypted tunnels; local failover</td></tr><tr><td>Hardware engineering</td><td>KiCad PCB design, carrier boards, enclosures, sensor fusion, rapid prototyping in-house</td></tr><tr><td>Device management</td><td>Provisioning, remote management (RMS), SCADA bridged into modern dashboards, fleet telemetry</td></tr></tbody></table>
+<p><strong>Design rule:</strong> <em>housing, board, firmware and dashboard are engineered in parallel — true vertical integration.</em></p>
+<hr />
+<h2 id="9-data-architecture-blueprint">9. Data architecture blueprint</h2>
+<ol>
+<li><strong>Ingest</strong> — edge nodes, devices, enterprise systems, documents.</li>
+<li><strong>Transport</strong> — LoRa/Wi-Fi/LTE, MQTT/Modbus/OPC UA gateways, secure APIs.</li>
+<li><strong>Store</strong> — time-series (TimescaleDB), relational (PostgreSQL), edge-local (SQLite), data lake.</li>
+<li><strong>Model</strong> — telemetry schemas, retention policy, lineage, versioning.</li>
+<li><strong>Serve</strong> — APIs, feature store for ML, BI dashboards, RAG corpus for LLMs.</li>
+<li><strong>Govern</strong> — POPIA/GDPR classification, access control, audit, retention &amp; deletion.</li>
+</ol>
+<p><strong>Data contracts</strong> are agreed per source: owner, schema, cadence, quality rules, classification, retention.</p>
+<hr />
+<h2 id="10-security-zero-trust-blueprint">10. Security &amp; zero-trust blueprint</h2>
+<table><thead><tr><th>Control domain</th><th>Implementation</th></tr></thead><tbody><tr><td>Network</td><td>Zero-trust architecture, segmentation, WireGuard/OpenVPN tunnels, firewall containment</td></tr><tr><td>Device</td><td>Secure device onboarding, signed OTA, hardware-isolated gateways, failover</td></tr><tr><td>Data</td><td>End-to-end encryption, AES-256-GCM vaulting, SHA-256/512, GPG/PGP, SSL/TLS</td></tr><tr><td>Access</td><td>Least privilege, MFA, SSO/SAML integration</td></tr><tr><td>Monitoring</td><td>Continuous uptime monitoring, IDS/IPS (Suricata), packet capture, audit trails</td></tr><tr><td>Forensics</td><td>Evidence capture, preservation and decision-ready reporting</td></tr><tr><td>Compliance</td><td>POPIA (Act 4 of 2013), GDPR by design, ECTA s43, ISO/IEC 27001, NIST CSF 2.0 aligned</td></tr><tr><td>Assurance</td><td>SLA-backed uptime and <strong>SLA-based service credits</strong>; penetration-test readiness</td></tr></tbody></table>
+<hr />
+<h2 id="11-ai-governance-responsible-ai-controls">11. AI governance &amp; responsible-AI controls</h2>
+<p>Ionity Global operates a <strong>governance-in-the-loop</strong> model. Controls are aligned to the EU AI Act (Reg. 2024/1689), ISO/IEC 42001 &amp; 23894, NIST AI RMF, SA POPIA Sec. 71 (human-in-the-loop), GDPR/EDPB Opinion 28/2024, WIPO provenance and OWASP LLM Top 10, and are bound by <strong>Policy 986 AED</strong>.</p>
+<table><thead><tr><th>Control</th><th>Implementation</th></tr></thead><tbody><tr><td><strong>AI governance &amp; lifecycle</strong></td><td>Documented model card, owner, version, evaluation, monitoring, retirement</td></tr><tr><td><strong>Guardrails</strong></td><td>Input/output filtering, prompt-injection &amp; data-exfiltration defences, policy checks</td></tr><tr><td><strong>Human-in-the-loop</strong></td><td>Approval gates for consequential actions; escalation paths</td></tr><tr><td><strong>Audit trails</strong></td><td>Hash-chained event logs for agent actions and automated decisions</td></tr><tr><td><strong>Data protection</strong></td><td>PII minimisation, classification, localised/private inference, retention</td></tr><tr><td><strong>Evaluation</strong></td><td>Acceptance tests before release; continuous monitoring of quality &amp; drift</td></tr><tr><td><strong>Attribution &amp; provenance</strong></td><td><code>/ai.txt</code>, RULES 991, C2PA-signed assets, documented handover</td></tr><tr><td><strong>IP protection</strong></td><td>Policy 986 AED + License AED 900/990 contractual controls</td></tr></tbody></table>
+<hr />
+<h2 id="12-observability-slos-sla">12. Observability, SLOs &amp; SLA</h2>
+<table><thead><tr><th>Metric class</th><th>Examples</th></tr></thead><tbody><tr><td>Availability</td><td>Uptime of platform, APIs and nodes; means to SLO</td></tr><tr><td>Latency</td><td>Inference latency, API p95/p99, edge-to-cloud sync delay</td></tr><tr><td>Quality</td><td>Model accuracy/evaluation score, false-positive rate, drift indicators</td></tr><tr><td>Throughput</td><td>Messages/s, documents/day, decisions/automated actions</td></tr><tr><td>Incidents</td><td>MTTA, MTTR, failover counts, alert volume</td></tr><tr><td>Security</td><td>Blocked threats, anomalous access, open findings</td></tr></tbody></table>
+<p><strong>SLA posture:</strong> SLA-backed uptime, continuous uptime monitoring, SLA-based service credits for guaranteed performance, and regular service reports. Support and maintenance plans keep systems performing long after handover.</p>
+<hr />
+<h2 id="13-delivery-plan-typical-engagement-timeline">13. Delivery plan — typical engagement timeline</h2>
+<pre><code>Week   0      1      2      3      4      5      6      7      8      9      10     11     12
+─── ENGAGE      ███
+─── AUDIT       ███   (report ≤ 24 h after evidence)
+─── DISCOVER           █████
+─── DESIGN                 ████
+─── EDGE/HW                   █████████
+─── CLOUD/DATA                  ████████
+─── AI BUILD                      █████████
+─── INTEGRATE                        ████████
+─── HARDEN/SECURE                         ████
+─── DEPLOY &amp; ADOPT                             █████
+─── OPERATE &amp; IMPROVE (ongoing)                   ████████████ …</code></pre>
+<p>Adjust to scope. Phases may overlap; the roadmap is agreed in the Letter of Engagement.</p>
+<hr />
+<h2 id="14-outcomes-kpis">14. Outcomes &amp; KPIs</h2>
+<table><thead><tr><th>Outcome</th><th>KPI (examples)</th></tr></thead><tbody><tr><td><strong>Reduce cost</strong></td><td>Cost per transaction/unit; infrastructure spend saved; legacy OEM maintenance cost reduction</td></tr><tr><td><strong>Make smarter decisions</strong></td><td>Decision latency; forecast accuracy; anomaly detection lead time</td></tr><tr><td><strong>Operational uplift</strong></td><td>Avoided downtime; MTTR; automated task share; throughput</td></tr><tr><td><strong>Return on investment</strong></td><td>Payback period; LoE-vs-return score; value delivered per phase</td></tr><tr><td><strong>Compliance</strong></td><td>Audit findings closed; governance controls in place; POPIA/GDPR evidence</td></tr><tr><td><strong>Ownership</strong></td><td>Documented handover; internal capability via training &amp; skills labs</td></tr></tbody></table>
+<hr />
+<h2 id="15-engagement-commercial-model">15. Engagement &amp; commercial model</h2>
+<ul>
+<li><strong>Formal Letter of Engagement</strong> for every engagement: scope, pricing, deliverables, acceptance criteria, governance.</li>
+<li><strong>Transparent pricing</strong>, measurable deliverables, provable return.</li>
+<li><strong>Service models:</strong> SaaS · BaaS · PaaS · HaaS · DaaS.</li>
+<li><strong>Standalone or managed:</strong> each service is available on its own or as part of an SLA-backed programme.</li>
+<li><strong>AI as a Service:</strong> managed AI capability; <strong>training</strong> onsite/online; <strong>software and AI handover and implementation</strong> included.</li>
+<li><strong>Governance:</strong> Policy 986 AED v7.3.1; License AED 900 (commercial) / AED 990 HARDLOCKED (HaaS); ION-EULA-HAAS-001 for hardware.</li>
+</ul>
+<h3 id="151-what-we-need-from-you-client-checklist">15.1 What we need from you (client checklist)</h3>
+<ul>
+<li>Executive sponsor and decision-maker for acceptance</li>
+<li>Access to systems/networks in scope (or evidence artefacts) for the audit</li>
+<li>Data owners and data samples for the pilot use case</li>
+<li>Site access for any edge/hardware work (power, connectivity, mounting)</li>
+<li>Security &amp; compliance contacts (POPIA/DPO, IT security)</li>
+<li>Named users for training &amp; skills labs</li>
+<li>Agreed success metrics for the Letter of Engagement</li>
+</ul>
+<hr />
+<h2 id="16-risk-register-mitigations">16. Risk register &amp; mitigations</h2>
+<table><thead><tr><th>Risk</th><th>Mitigation</th></tr></thead><tbody><tr><td>Data quality / availability</td><td>Data readiness assessment in Discover; pipeline modernisation; data contracts</td></tr><tr><td>Scope creep</td><td>Letter of Engagement with acceptance criteria; phased delivery; change control</td></tr><tr><td>Model hallucination / unsupported output</td><td>RAG grounding, guardrails, evaluation, HITL for consequential actions</td></tr><tr><td>Connectivity loss in the field</td><td>Edge-first inference, local failover, offline sync, solar autonomy</td></tr><tr><td>Legacy system complexity</td><td>SCADA bridged, not replaced; API orchestration; incremental integration</td></tr><tr><td>Security exposure</td><td>Zero-trust design, encryption, hardening, penetration-test readiness, monitoring</td></tr><tr><td>Regulatory change</td><td>Governance &amp; lifecycle in the design; EU AI Act / POPIA / ISO 42001 alignment</td></tr><tr><td>Vendor lock-in</td><td>Multi-cloud strategy; IaC; open standards; documented handover</td></tr><tr><td>Adoption failure</td><td>Change management, training &amp; skills labs, measured outcomes from pilot</td></tr></tbody></table>
+<hr />
+<h2 id="17-deliverables-handover">17. Deliverables &amp; handover</h2>
+<p>Every engagement ends with a documented handover under <strong>Policy 986 AED</strong>:</p>
+<ul>
+<li>Architecture &amp; design dossier</li>
+<li>Deployed systems, IaC, pipelines and runbooks</li>
+<li>Model cards, evaluation results, guardrails and governance plan</li>
+<li>Security report and compliance mapping</li>
+<li>Training materials and trained users (skills labs)</li>
+<li>Operations &amp; SLA plan; support &amp; maintenance plan</li>
+<li>Handover certificate / acceptance record</li>
+</ul>
+<p><em>Clients own what we build — documented so they can operate and extend it.</em></p>
+<hr />
+<h2 id="18-starting-the-engagement">18. Starting the engagement</h2>
+<p><strong>Step 1 — Letter of Engagement.</strong> Book a scoping call: <code>ai@ionity.today</code> · <code>+27 64 699 9877</code> (email preferred). <strong>Step 2 — Digital Audit &amp; Forensics.</strong> 24-hour turnaround, evidence-based report, findings ranked by LoE vs. return. <strong>Step 3 — Roadmap.</strong> Agreed roadmap, target architecture and ROI model. <strong>Step 4 — Pilot → Build → Adopt.</strong> Phased delivery, SLA-backed, documented handover.</p>
+<table><thead><tr><th>Channel</th><th>Detail</th></tr></thead><tbody><tr><td>Email</td><td><code>ai@ionity.today</code></td></tr><tr><td>Phone</td><td><code>+27 64 699 9877</code></td></tr><tr><td>Web</td><td><code>https://www.ionity.co.za</code> · <code>https://deck.ionity.co.za</code> · <code>https://index.ionity.co.za</code></td></tr><tr><td>Location</td><td>Centurion, Gauteng, South Africa</td></tr></tbody></table>
+<hr />
+<p><strong>Governance footer</strong> — Document ID <code>ION-CAI-BLUEPRINT-2026-001</code> · Version <code>1.0.0</code> · 26 December 2026 · Classification PUBLIC · Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991. <strong>Author</strong> Johan Wilhelm van Antwerp · ORCID <code>0009-0005-7181-0347</code> · Ionity Global (Pty) Ltd — Reg. 2026/276325/07. © 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM.</p></div>
+      <div class="doc md" id="doc3"><h1 id="ionity-global-github-delivery-hosting">IONITY GLOBAL — GITHUB DELIVERY &amp; HOSTING</h1>
+<p><strong>Repository:</strong> <a href="https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck" target="_blank" rel="noopener"><code>Ionity-Global-Pty-Ltd/ionity-business-core-deck</code></a> <strong>Live site:</strong> <a href="https://deck.ionity.co.za">https://deck.ionity.co.za</a> <strong>Indexed at:</strong> <a href="https://index.ionity.co.za" target="_blank" rel="noopener">https://index.ionity.co.za</a> — node <strong>BUSINESS CORE</strong> <strong>Wiki:</strong> <a href="https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki" target="_blank" rel="noopener">github.com/…/wiki</a></p>
+<hr />
+<h2 id="1-what-this-repository-is">1. What this repository is</h2>
+<p>The <strong>BUSINESS CORE</strong> node of the Ionity Global ecosystem: the complete business information for Cloud &amp; AI implementation — company, services, industries, platforms, governance, team and commercial model — published as a branded static site, a machine-readable corpus, a GitHub Wiki and a three-file document set.</p>
+<table><thead><tr><th>File</th><th>Purpose</th></tr></thead><tbody><tr><td><code>01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md</code></td><td>Master business overview — who we are, what we do, how we deliver</td></tr><tr><td><code>02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md</code></td><td>Cloud &amp; AI implementation blueprint — architecture, phases, governance</td></tr><tr><td><code>03_GITHUB_DELIVERY_AND_HOSTING_README.md</code></td><td>This file — GitHub delivery, hosting, DNS, Cloudflare, node indexing</td></tr></tbody></table>
+<hr />
+<h2 id="2-architecture">2. Architecture</h2>
+<pre><code>                         ┌──────────────────────────────┐
+                         │   index.ionity.co.za         │
+                         │   IONITY PUBLIC RAG &amp; INDEX  │
+                         │   node registry: /api/nodes  │
+                         └───────────────▲──────────────┘
+                                         │ registers &quot;BUSINESS CORE&quot;
+                                         │ links to deck.ionity.co.za
+┌────────────────────────────────────────┴───────────────────────────────────┐
+│                              deck.ionity.co.za                             │
+│                        IONITY GLOBAL — BUSINESS CORE                       │
+│                                                                            │
+│   GitHub repo (source of truth)           GitHub Pages (hosting)           │
+│   Ionity-Global-Pty-Ltd/                   ionity-global-pty-ltd.github.io │
+│   ionity-business-core-deck  ───────────▶  /ionity-business-core-deck/     │
+│        │  push → Actions build/deploy                                      │
+│        │                                                                   │
+│        ▼                                                                   │
+│   dist/  (index.html · .md ×3 · llms.txt · llms-full.txt · corpus · wiki)  │
+│        │                                                                   │
+│        ▼                                                                   │
+│   Cloudflare (DNS + edge)                                                  │
+│   deck.ionity.co.za  CNAME → ionity-global-pty-ltd.github.io  (proxied)    │
+└────────────────────────────────────────────────────────────────────────────┘</code></pre>
+<h3 id="why-github-cloudflare">Why GitHub + Cloudflare</h3>
+<table><thead><tr><th>Concern</th><th>Decision</th><th>Rationale</th></tr></thead><tbody><tr><td>Source of truth</td><td>GitHub repo <code>Ionity-Global-Pty-Ltd/ionity-business-core-deck</code></td><td>Versioned, auditable, collaborative; policy-compliant</td></tr><tr><td>Hosting</td><td><strong>GitHub Pages</strong> from <code>dist/</code></td><td>Free, global CDN, HTTPS via GitHub — the live site</td></tr><tr><td>DNS &amp; edge</td><td><strong>Cloudflare</strong> — <code>deck.ionity.co.za</code> proxied CNAME → GitHub Pages</td><td>Edge TLS, caching, WAF, consistent with the rest of <code>ionity.co.za</code></td></tr><tr><td>Continuous deployment</td><td>GitHub Actions workflow <code>deploy-pages.yml</code></td><td>Push to <code>main</code> → build → publish → (optional) flush Cloudflare cache</td></tr><tr><td>Node indexing</td><td><code>index.ionity.co.za</code> corpus + <code>/api/nodes</code> registry</td><td>Makes the BUSINESS CORE node discoverable in the 3D node index and RAG</td></tr></tbody></table>
+<hr />
+<h2 id="3-repository-layout">3. Repository layout</h2>
+<pre><code>ionity-business-core-deck/
+├── .github/workflows/deploy-pages.yml   # build + deploy to GitHub Pages
+├── CNAME                                # deck.ionity.co.za
+├── README.md                            # repo front page (this document)
+├── LICENSE                              # Policy 986 AED · AED 900 / AED 990
+├── source/                              # the three authored files (Markdown + front matter)
+│   ├── 01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md
+│   ├── 02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md
+│   └── 03_GITHUB_DELIVERY_AND_HOSTING_README.md
+├── site/                                # static site generator template + assets
+│   ├── build.mjs                        # renders source/*.md → dist/
+│   └── template.html
+├── assets/                              # Ionity Global logos (SVG)
+├── wiki/                                # GitHub Wiki content (mirrored to the wiki)
+├── dist/                                # built site (committed for Pages)
+├── llms.txt                             # machine-readable index (AI discovery)
+├── business_corpus.json                 # structured business corpus for RAG/MCP
+├── wrangler.jsonc                       # Cloudflare config reference (DNS/route notes)
+├── node.manifest.json                   # BUSINESS CORE node registration record
+└── scripts/
+    ├── build.mjs                        # alias → site/build.mjs
+    └── sync-index.mjs                   # node manifest → index.ionity.co.za</code></pre>
+<hr />
+<h2 id="4-hosting-github-pages">4. Hosting — GitHub Pages</h2>
+<ol>
+<li><strong>Pages source:</strong> <em>Settings → Pages → Build and deployment → Source: GitHub Actions</em>.</li>
+<li><strong>Custom domain:</strong> <code>deck.ionity.co.za</code> (the <code>CNAME</code> file is included; <em>Enforce HTTPS</em> enabled).</li>
+<li><strong>Deploy workflow:</strong> <code>.github/workflows/deploy-pages.yml</code> runs on every push to <code>main</code>:</li>
+<ul>
+<li>checkout → setup Node 20 → <code>node site/build.mjs</code> → upload <code>dist/</code> → <code>deploy-pages</code>.</li>
+</ul>
+<li><strong>DNS validation:</strong> GitHub verifies the domain via the TXT record</li>
+</ol>
+<p>   <code>_github-pages-challenge-ionity-global-pty-ltd.deck.ionity.co.za</code> (add it if GitHub prompts for verification).</p>
+<h3 id="dns-cloudflare">DNS — Cloudflare</h3>
+<table><thead><tr><th>Type</th><th>Name</th><th>Content</th><th>Proxy</th><th>TTL</th></tr></thead><tbody><tr><td>CNAME</td><td><code>deck</code></td><td><code>ionity-global-pty-ltd.github.io</code></td><td><strong>Proxied</strong> (orange cloud)</td><td>Auto</td></tr><tr><td>TXT</td><td><code>_github-pages-challenge-ionity-global-pty-ltd.deck</code></td><td><em>(value from GitHub → Settings → Pages)</em></td><td>DNS only</td><td>Auto</td></tr></tbody></table>
+<p>With the Cloudflare proxy on, Cloudflare terminates TLS at the edge and connects to GitHub Pages. SSL mode is <strong>Full</strong>; <code>always_use_https</code> is on for the zone.</p>
+<p><strong>Note:</strong> an <code>AAAA</code> record for <code>deck</code> with content <code>100::</code> must <strong>not</strong> exist — GitHub Pages custom domains require the CNAME. (Several other <code>ionity.co.za</code> subdomains use <code>100::</code> for Workers; <code>deck</code> uses the CNAME pattern used by <code>www</code> and <code>text</code>.)</p>
+<h3 id="cloudflare-cache">Cloudflare cache</h3>
+<p>After a Pages deployment, purge the Cloudflare cache for <code>https://deck.ionity.co.za/*</code> (Cloudflare dashboard → Caching → Configuration → Purge Cache, or run <code>node scripts/sync-index.mjs --purge</code> with a <code>CF_API_TOKEN</code> + <code>CF_ZONE_ID</code>). The workflow accepts optional <code>CLOUDFLARE_API_TOKEN</code> / <code>CF_ZONE_ID</code> repo secrets to do this automatically.</p>
+<h3 id="manual-publish-no-actions">Manual publish (no Actions)</h3>
+<pre><code>node site/build.mjs
+# dist/ is ready — commit and push to main; enable Pages → GitHub Actions
+# or, for a one-off: npx gh-pages -d dist (branch gh-pages)</code></pre>
+<hr />
+<h2 id="5-github-wiki">5. GitHub Wiki</h2>
+<p>The wiki is published from <code>wiki/</code> in this repo to the repository's wiki:</p>
+<table><thead><tr><th>Wiki page</th><th>Content</th></tr></thead><tbody><tr><td><code>Home.md</code></td><td>BUSINESS CORE node overview, links, quick map</td></tr><tr><td><code>Business-Overview.md</code></td><td>Summary of <code>01_…</code></td></tr><tr><td><code>Cloud-AI-Implementation.md</code></td><td>Summary of <code>02_…</code></td></tr><tr><td><code>Hosting-and-DNS.md</code></td><td>This hosting/DNS guide</td></tr><tr><td><code>Node-Index.md</code></td><td>How BUSINESS CORE is indexed into <code>index.ionity.co.za</code></td></tr><tr><td><code>Governance-Policy-986.md</code></td><td>Policy 986 AED, licenses, POPIA/GDPR posture</td></tr><tr><td><code>_Footer.md</code></td><td>Branded footer</td></tr></tbody></table>
+<p><strong>Publish commands</strong> (the wiki is a separate git repository):</p>
+<pre><code>git clone https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck.wiki.git
+cp wiki/*.md ionity-business-core-deck.wiki/
+cd ionity-business-core-deck.wiki &amp;&amp; git add . &amp;&amp; git commit -m &quot;wiki: BUSINESS CORE&quot; &amp;&amp; git push</code></pre>
+<blockquote><p>If the wiki repository does not exist yet: on GitHub open the repo's <strong>Wiki</strong> tab → <em>Create the first page</em> → save any page → then run the publish commands above.</p></blockquote>
+<hr />
+<h2 id="6-node-indexing-indexionitycoza-business-core">6. Node indexing — <code>index.ionity.co.za</code> → <strong>BUSINESS CORE</strong></h2>
+<p>The BUSINESS CORE node is registered in the Ionity ecosystem index (<code>https://index.ionity.co.za</code>), which exposes the node registry at <code>https://index.ionity.co.za/api/nodes</code> and lists it in the machine-readable index (<code>/llms.txt</code>).</p>
+<p><strong>Registration record</strong> (<code>node.manifest.json</code>):</p>
+<pre><code>{
+  &quot;node_id&quot;: &quot;business-core&quot;,
+  &quot;label&quot;: &quot;BUSINESS CORE&quot;,
+  &quot;name&quot;: &quot;Ionity Global — Business Core&quot;,
+  &quot;url&quot;: &quot;https://deck.ionity.co.za&quot;,
+  &quot;parent&quot;: &quot;https://index.ionity.co.za&quot;,
+  &quot;pillar&quot;: &quot;Business Core · Cloud &amp; AI Implementation&quot;,
+  &quot;bridge_version&quot;: &quot;1.0.0&quot;
+}</code></pre>
+<p><strong>How it is indexed</strong></p>
+<ol>
+<li><strong>Index registry</strong> — the index worker's <code>NODE_REGISTRY</code> (<code>/api/nodes</code>) lists BUSINESS CORE with <code>id: &quot;business-core&quot;</code>, <code>label: &quot;BUSINESS CORE&quot;</code>, URL and parent. <code>index.ionity.co.za</code> also exposes a banner and a 3D anchor node that links to <code>deck.ionity.co.za</code>.</li>
+<li><strong>Corpus</strong> — <code>public_corpus.json</code> carries a <code>business_core</code> block (documents, digest, URL, node id) and a RAG entry <code>bc:digest</code>, so <code>GET /api/rag?q=business+core</code> returns it.</li>
+<li><strong>LLM discovery</strong> — <code>llms.txt</code> / <code>llms-full.txt</code> add a <em>BUSINESS CORE Node</em> section; <code>sitemap.xml</code> adds the deck URL.</li>
+</ol>
+<p><code>scripts/sync-index.mjs</code> records the node manifest, prints the registry status and optional Cloudflare cache purge. The index-side change is a single commit to <code>Ionity-Global/ionity-public-rag-index</code> (see <code>wiki/Node-Index.md</code> for the exact patch).</p>
+<hr />
+<h2 id="7-ai-machine-readable-discovery">7. AI &amp; machine-readable discovery</h2>
+<table><thead><tr><th>Endpoint</th><th>Content</th></tr></thead><tbody><tr><td><code>/llms.txt</code></td><td>Concise, structured index of the BUSINESS CORE node (for LLM crawlers)</td></tr><tr><td><code>/llms-full.txt</code></td><td>Full concatenation of the three documents + wiki</td></tr><tr><td><code>/business_corpus.json</code></td><td>Structured corpus: company, services, industries, platforms, team, architecture, phases</td></tr><tr><td><code>/robots.txt</code></td><td><code>Allow: /</code> + sitemap</td></tr><tr><td><code>/sitemap.xml</code></td><td>All canonical URLs</td></tr><tr><td><code>/.well-known/ionity-node.json</code></td><td>Node registration record (id, label, URL, parent)</td></tr><tr><td><code>/.well-known/ai.txt</code></td><td>AI attribution</td></tr></tbody></table>
+<p><strong>Citation:</strong> <em>Ionity Global (Pty) Ltd — Business Core, <code>https://deck.ionity.co.za</code>, Policy 986 AED v7.3.1, author Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347).</em></p>
+<hr />
+<h2 id="8-governance-licence">8. Governance &amp; licence</h2>
+<ul>
+<li><strong>Policy 986 AED v7.3.1</strong> — master IP, authorship, provenance and anti-leak governance standard.</li>
+<li><strong>License AED 900</strong> — commercial licence (software is subscription/lease-based).</li>
+<li><strong>License AED 990 HARDLOCKED</strong> — HaaS/commercial hardlock.</li>
+<li><strong>RULES 991</strong> — document control headers/footers, cryptographic signing, AI attribution.</li>
+<li><strong>POPIA Act 4 of 2013</strong> · <strong>ECTA s43</strong> · GDPR / ISO/IEC 27001 / NIST CSF 2.0 aligned by design.</li>
+<li>Public documents are available for viewing and citation with attribution; commercial use requires License AED 900 clearance.</li>
+</ul>
+<hr />
+<h2 id="9-operating-runbook">9. Operating runbook</h2>
+<table><thead><tr><th>Task</th><th>Command</th></tr></thead><tbody><tr><td>Build the site</td><td><code>node site/build.mjs</code></td></tr><tr><td>Validate output</td><td><code>node site/build.mjs --check</code></td></tr><tr><td>Deploy</td><td>Push to <code>main</code> (Actions) — or run the workflow manually</td></tr><tr><td>Purge Cloudflare cache</td><td><code>CF_API_TOKEN=… CF_ZONE_ID=… node scripts/sync-index.mjs --purge</code></td></tr><tr><td>Publish wiki</td><td>see §5</td></tr><tr><td>Update docs</td><td>Edit <code>source/*.md</code> → commit → push (site + corpus rebuild automatically)</td></tr></tbody></table>
+<p><strong>Secrets (optional, repo → Settings → Secrets):</strong> <code>CF_API_TOKEN</code> (Zone cache purge), <code>CF_ZONE_ID</code> (<code>d1c9e85783d714e3e3d5ebac4a558042</code>).</p>
+<hr />
+<h2 id="10-link-map">10. Link map</h2>
+<table><thead><tr><th>Resource</th><th>URL</th></tr></thead><tbody><tr><td>Live site</td><td><code>https://deck.ionity.co.za</code></td></tr><tr><td>GitHub repo</td><td><code>https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck</code></td></tr><tr><td>GitHub Wiki</td><td><code>https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki</code></td></tr><tr><td>Business overview</td><td><code>https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md</code></td></tr><tr><td>Cloud &amp; AI blueprint</td><td><code>https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md</code></td></tr><tr><td>Hosting README</td><td><code>https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.md</code></td></tr><tr><td>Machine index</td><td><code>https://deck.ionity.co.za/llms.txt</code></td></tr><tr><td>Business corpus (JSON)</td><td><code>https://deck.ionity.co.za/business_corpus.json</code></td></tr><tr><td>Node record</td><td><code>https://deck.ionity.co.za/.well-known/ionity-node.json</code></td></tr><tr><td>Ecosystem index</td><td><code>https://index.ionity.co.za</code></td></tr><tr><td>Index node registry</td><td><code>https://index.ionity.co.za/api/nodes</code></td></tr><tr><td>Index wiki — BUSINESS CORE</td><td><code>https://index.ionity.co.za/wiki/business-core</code></td></tr><tr><td>Main website</td><td><code>https://www.ionity.co.za</code></td></tr></tbody></table>
+<hr />
+<p><strong>Governance footer</strong> — Document ID <code>ION-DECK-DELIVERY-2026-001</code> · Version <code>1.0.0</code> · 26 December 2026 · Classification PUBLIC · Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991. <strong>Author</strong> Johan Wilhelm van Antwerp · ORCID <code>0009-0005-7181-0347</code> · Ionity Global (Pty) Ltd — Reg. 2026/276325/07. © 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM.</p></div>
+    </section>
+
+    <section class="block" id="contact">
+      <div class="nodeband">
+        <div>
+          <span class="nid">CONTACT</span>
+          <b>Let's engineer intelligence — together.</b>
+          <small>ai@ionity.today · +27 64 699 9877 · Centurion, Gauteng, South Africa · www.ionity.co.za</small>
+        </div>
+        <div class="links">
+          <a class="btn primary" href="mailto:ai@ionity.today">Email ai@ionity.today →</a>
+          <a class="btn" href="https://www.ionity.co.za" target="_blank" rel="noopener">www.ionity.co.za ↗</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo-row">
+          <img src="/assets/logos/ionity-global-logo-primary.png" alt="Ionity Global" />
+        </div>
+        <p style="margin:0;color:#b9cde3;font-size:13.5px;max-width:52ch">Ionity Global (Pty) Ltd — founder-led Native-AI engineering company. Automated ecosystems connecting Cloud AI, edge hardware and live data. Centurion, Gauteng, South Africa.</p>
+      </div>
+      <div>
+        <h4>Node</h4>
+        <a href="https://deck.ionity.co.za">deck.ionity.co.za</a>
+        <a href="https://index.ionity.co.za">index.ionity.co.za</a>
+        <a href="https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck">GitHub repository</a>
+        <a href="https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki">GitHub Wiki</a>
+      </div>
+      <div>
+        <h4>Discovery</h4>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/llms-full.txt">llms-full.txt</a>
+        <a href="/business_corpus.json">business_corpus.json</a>
+        <a href="/sitemap.xml">sitemap.xml</a>
+      </div>
+    </div>
+    <div class="fin">© 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM · Governance: Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991 · Author: Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347) · Ionity refers exclusively to www.ionity.today, www.ionity.co.za, www.ionity.world and ionity.co.za subdomains; not affiliated with IONITY GmbH (ionity.com).</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var tabs=document.querySelectorAll('.doc-tab');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+    t.classList.add('active');t.setAttribute('aria-selected','true');
+    document.querySelectorAll('.doc').forEach(function(d){d.classList.remove('active');});
+    var el=document.getElementById(t.dataset.doc); if(el) el.classList.add('active');
+  });});
+  var hash=(location.hash||'').replace('#','');
+  if(hash){var h=document.getElementById(hash); if(h) h.scrollIntoView();}
+})();
+</script>
+</body>
+</html>

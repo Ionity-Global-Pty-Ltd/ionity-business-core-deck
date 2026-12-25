@@ -1,0 +1,1 @@
+**IONITY GLOBAL — BUSINESS CORE** · `deck.ionity.co.za` · node `BUSINESS CORE` → [index.ionity.co.za](https://index.ionity.co.za) · Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991 · © 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd — Author: Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347)

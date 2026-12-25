@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>IONITY GLOBAL — BUSINESS CORE · Cloud &amp; AI Implementation</title>
+<meta name="description" content="Ionity Global (Pty) Ltd — BUSINESS CORE node of the Ionity ecosystem: business overview, Cloud &amp; AI implementation blueprint and GitHub delivery &amp; hosting. Native-AI, Edge IoT, Cloud. Centurion, South Africa." />
+<meta name="author" content="Johan Wilhelm van Antwerp — Ionity Global (Pty) Ltd" />
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+<meta name="theme-color" content="#0a1628" />
+<link rel="canonical" href="https://deck.ionity.co.za/" />
+<link rel="icon" type="image/svg+xml" href="/assets/logos/ionity-global-logo-primary.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Ionity Global — BUSINESS CORE" />
+<meta property="og:title" content="IONITY GLOBAL — BUSINESS CORE · Cloud &amp; AI Implementation" />
+<meta property="og:description" content="The business core of Ionity Global (Pty) Ltd — who we are, what we do, and how Cloud &amp; AI implementation is delivered. Node BUSINESS CORE → index.ionity.co.za" />
+<meta property="og:url" content="https://deck.ionity.co.za/" />
+<meta property="og:image" content="https://deck.ionity.co.za/assets/logos/ionity-brand-hero.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="IONITY GLOBAL — BUSINESS CORE" />
+<meta name="twitter:description" content="Cloud &amp; AI implementation, Native-AI, Edge IoT — Ionity Global (Pty) Ltd, Centurion, South Africa." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.ionity.co.za/#organization",
+      "name": "Ionity Global (Pty) Ltd",
+      "alternateName": ["Ionity Global", "Ionity", "Antwerp Designs", "AEDi"],
+      "url": "https://www.ionity.co.za",
+      "email": "ai@ionity.today",
+      "telephone": "+27 64 699 9877",
+      "foundingDate": "2018",
+      "founder": {"@type": "Person", "name": "Johan Wilhelm van Antwerp", "identifier": "https://orcid.org/0009-0005-7181-0347"},
+      "address": {"@type": "PostalAddress", "addressLocality": "Centurion", "addressRegion": "Gauteng", "addressCountry": "ZA"},
+      "sameAs": ["https://www.ionity.co.za", "https://www.ionity.today", "https://index.ionity.co.za", "https://deck.ionity.co.za", "https://github.com/Ionity-Global-Pty-Ltd", "https://github.com/Ionity-Global", "https://orcid.org/0009-0005-7181-0347"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://deck.ionity.co.za/#website",
+      "name": "Ionity Global — BUSINESS CORE",
+      "url": "https://deck.ionity.co.za/",
+      "publisher": {"@id": "https://www.ionity.co.za/#organization"},
+      "isPartOf": {"@type": "WebSite", "name": "Ionity Ecosystem Index", "url": "https://index.ionity.co.za"}
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "IONITY GLOBAL — Business Core: Business Overview & Cloud and AI Implementation 2026",
+      "datePublished": "2026-12-26",
+      "author": {"@type": "Person", "name": "Johan Wilhelm van Antwerp", "identifier": "https://orcid.org/0009-0005-7181-0347"},
+      "publisher": {"@id": "https://www.ionity.co.za/#organization"},
+      "about": ["Cloud implementation", "Artificial Intelligence implementation", "Native-AI", "Edge AI", "IoT", "MCP", "RAG", "Zero-Trust Security"]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ion-blue:#0079e3; --ion-blue-deep:#0a51ab; --ion-cyan:#00b8e6; --ion-amber:#ff9500;
+  --ink:#0a1628; --ink-2:#0f1f38; --ink-3:#152a47; --line:rgba(120,170,255,.18);
+  --txt:#e9f2ff; --muted:#9db3cf; --card:rgba(15,31,56,.82); --good:#21d07a;
+  --mono:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--ink);color:var(--txt);font:16px/1.65 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:
+   radial-gradient(1100px 620px at 88% -12%,rgba(0,120,227,.34),transparent 60%),
+   radial-gradient(900px 560px at -8% 112%,rgba(255,149,0,.14),transparent 60%),
+   radial-gradient(700px 420px at 50% 40%,rgba(0,184,230,.08),transparent 70%),
+   linear-gradient(180deg,#071120,#040a14 70%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.37;
+  background-image:linear-gradient(rgba(120,170,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(120,170,255,.07) 1px,transparent 1px);
+  background-size:56px 56px;
+  -webkit-mask-image:radial-gradient(ellipse at 50% 8%,#000 0,rgba(0,0,0,.55) 45%,transparent 88%);
+  mask-image:radial-gradient(ellipse at 50% 8%,#000 0,rgba(0,0,0,.55) 45%,transparent 88%)}
+a{color:var(--ion-cyan)}
+a:hover{color:#7fe6ff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(6,13,25,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;min-width:0}
+.brand img{height:46px;width:auto;border-radius:10px;background:#fff;padding:4px 8px;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.brand b{display:block;font-size:13px;letter-spacing:.22em;text-transform:uppercase;line-height:1.15}
+.brand small{display:block;font:600 9.5px/1.2 var(--mono);letter-spacing:.2em;color:var(--ion-cyan);text-transform:uppercase;margin-top:3px}
+nav.top-nav{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+nav.top-nav a,nav.top-nav button{font:600 11.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:9px 10px;border:1px solid transparent;border-radius:8px;background:none;cursor:pointer}
+nav.top-nav a:hover,nav.top-nav button:hover{color:#fff;border-color:var(--line);background:rgba(0,120,227,.12)}
+nav.top-nav a.cta{color:#fff;background:linear-gradient(135deg,var(--ion-blue),var(--ion-blue-deep));border-color:transparent}
+nav.top-nav a.cta:hover{filter:brightness(1.12)}
+
+/* hero */
+.hero{padding:54px 0 26px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;font:700 10.5px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--ion-cyan);border:1px solid rgba(0,184,230,.34);background:rgba(0,184,230,.08);padding:7px 11px;border-radius:99px}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--good);box-shadow:0 0 10px var(--good);display:inline-block}
+h1{font-size:clamp(34px,5.2vw,64px);line-height:1.02;margin:16px 0 10px;letter-spacing:-.02em;font-weight:800}
+h1 .ion{background:linear-gradient(90deg,#3ea8ff,#7fe6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .gl{color:var(--ion-amber)}
+.hero p.lede{font-size:clamp(16px,1.6vw,19px);color:#c6d8ee;max-width:62ch;margin:0 0 20px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 12.5px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;text-decoration:none;padding:12px 16px;border-radius:10px;border:1px solid var(--line);color:var(--txt);background:rgba(15,31,56,.7)}
+.btn:hover{border-color:var(--ion-cyan);color:#fff}
+.btn.primary{background:linear-gradient(135deg,var(--ion-blue),var(--ion-blue-deep));border-color:transparent;color:#fff}
+.btn.amber{background:linear-gradient(135deg,#ff9500,#c96a00);border-color:transparent;color:#141414}
+.hero-art{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5);background:#0b1830}
+.hero-art img{display:block;width:100%;height:auto}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
+.fact{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px 14px}
+.fact b{display:block;font:800 22px/1 var(--sans);color:#fff;letter-spacing:-.01em}
+.fact span{display:block;margin-top:6px;font:600 10px/1.35 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* sections */
+section.block{padding:34px 0 8px}
+.eyebrow{font:700 11px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--ion-amber);margin:0 0 8px}
+h2.sec{font-size:clamp(24px,3vw,36px);line-height:1.12;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--muted);max-width:80ch;margin:0 0 18px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{position:relative;border:1px solid var(--line);background:var(--card);border-radius:16px;padding:22px 20px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--ion-blue),var(--ion-cyan) 60%,var(--ion-amber))}
+.card .num{font:800 11px/1 var(--mono);letter-spacing:.14em;color:var(--ion-cyan)}
+.card h3{margin:2px 0 0;font-size:19px;line-height:1.2}
+.card p{margin:0;color:#b9cde3;font-size:14.5px}
+.card .meta{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap;padding-top:10px}
+.tag{font:600 10px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ion-cyan);border:1px solid rgba(0,184,230,.3);border-radius:99px;padding:5px 8px}
+.tag.amber{color:var(--ion-amber);border-color:rgba(255,149,0,.36)}
+.card a.go{margin-top:12px;font:700 11.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:#fff}
+.card a.go:hover{color:var(--ion-cyan)}
+
+/* node link */
+.nodeband{border:1px solid var(--line);background:linear-gradient(135deg,rgba(0,121,227,.18),rgba(10,81,171,.08));border-radius:18px;padding:20px 22px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:26px 0 6px}
+.nodeband .nid{font:700 11px/1 var(--mono);letter-spacing:.2em;color:var(--ion-cyan);text-transform:uppercase}
+.nodeband b{display:block;font-size:20px;margin-top:6px}
+.nodeband small{display:block;color:var(--muted);margin-top:4px;font-size:13px}
+.nodeband .links{display:flex;gap:8px;flex-wrap:wrap}
+
+/* doc panel */
+.doc-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.doc-tab{font:700 11.5px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:rgba(15,31,56,.7);border:1px solid var(--line);border-radius:9px;padding:11px 13px;cursor:pointer}
+.doc-tab:hover{color:#fff}
+.doc-tab.active{color:#fff;border-color:var(--ion-cyan);background:rgba(0,121,227,.22)}
+.doc{display:none}
+.doc.active{display:block}
+.md{font-size:15.5px;color:#d5e3f5;max-width:110ch}
+.md h1{font-size:clamp(26px,3vw,38px);margin:18px 0 8px}
+.md h2{font-size:clamp(21px,2.3vw,28px);margin:34px 0 10px;padding-top:14px;border-top:1px solid var(--line);letter-spacing:-.01em}
+.md h3{font-size:18px;margin:24px 0 8px;color:#fff}
+.md h4{font-size:15px;margin:18px 0 6px;color:var(--ion-cyan);text-transform:uppercase;letter-spacing:.08em}
+.md p{color:#c6d8ee}
+.md strong{color:#fff}
+.md a{word-break:break-word}
+.md blockquote{margin:14px 0;padding:12px 16px;border-left:3px solid var(--ion-amber);background:rgba(255,149,0,.07);border-radius:0 10px 10px 0;color:#e9f2ff}
+.md blockquote p{margin:0;color:#e9f2ff}
+.md ul,.md ol{padding-left:22px}
+.md li{margin:5px 0;color:#c6d8ee}
+.md code{font:12.5px/1.5 var(--mono);background:rgba(0,184,230,.1);border:1px solid rgba(0,184,230,.18);padding:2px 6px;border-radius:6px;color:#9fe8ff}
+.md pre{background:#040a15;border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow:auto;font:12.5px/1.55 var(--mono);color:#bde9dd;margin:14px 0}
+.md pre code{background:none;border:0;padding:0;color:inherit;font-size:inherit}
+.md table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px;display:block;overflow-x:auto}
+.md th,.md td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.md th{background:rgba(0,121,227,.16);color:#fff;font:700 11px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.md tr:nth-child(even) td{background:rgba(15,31,56,.45)}
+.md hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+.md .frontmatter{display:none}
+
+/* footer */
+footer{margin-top:46px;border-top:1px solid var(--line);background:rgba(4,10,20,.7);padding:32px 0 48px}
+.foot-grid{display:grid;grid-template-columns:1.3fr .7fr .7fr;gap:24px}
+footer h4{font:700 10.5px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--ion-cyan);margin:0 0 10px}
+footer a{color:#c6d8ee;text-decoration:none;display:block;padding:3px 0;font-size:13.5px}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .fin{font:600 11px/1.6 var(--mono);letter-spacing:.04em;color:var(--muted);margin-top:22px;border-top:1px solid var(--line);padding-top:14px}
+footer .logo-row{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+footer .logo-row img{height:40px;background:#fff;border-radius:9px;padding:3px 7px}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.top-nav a:not(.cta){display:none}
+}
+@media (max-width:640px){
+  .cards{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .brand img{height:38px}
+  nav.top-nav{display:none}
+  .hero{padding-top:30px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="Ionity Global — Business Core">
+      <img src="/assets/logos/ionity-global-logo-primary.png" alt="Ionity Global logo" />
+      <span><b>IONITY GLOBAL</b><small>Business Core · Cloud &amp; AI</small></span>
+    </a>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="#documents">Documents</a>
+      <a href="#index">Node Index</a>
+      <a href="https://index.ionity.co.za" target="_blank" rel="noopener">index.ionity.co.za ↗</a>
+      <a class="cta" href="#contact">Let's Talk ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker"><i></i> BUSINESS CORE NODE · INDEXED → index.ionity.co.za</span>
+          <h1><span class="ion">IONITY</span> <span class="gl">GLOBAL</span><br/>Business Core</h1>
+          <p class="lede">The complete business information of Ionity Global (Pty) Ltd for <strong>Cloud &amp; AI implementation</strong> — who we are, what we do, how we deliver, and how we index into the wider Ionity ecosystem.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#documents">Open the Documents →</a>
+            <a class="btn" href="/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md" target="_blank" rel="noopener">Raw Markdown ↗</a>
+            <a class="btn amber" href="https://index.ionity.co.za" target="_blank" rel="noopener">Ionity Index ↗</a>
+          </div>
+          <div class="facts">
+            <div class="fact"><b>2018</b><span>Est. Antwerp Designs</span></div>
+            <div class="fact"><b>18</b><span>Services at a glance</span></div>
+            <div class="fact"><b>16</b><span>Specialist capabilities</span></div>
+            <div class="fact"><b>3</b><span>Core documents</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="/assets/logos/ionity-brand-hero.png" alt="Ionity Global — business core" loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="documents">
+      <p class="eyebrow">The BUSINESS CORE document set</p>
+      <h2 class="sec">Three files. One node.</h2>
+      <p class="sub">Each file is available as Markdown on the GitHub repository, as a rendered document below, and as a direct URL on <code>deck.ionity.co.za</code>. The same content is indexed in <code>index.ionity.co.za</code> under the node name <strong>BUSINESS CORE</strong>.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="num">FILE 01 · BUSINESS OVERVIEW</span>
+          <h3>Ionity Global — Business Overview 2026</h3>
+          <p>Who we are, corporate lineage, mission &amp; vision, Native-AI capability, 18 services, 16 specialist capabilities, platforms, industries, tech stack, commercial model, Policy 986 AED, the Dream Team and contact.</p>
+          <div class="meta"><span class="tag">16 sections</span><span class="tag amber">ION-BIZ-CORE-2026-001</span></div>
+          <a class="go" href="https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/blob/main/source/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md" target="_blank" rel="noopener">GitHub source ↗</a>
+          <a class="go" href="/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md" target="_blank" rel="noopener">deck.ionity.co.za URL ↗</a>
+        </article>
+        <article class="card">
+          <span class="num">FILE 02 · CLOUD &amp; AI BLUEPRINT</span>
+          <h3>Cloud &amp; AI Implementation Blueprint 2026</h3>
+          <p>Reference architecture (5 layers), service tiers T0–T4, 10-phase methodology, AEDi native applications, model deployment patterns, cloud, edge, data, zero-trust and AI governance blueprints, SLOs, timeline, KPIs and risk register.</p>
+          <div class="meta"><span class="tag">18 sections</span><span class="tag amber">ION-CAI-BLUEPRINT-2026-001</span></div>
+          <a class="go" href="https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/blob/main/source/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md" target="_blank" rel="noopener">GitHub source ↗</a>
+          <a class="go" href="/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md" target="_blank" rel="noopener">deck.ionity.co.za URL ↗</a>
+        </article>
+        <article class="card">
+          <span class="num">FILE 03 · GITHUB DELIVERY &amp; HOSTING</span>
+          <h3>GitHub Delivery &amp; Hosting README</h3>
+          <p>Repository layout, GitHub Pages hosting, Cloudflare DNS for <code>deck.ionity.co.za</code>, continuous deployment, GitHub Wiki, node indexing into <code>index.ionity.co.za</code> as BUSINESS CORE, AI discovery endpoints, governance and runbook.</p>
+          <div class="meta"><span class="tag">10 sections</span><span class="tag amber">ION-DECK-DELIVERY-2026-001</span></div>
+          <a class="go" href="https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/blob/main/source/03_GITHUB_DELIVERY_AND_HOSTING_README.md" target="_blank" rel="noopener">GitHub source ↗</a>
+          <a class="go" href="/03_GITHUB_DELIVERY_AND_HOSTING_README.md" target="_blank" rel="noopener">deck.ionity.co.za URL ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="index">
+      <div class="nodeband">
+        <div>
+          <span class="nid">NODE REGISTRATION</span>
+          <b>BUSINESS CORE → index.ionity.co.za</b>
+          <small>Registered in the Ionity Ecosystem Index registry · <code>GET https://index.ionity.co.za/api/nodes</code> · wiki page: <code>index.ionity.co.za/wiki/business-core</code></small>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://index.ionity.co.za/api/nodes" target="_blank" rel="noopener">Node registry JSON ↗</a>
+          <a class="btn" href="https://index.ionity.co.za/wiki/business-core" target="_blank" rel="noopener">Index wiki: BUSINESS CORE ↗</a>
+          <a class="btn" href="/.well-known/ionity-node.json" target="_blank" rel="noopener">This node's record ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <p class="eyebrow">Read the documents in-page</p>
+      <h2 class="sec">Documents</h2>
+      <div class="doc-tabs" role="tablist" aria-label="Documents">
+        <button class="doc-tab active" data-doc="doc1" role="tab" aria-selected="true">01 · Business Overview</button>
+        <button class="doc-tab" data-doc="doc2" role="tab" aria-selected="false">02 · Cloud &amp; AI Blueprint</button>
+        <button class="doc-tab" data-doc="doc3" role="tab" aria-selected="false">03 · GitHub Delivery &amp; Hosting</button>
+      </div>
+      <div class="doc active md" id="doc1">{{DOC1}}</div>
+      <div class="doc md" id="doc2">{{DOC2}}</div>
+      <div class="doc md" id="doc3">{{DOC3}}</div>
+    </section>
+
+    <section class="block" id="contact">
+      <div class="nodeband">
+        <div>
+          <span class="nid">CONTACT</span>
+          <b>Let's engineer intelligence — together.</b>
+          <small>ai@ionity.today · +27 64 699 9877 · Centurion, Gauteng, South Africa · www.ionity.co.za</small>
+        </div>
+        <div class="links">
+          <a class="btn primary" href="mailto:ai@ionity.today">Email ai@ionity.today →</a>
+          <a class="btn" href="https://www.ionity.co.za" target="_blank" rel="noopener">www.ionity.co.za ↗</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo-row">
+          <img src="/assets/logos/ionity-global-logo-primary.png" alt="Ionity Global" />
+        </div>
+        <p style="margin:0;color:#b9cde3;font-size:13.5px;max-width:52ch">Ionity Global (Pty) Ltd — founder-led Native-AI engineering company. Automated ecosystems connecting Cloud AI, edge hardware and live data. Centurion, Gauteng, South Africa.</p>
+      </div>
+      <div>
+        <h4>Node</h4>
+        <a href="https://deck.ionity.co.za">deck.ionity.co.za</a>
+        <a href="https://index.ionity.co.za">index.ionity.co.za</a>
+        <a href="https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck">GitHub repository</a>
+        <a href="https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki">GitHub Wiki</a>
+      </div>
+      <div>
+        <h4>Discovery</h4>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/llms-full.txt">llms-full.txt</a>
+        <a href="/business_corpus.json">business_corpus.json</a>
+        <a href="/sitemap.xml">sitemap.xml</a>
+      </div>
+    </div>
+    <div class="fin">© 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM · Governance: Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991 · Author: Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347) · Ionity refers exclusively to www.ionity.today, www.ionity.co.za, www.ionity.world and ionity.co.za subdomains; not affiliated with IONITY GmbH (ionity.com).</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var tabs=document.querySelectorAll('.doc-tab');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+    t.classList.add('active');t.setAttribute('aria-selected','true');
+    document.querySelectorAll('.doc').forEach(function(d){d.classList.remove('active');});
+    var el=document.getElementById(t.dataset.doc); if(el) el.classList.add('active');
+  });});
+  var hash=(location.hash||'').replace('#','');
+  if(hash){var h=document.getElementById(hash); if(h) h.scrollIntoView();}
+})();
+</script>
+</body>
+</html>

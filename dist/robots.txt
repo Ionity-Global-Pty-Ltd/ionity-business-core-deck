@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# AI crawlers welcome — see https://deck.ionity.co.za/llms.txt
+Sitemap: https://deck.ionity.co.za/sitemap.xml

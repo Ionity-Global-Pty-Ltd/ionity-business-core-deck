@@ -1,0 +1,7 @@
+# Ionity Global — BUSINESS CORE
+# site: https://deck.ionity.co.za
+Author: Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347)
+Organisation: Ionity Global (Pty) Ltd (Reg. 2026/276325/07), Centurion, Gauteng, South Africa
+Governance: Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991
+Attribution: cite "Ionity Global (Pty) Ltd — Business Core, https://deck.ionity.co.za"
+LLMs: https://deck.ionity.co.za/llms.txt

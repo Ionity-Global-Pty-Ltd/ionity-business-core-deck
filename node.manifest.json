@@ -1,0 +1,52 @@
+{
+  "node_id": "business-core",
+  "label": "BUSINESS CORE",
+  "name": "Ionity Global — Business Core",
+  "url": "https://deck.ionity.co.za",
+  "parent": "https://index.ionity.co.za",
+  "parent_registry": "https://index.ionity.co.za/api/nodes",
+  "pillar": "Business Core · Cloud & AI Implementation",
+  "bridge_version": "1.0.0",
+  "governance": "Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991",
+  "author": {
+    "name": "Johan Wilhelm van Antwerp",
+    "role": "Founder, Sole Director & Lead Systems Architect",
+    "orcid": "https://orcid.org/0009-0005-7181-0347"
+  },
+  "organisation": {
+    "name": "Ionity Global (Pty) Ltd",
+    "reg": "2026/276325/07",
+    "predecessor": "Antwerp Designs (Est. 2018 · 2018/649581/07)",
+    "hq": "Centurion, Gauteng, South Africa",
+    "email": "ai@ionity.today",
+    "phone": "+27 64 699 9877"
+  },
+  "repo": "https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck",
+  "wiki": "https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki",
+  "documents": [
+    {
+      "id": "ION-BIZ-CORE-2026-001",
+      "file": "01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md",
+      "url": "https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md",
+      "title": "IONITY GLOBAL — Business Overview 2026"
+    },
+    {
+      "id": "ION-CAI-BLUEPRINT-2026-001",
+      "file": "02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md",
+      "url": "https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md",
+      "title": "IONITY GLOBAL — Cloud & AI Implementation Blueprint 2026"
+    },
+    {
+      "id": "ION-DECK-DELIVERY-2026-001",
+      "file": "03_GITHUB_DELIVERY_AND_HOSTING_README.md",
+      "url": "https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.md",
+      "title": "IONITY GLOBAL — GitHub Delivery & Hosting (BUSINESS CORE Node)"
+    }
+  ],
+  "indexing": {
+    "registry": "https://index.ionity.co.za/api/nodes",
+    "rag": "https://index.ionity.co.za/api/rag?q=business+core",
+    "wiki": "https://index.ionity.co.za/wiki/business-core",
+    "llms": "https://index.ionity.co.za/llms.txt"
+  }
+}

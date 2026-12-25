@@ -1,0 +1,29 @@
+{
+  // IONITY GLOBAL — BUSINESS CORE (deck.ionity.co.za)
+  // Cloudflare connection for the BUSINESS CORE node.
+  //
+  // Hosting model: GitHub Pages serves the site (dist/ -> ionity-global-pty-ltd.github.io/ionity-business-core-deck/).
+  // Cloudflare provides DNS + edge for deck.ionity.co.za:
+  //   CNAME  deck  ->  ionity-global-pty-ltd.github.io   (proxied / orange cloud, TTL Auto)
+  //   TXT    _github-pages-challenge-ionity-global-pty-ltd.deck  (value from GitHub Pages settings)
+  // SSL mode: Full · always_use_https: on (zone ionity.co.za)
+  //
+  // This file is the reference record for the zone. It is NOT a Worker deployment target
+  // (the node hosts on GitHub Pages); the Cloudflare API token available for this repo
+  // covers DNS records only. A future Worker migration can use the route below.
+  "name": "ionity-business-core-deck",
+  "compatibility_date": "2026-12-20",
+  "routes": [
+    {
+      "pattern": "deck.ionity.co.za/*",
+      "custom_domain": true
+    }
+  ],
+  "vars": {
+    "NODE_ID": "business-core",
+    "NODE_LABEL": "BUSINESS CORE",
+    "PARENT_NODE": "https://index.ionity.co.za",
+    "HOSTING": "github-pages",
+    "ORIGIN": "ionity-global-pty-ltd.github.io"
+  }
+}

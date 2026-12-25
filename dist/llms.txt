@@ -1,0 +1,102 @@
+# Ionity Global — BUSINESS CORE (node)
+> https://deck.ionity.co.za · indexed in https://index.ionity.co.za as node "BUSINESS CORE"
+> Governance: Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991 · Author: Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347)
+> Organisation: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) · Centurion, Gauteng, South Africa · ai@ionity.today · +27 64 699 9877
+
+## Documents
+- [IONITY GLOBAL — Business Overview 2026](https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md) — ION-BIZ-CORE-2026-001 · v1.0.0 · 2026-12-26
+- [IONITY GLOBAL — Cloud & AI Implementation Blueprint 2026](https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md) — ION-CAI-BLUEPRINT-2026-001 · v1.0.0 · 2026-12-26
+- [IONITY GLOBAL — GitHub Delivery & Hosting (BUSINESS CORE Node)](https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.md) — ION-DECK-DELIVERY-2026-001 · v1.0.0 · 2026-12-26
+
+## Machine-readable
+- https://deck.ionity.co.za/llms.txt
+- https://deck.ionity.co.za/llms-full.txt
+- https://deck.ionity.co.za/business_corpus.json
+- https://deck.ionity.co.za/.well-known/ionity-node.json
+- https://deck.ionity.co.za/sitemap.xml
+- https://index.ionity.co.za/api/nodes (node registry)
+- https://index.ionity.co.za/api/rag?q=business+core
+- https://index.ionity.co.za/wiki/business-core
+
+## Source
+- https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck
+- https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki
+
+## Headings
+
+### IONITY GLOBAL — Business Overview 2026
+- 0. Document control
+- 1. Executive summary
+- 2. Company identity & corporate lineage
+- 2.1 Founder in brief — Johan Wilhelm van Antwerp
+- 2.2 Timeline
+- 3. Mission, vision & values
+- 4. What we do — the automated ecosystem
+- 4.1 Native-AI applications (AEDi)
+- 4.2 Localised AI for real-world environments
+- 4.3 Seamless AI integration across your stack
+- 5. Delivery capability — end to end
+- 5.1 Digital Audit & Forensics (flagship engagement)
+- 5.2 Custom engineering & integration
+- 5.3 System security & reliability
+- 5.4 Training, AI as a Service & handover
+- 6. Service catalogue — at a glance (18)
+- 6.1 Specialist capabilities (16)
+- 7. Flagship platforms & systems
+- 7.1 Track record highlight
+- 8. Industries we serve
+- 9. Technology stack
+- 10. Commercial model
+- 11. Governance, licensing & IP (Policy 986 AED)
+- 12. Our Dream Team — six specialists
+- 13. Contact
+- 14. Quick-reference link map
+- 15. Source documents
+
+### IONITY GLOBAL — Cloud & AI Implementation Blueprint 2026
+- 1. What this blueprint is
+- 2. Principles
+- 3. Reference architecture
+- 3.1 Five layers
+- 3.2 Layer detail
+- 3.3 Behavioural requirements
+- 4. Service tiers
+- 5. Implementation methodology — 10 phases
+- 5.1 Delivery discipline
+- 6. Native-AI capability map (AEDi)
+- 6.1 The seven AEDi native applications
+- 6.2 Integration seams
+- 6.3 Model deployment patterns
+- 6.4 What "Native-AI" means in practice
+- 7. Cloud implementation blueprint
+- 7.1 Tenets
+- 7.2 Reference stack
+- 7.3 Deliverables
+- 8. Edge, IoT & hardware blueprint
+- 9. Data architecture blueprint
+- 10. Security & zero-trust blueprint
+- 11. AI governance & responsible-AI controls
+- 12. Observability, SLOs & SLA
+- 13. Delivery plan — typical engagement timeline
+- 14. Outcomes & KPIs
+- 15. Engagement & commercial model
+- 15.1 What we need from you (client checklist)
+- 16. Risk register & mitigations
+- 17. Deliverables & handover
+- 18. Starting the engagement
+
+### IONITY GLOBAL — GitHub Delivery & Hosting (BUSINESS CORE Node)
+- 1. What this repository is
+- 2. Architecture
+- Why GitHub + Cloudflare
+- 3. Repository layout
+- 4. Hosting — GitHub Pages
+- DNS — Cloudflare
+- Cloudflare cache
+- Manual publish (no Actions)
+- 5. GitHub Wiki
+- 6. Node indexing — `index.ionity.co.za` → **BUSINESS CORE**
+- 7. AI & machine-readable discovery
+- 8. Governance & licence
+- 9. Operating runbook
+- 10. Link map

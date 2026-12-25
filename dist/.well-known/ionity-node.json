@@ -1,0 +1,30 @@
+{
+  "node_id": "business-core",
+  "label": "BUSINESS CORE",
+  "name": "Ionity Global — Business Core",
+  "url": "https://deck.ionity.co.za",
+  "parent": "https://index.ionity.co.za",
+  "parent_registry": "https://index.ionity.co.za/api/nodes",
+  "pillar": "Business Core · Cloud & AI Implementation",
+  "repo": "https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck",
+  "wiki": "https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki",
+  "governance": "Policy 986 AED v7.3.1",
+  "documents": [
+    {
+      "id": "ION-BIZ-CORE-2026-001",
+      "file": "01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md",
+      "url": "https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md"
+    },
+    {
+      "id": "ION-CAI-BLUEPRINT-2026-001",
+      "file": "02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md",
+      "url": "https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md"
+    },
+    {
+      "id": "ION-DECK-DELIVERY-2026-001",
+      "file": "03_GITHUB_DELIVERY_AND_HOSTING_README.md",
+      "url": "https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.md"
+    }
+  ],
+  "canonical": "https://deck.ionity.co.za/.well-known/ionity-node.json"
+}

@@ -1,0 +1,1078 @@
+# Ionity Global — BUSINESS CORE — full corpus
+> https://deck.ionity.co.za · node "BUSINESS CORE" → https://index.ionity.co.za
+> Governance: Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991
+
+
+
+================================================================================
+# IONITY GLOBAL — Business Overview 2026 (ION-BIZ-CORE-2026-001)
+================================================================================
+
+# IONITY GLOBAL — BUSINESS OVERVIEW 2026
+
+> **The official business core of Ionity Global (Pty) Ltd** — the single source of truth for who we are, what we do, how we deliver, and how our Cloud & Artificial Intelligence implementation can be deployed into your organisation.
+>
+> `BUSINESS CORE` node · `https://deck.ionity.co.za` · indexed in `https://index.ionity.co.za`
+> Governance: **Policy 986 AED v7.3.1** · Licenses **AED 900 / AED 990** · **RULES 991** · POPIA by design
+
+---
+
+## 0. Document control
+
+| Field | Value |
+|---|---|
+| Document ID | `ION-BIZ-CORE-2026-001` |
+| Version | `1.0.0` |
+| Published | `2026-12-26` |
+| Classification | PUBLIC |
+| Owner | Ionity Global (Pty) Ltd — Business Core (Deck) |
+| Founder & Author | Johan Wilhelm van Antwerp · ORCID `0009-0005-7181-0347` |
+| Canonical URL | `https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md` |
+| Indexed in | `https://index.ionity.co.za` (node: **BUSINESS CORE**) |
+| Governance | Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991 |
+| Source documents | `Ionity-Global-Portfolio-V7-Rev2.pdf` · `Copy of Ionity.pdf` · `Copy of Portfolio_Johan_Wilhelm_van_Antwerp.docx` |
+
+**Disambiguation.** *Ionity Global (Pty) Ltd* refers exclusively to `ionity.co.za`, `ionity.today` and `ionity.world`. It is **not affiliated** with the European EV-charging venture IONITY GmbH (`ionity.com`) or any related domains. The academic researcher identifier ORCID `0009-0005-7181-0347` is distinct from the internal AEDstamp / ORCHID ("Orchid of Antwerp") registry.
+
+---
+
+## 1. Executive summary
+
+Ionity Global is a **founder-led, Native-AI engineering company** based in Centurion, Gauteng, South Africa, serving clients nationally and internationally. We build **automated ecosystems** that connect Cloud AI, edge hardware and live data — and we carry digital design all the way through to physical hardware.
+
+- **Established lineage:** Antwerp Designs (2018) → AEDI framework (2024) → Ionity Global (Pty) Ltd (2026). Eight years, bootstrapped, zero VC debt.
+- **Positioning:** At the intersection of **IoT, AI and cloud architecture** — "we do not simply build technology — we engineer intelligence."
+- **Core claim:** **Native-AI, not AI-attached** — models and live data are built in from day one, never bolted on.
+- **Delivery discipline:** every engagement is scoped under a formal **Letter of Engagement** with transparent pricing, measurable deliverables and provable return; findings are ranked by **Level of Effort vs. return (LoE)**; delivery follows the **10-step PDDP** method and the **Policy 986 AED** governance framework.
+- **Vertical integration:** housing, board, firmware and dashboard are engineered in parallel by one team — "create, don't merely iterate."
+- **Hardware reality:** our edge hardware runs on **5 V and 12 V**, **solar-capable**, designed for remote autonomy.
+- **AI fabric:** powered by **AEDi** (Antwerp Ecosystems Designs Ionity), our in-house AI fabric — *with Claude in the loop*.
+
+**What we sell in one sentence:** production-grade AI implementation and adoption, custom software, edge IoT and hardware engineering, cloud & digital-twin platforms, cyber-security, audit/forensics and managed SLA support — delivered as standalone engagements or SLA-backed programmes.
+
+---
+
+## 2. Company identity & corporate lineage
+
+| Item | Detail |
+|---|---|
+| Legal name | Ionity Global (Pty) Ltd |
+| Registration | `2026/276325/07` |
+| Predecessor | Antwerp Designs — Reg. `2018/649581/07`, established December 2018 |
+| Framework lineage | Antwerp Designs (2018) → van Antwerp Engineering / AED Systems (2022) → AEDI / ÆĐï (2024) → Ionity Global (Pty) Ltd (2026) |
+| Founder, Sole Director & Lead Systems Architect | Johan Wilhelm van Antwerp (b. 13 Mar 1990, Rustenburg, SA) |
+| HQ | Centurion / Pretoria, Gauteng, South Africa (operational presence also Constantia Kloof, Roodepoort) |
+| Time zone | SAST / UTC+2 — remote-first, global intent |
+| Contact | `ai@ionity.today` · `+27 64 699 9877` (email preferred) |
+| Web | `www.ionity.co.za` · `www.ionity.today` · `www.ionity.world` · `deck.ionity.co.za` · `index.ionity.co.za` |
+| Governance | Policy 986 AED v7.3.1 (AEDPOL986M0149) · License AED 900 / AED 990 · RULES 991 |
+| ORCID | `0009-0005-7181-0347` |
+| GitHub | `github.com/Ionity-Global` · `github.com/Ionity-Global-Pty-Ltd` · `github.com/AntwerpDesignsIonity` |
+| LinkedIn | `linkedin.com/in/johanvanantwerp` |
+
+### 2.1 Founder in brief — Johan Wilhelm van Antwerp
+
+> *"Toolmaker by trade. Architect by discipline. Product designer by instinct."*
+
+Johan closes the hardware–software gap most engineering teams only talk about — and documents every step so clients own what he builds.
+
+- Qualified **Section 26(D) Artisan Toolmaker** (MERSETA, 2013), began underground in mining and studied part-time.
+- Machined **spinal implants and precision tooling to a few microns** for medical, aerospace, defence and industrial clients.
+- Moved from the shop floor into CNC, R&D and design; lectured at **Sol-Tech** (mechanical engineering & toolmaking; introduced CAD and 3D printing to the curriculum).
+- Today: **product designer, IoT engineer, ecosystems architect and AI solutions specialist**, leading a team of engineers and specialists.
+- Author of **AEDI** (Antwerp Ecosystems Designs Ionity) and the **Policy 986 AED** governance framework.
+- Author of the **10-step PDDP** method (Product Design & Development Process).
+- Design Engineer — **EDC Engineering Design Consultants** (2025– ).
+- Formal training: N5 Mechanical & Design · N6 Management · CAD | CAM — *"Qualifications 2%, on-demand skill set 98%."*
+
+### 2.2 Timeline
+
+| Period | Milestone |
+|---|---|
+| 2010–2015 | Mining floor to artisan — part-time study while working underground; qualified Section 26(D) Toolmaker (MERSETA) in 2013. |
+| 2016–2017 | JHPE Engineering — wire and sinker EDM and precision CNC milling for medical, aerospace, defence and banking tooling to ~5 µm. |
+| 2017–2019 | Sol-Tech — lecturer in mechanical engineering and toolmaking; built the curriculum; introduced CAD and 3D printing. |
+| 2018 | **Antwerp Designs founded** — product design A–Z, CAD/CAM, prototypes and the first IoT work. Overbooked inside the first year. |
+| 2020 | EnerG Africa, Malawi — plant production engineer; factory workflows, production tooling and mass-market hardware lines. |
+| 2023–2024 | Pax Divitiae — IoT engineer and systems designer; rapid-prototyping lab, hardware–software integration, field sensor deployments. |
+| 2025 | **Ionity (Pty) Ltd** — Antwerp Designs becomes Ionity Global. Policy 986 AED published. Appointed Design Engineer at EDC. |
+| 2026 | **Native-AI and True Edge AI** — AI-M and PRS01 on Hailo-accelerated edge compute; custom MCP, agents and the AEDi assistant. |
+
+---
+
+## 3. Mission, vision & values
+
+**Mission** — To deliver dependable, **Cloud & edge-first AI** solutions for industrial, agricultural and domestic environments — empowering businesses to reduce costs and make smarter decisions with technology priced to deliver **realistic return on investment**.
+
+**Vision** — To become the **leading provider of IoT and Edge AI solutions across Southern Africa**, recognised for technological excellence, client-centricity, and measurable impact across every industry we serve.
+
+**Operating principles**
+
+1. **Native-AI** — built around models and live data from day one, never bolted on.
+2. **Evidence-first** — we measure before we claim; every build ranked by effort vs. return (LoE).
+3. **Return-driven** — systems engineered to pay for themselves.
+4. **Precision meets purpose** — technology must serve truth and clarity; every system is measurable, transparent and accountable — built to perform under real-world conditions, not merely in theory. *We do not chase trends; we build foundations that last.*
+5. **Own what we build** — documented handover under Policy 986 AED so clients own what they build.
+
+**The Ionity Difference**
+
+- Proprietary design software and IP
+- Digitisation roadmaps for enterprise transformation
+- Engineering capability backed by operational uplift
+- Strategic brand and product development support
+- Risk absorption and partnerships
+
+---
+
+## 4. What we do — the automated ecosystem
+
+Ionity Global builds **automated ecosystems** that connect **Cloud AI, edge hardware and live data** — and carries digital design all the way into physical hardware. Intelligence is designed in from the first sketch: **sensing → inference → control → decisions made on reality, not guesswork.**
+
+```
+        ┌──────────────────────────────────────────────────────────────┐
+        │                  IONITY GLOBAL  ·  AEDi FABRIC               │
+        │        Native-AI  ·  MCP  ·  Agents  ·  RAG  ·  Copilots     │
+        └───────────────▲──────────────────────────────▲───────────────┘
+                        │  telemetry · commands · OTA  │
+        ┌───────────────┴──────────────┐  ┌────────────┴───────────────┐
+        │   EDGE  ·  IoT  ·  HARDWARE  │  │   CLOUD  ·  DATA  ·  TWINS  │
+        │ ESP32 / Pico / Hailo / RPi5  │  │ Cloud-native · TimescaleDB  │
+        │ 5 V · 12 V · Solar · LiFePO4 │  │ APIs · pipelines · dashboards│
+        └──────────────────────────────┘  └────────────────────────────┘
+                        │                              │
+        ┌───────────────▼──────────────────────────────▼───────────────┐
+        │             OPERATIONS  ·  PEOPLE  ·  GOVERNANCE              │
+        │  Letter of Engagement · PDDP · Policy 986 AED · POPIA/GDPR    │
+        └───────────────────────────────────────────────────────────────┘
+```
+
+### 4.1 Native-AI applications (AEDi)
+
+Artificial Intelligence is the backbone of modern efficiency. Ionity Global integrates AI models directly into operational workflows — enabling systems to adapt, predict and optimise without human intervention.
+
+| # | AEDi Native-AI application | What it does |
+|---|---|---|
+| 1 | Smart task and workflow automation | Orchestrates multi-step business processes end to end |
+| 2 | AI-assisted reporting and analytics | Turns raw operational data into decisions and narratives |
+| 3 | Intelligent document processing | Extracts, classifies, reconciles and routes documents |
+| 4 | Real-time communication and alerting systems | Detects anomalies and notifies the right people instantly |
+| 5 | Integrated dashboards for operations, compliance and performance | Single pane of glass for ops, compliance and KPIs |
+| 6 | Security and compliance | Verified known integrations and encryptions |
+| 7 | Offline and online — edge or cloud — we build anywhere | Same intelligence whether on-premise, at the edge or in the cloud |
+
+### 4.2 Localised AI for real-world environments
+
+Ionity Global builds **localised AI systems that operate directly within your environment** — on-premise, at the edge, or inside your private cloud. Models are trained on **your data, your workflows and your operational context**, ensuring accuracy, privacy and real-time responsiveness.
+
+- On-device and edge-based AI inference
+- Private, domain-specific language models
+- AI copilots for industry-specific tasks
+- Real-time anomaly detection and decision support
+- AI that adapts to local rules, constraints and conditions
+
+### 4.3 Seamless AI integration across your stack
+
+Ionity Global specialises in integrating AI into existing systems — whether **legacy, hybrid or cloud-native** — so your infrastructure becomes **AI-capable, AI-aware and AI-enhanced without disrupting operations**.
+
+- Intelligent monitoring and alert systems
+- Predictive analytics for performance and risk
+- Automated decision-making in industrial environments
+- AI-native dashboards and control interfaces
+- **Embedded AI integration** — into ERP, CRM and operational systems
+- **API orchestration** — API-based AI orchestration
+- **Data pipeline modernisation** — modernisation for AI readiness
+- **Real-time inference engines** — for decision automation
+- **AI governance & lifecycle** — governance, monitoring and lifecycle management
+
+---
+
+## 5. Delivery capability — end to end
+
+Every service is available as a **standalone engagement** or as part of a **managed, SLA-backed programme** — with support and maintenance plans that keep systems performing long after handover.
+
+| # | Capability | Description |
+|---|---|---|
+| 1 | **AI Integration & Localised Models** | Private, domain-trained LLMs, AI copilots and on-premises inference — embedded into ERP, CRM and operational systems. |
+| 2 | **Custom Software Engineering** | Web, mobile and desktop applications, API and microservice architecture, and cloud-native platform development. |
+| 3 | **IoT & Edge Deployments** | LoRa, Wi-Fi and BLE network design, device provisioning, telemetry dashboards and predictive maintenance. |
+| 4 | **Hardware & Firmware Design** | Custom PCB design, ESP32-class edge modules, sensor fusion and embedded firmware engineered in-house. |
+| 5 | **Networks & Security** | Zero-trust network architecture, encrypted communication, continuous monitoring and SLA-backed uptime. |
+| 6 | **Cloud & DevOps** | Multi-cloud deployment strategies, Infrastructure-as-Code automation and CI/CD pipelines for reliable delivery. |
+
+### 5.1 Digital Audit & Forensics (flagship engagement)
+
+Independent audits of your systems, networks, data and processes — covering performance, security posture, cost efficiency and compliance. Each audit is executed under a formal **Letter of Engagement** and returns a **prioritised, evidence-based report** with a clear remediation roadmap.
+
+- Letter of Engagement
+- **24-hour turnaround**
+- Evidence-based reporting
+- Every finding ranked by **Level of Effort vs. return (LoE)**
+
+### 5.2 Custom engineering & integration
+
+Every client's environment is unique. We specialise in custom system design, integrating hardware, software and data into cohesive solutions tailored to your operational goals.
+
+- Embedded systems and firmware development
+- Sensor fusion and data modelling
+- Industrial automation and control systems
+- Digital twin and simulation environments
+
+### 5.3 System security & reliability
+
+Security isn't optional — it is engineered into every layer. Ionity Global implements **zero-trust frameworks, encrypted communication and redundant failover systems** to protect mission-critical operations.
+
+- End-to-end encryption
+- Secure device onboarding
+- Continuous uptime monitoring
+- **SLA-based service credits for guaranteed performance**
+
+### 5.4 Training, AI as a Service & handover
+
+- **AI as a Service** — managed AI capability consumed as a service
+- **Digital training** — online and onsite, applied AI upskilling and hands-on skills labs (ION-TRAIN / ITe)
+- **Software and AI handovers and implementation** — documented, so clients own what they build
+- **Managed support & SLA plans** — support and maintenance programmes that keep systems performing long after handover
+
+---
+
+## 6. Service catalogue — at a glance (18)
+
+| # | Service | Description |
+|---|---|---|
+| 1 | ICT Services & Support | Managed IT, infrastructure, networks and end-user support — with SLA-backed uptime. |
+| 2 | System Audits & Advisory | Evidence-first audits of systems and sites — every finding ranked by Level of Effort vs. return. |
+| 3 | Digital Forensics | Capture, preserve and interpret digital evidence — clear, decision-ready reporting. |
+| 4 | Floor & Fleet Management | RTLS tracking, telemetry and control of assets, vehicles and device fleets — floor to field. |
+| 5 | Hardware Sales · Computers | Workstations, servers, components and edge nodes — supplied, configured and supported. |
+| 6 | Software Sales · Cloud | Licensing, SaaS subscriptions and managed cloud hosting with backups and monitoring. |
+| 7 | Custom Cloud Development | Cloud-native platforms, pipelines and APIs engineered around your operation. |
+| 8 | Custom Hardware Integrations | Sensors, PCBs and edge modules integrated into existing lines — legacy SCADA bridged, not replaced. |
+| 9 | Firmware Engineering | Embedded firmware for ESP32-class and industrial controllers — with secure OTA updates. |
+| 10 | Software Development | Full-stack engineering: APIs, microservices, databases and high-performance platforms. |
+| 11 | Application Development | AI-ready mobile, desktop and workplace applications with modular AI endpoints. |
+| 12 | Web Development & Hosting | From fast marketing sites to complex portals — designed, built and maintained. |
+| 13 | **Native-AI, Agents & Custom MCP** | Custom MCP servers, AI agents, copilots and RAG — wired straight into your stack. |
+| 14 | AIoT & Edge Systems | Sensing, inference and control at the edge — Wi-Fi sensing, device fleets, telemetry. |
+| 15 | Cloud & Digital Twins | Live digital twins, data pipelines and observability that mirror your operation. |
+| 16 | Networks & Zero-Trust Security | Zero-trust architecture, encryption and VPN tunnels — POPIA / GDPR compliant by design. |
+| 17 | Data Services & Storage | Time-series ingestion, data lakes, BI dashboards, backup and disaster recovery. |
+| 18 | AI Training & Skills Labs | Onsite and online training, applied AI upskilling and hands-on skills labs. |
+
+*Every engagement is scoped under a formal Letter of Engagement — transparent pricing, measurable deliverables, provable return.*
+
+### 6.1 Specialist capabilities (16)
+
+| Capability | Description |
+|---|---|
+| **AI Implementation & Adoption** | Production deployment, governance and change management — from pilot to adopted, measured outcomes. |
+| **Agent Development** | Autonomous and multi-agent systems that plan, act and report — with guardrails and audit trails. |
+| **Hardware AI Training & Deployment** | Model optimisation and quantisation for edge devices — Hailo, Raspberry Pi and ESP32-class hardware. |
+| **Custom B2B Systems & Dashboards** | Internal tools, portals and remote-management consoles built around your workflows. |
+| **Technical Advisory** | Architecture reviews, technology roadmaps and vendor-neutral guidance for decision-makers. |
+| **Live Edge Lab** | On-device micro-auditing and vision demonstrations — see edge AI run live on real hardware. |
+| **Remote Management & SCADA** | RMS monitoring, control and diagnostics of sites and device fleets — SCADA bridged into modern dashboards. |
+| **Solar & Off-Grid Power Systems** | 5 V / 12 V solar-powered nodes and LiFePO4 battery architectures — engineered for remote autonomy. |
+| **PCB Design & Rapid Prototyping** | KiCad schematics and layouts, carrier boards, enclosures and CAD/CAM-ready parts — prototyped in-house. |
+| **Smart Home & Building Automation** | Lighting, access, climate and energy control — local-first automation with app control. |
+| **Energy Monitoring & Metering** | Real-time consumption and solar-yield metering, load analytics and cost dashboards. |
+| **Linux Systems & Containerisation** | Linux server administration, Docker deployments, hardening, backups and monitoring. |
+| **Time-Series & Database Engineering** | TimescaleDB, PostgreSQL and SQLite design — telemetry schemas, retention and performance tuning. |
+| **Managed Support & SLA Plans** | Support and maintenance programmes that keep systems performing long after handover. |
+| **Brand, Media & Creative Design** | Corporate identity, business cards, document templates and marketing visuals — print-ready and on-brand. |
+
+---
+
+## 7. Flagship platforms & systems
+
+| Platform / System | What it is |
+|---|---|
+| **AEDi — Supervisory System** | The Antwerp Ecosystems Designs Ionity framework: DaQ pipelines, predictive-maintenance machine learning and CMMS, from ingestion through deployment — built to cut legacy OEM maintenance cost. |
+| **AI-M — Artificial Intelligent Monitoring** | Hailo-8 / Hailo-10H edge-accelerated compute paired with HD optical streams. On-device machine vision, anomaly detection and local alerting — no cloud dependency, 5 V rails, solar-capable. |
+| **PRS01 — Preventative Root System** | Ultra-low-power microcontrollers reading high-precision environmental sensors (ZMPT101B, SCT-013, LiFePO4 BMS) into a TimescaleDB backend that catches failures before they happen. |
+| **Edge Networks, RMS & Digital Twins** | Hardened edge appliances with local failover, encrypted tunnels (WireGuard, OpenVPN) and headless remote management — plus the live twins and dashboards that mirror the operation. |
+| **Native-AI, Custom MCP & Agents** | Ionity's own assistant on ionity.co.za; custom MCP servers, RAG and copilots wired into client stacks — including AI ecosystems built around high-profile datasets, private by default. |
+| **Policy 986 AED — Published Standard** | A full governance, licensing and IP-protection framework authored and released after a sustained cyber-attack period. It now governs every Ionity deliverable and client handover. |
+| **Nobify** | 24 GHz mmWave and Wi-Fi CSI human-presence sensing on ESP32-S3, with Node server, OTA and a built-in AI assistant. |
+| **Ai F.IT — Forensic IT** | SYS.ID 994-ALPHA: secure, transparent Gen-AI transition using Gemini/Gemma with Wi-Fi CSI and BLE sensing. |
+| **Ionity-EDGE-VIEW** | Raspberry Pi Pico 2W firmware driving a Waveshare 10.1" DVI display for industrial edge dashboards. |
+| **ionity-k10-edge** | UNIHIKER K10 (ESP32-S3) edge-AI firmware backed by a FastAPI "Edge Brain" service. |
+| **Water ATM & Smart Energy Meter** | Metered, coin and RFID-paid water dispensing; ESP32 CT-sensor solar generation tracking. |
+| **Smart AC & Groundwater Monitoring** | HVAC electrical tracking with predictive maintenance; solar-powered LTE dam and reservoir level platform. |
+| **Edge Micro-Audit · Matrix Vision** | Browser-native device and network diagnostics with on-device camera vision — nothing transmitted. |
+| **Meta-Data-AEDI · ProGramerly** | The public machine-readable brand and identity registry; a free cross-platform coding environment for all. |
+
+### 7.1 Track record highlight
+
+> **"Before AI was — Melo was."**
+> Robotics work by Antwerp Designs with Pax Divitiae and Stats SA put a humanoid unit on the national government podium during a live **eNCA** broadcast — years before conversational AI went mainstream. The programme earned the **"Anything is Possible — News with Robotics" distinction in Robotics, 2024.**
+
+---
+
+## 8. Industries we serve
+
+From factory floors to smart homes, Ionity Global deploys the same engineering discipline across every sector we serve — **localised AI, resilient IoT networks and measurable outcomes**.
+
+| Industry | Typical engagements |
+|---|---|
+| Manufacturing & Industrial Automation | Predictive maintenance, SCADA bridging, production telemetry, factory automation |
+| Energy & Utilities | Energy metering, solar-yield tracking, load analytics, grid/utility monitoring |
+| Smart Solutions / Home | Smart home & building automation, local-first control, energy control |
+| Medical | Precision tooling heritage, health-monitoring devices, clinical sensing |
+| Agriculture & Environmental Systems | Solar-powered environmental sensing, groundwater/dam monitoring, agri-telemetry |
+| Smart Infrastructure & Real Estate | Digital twins, building automation, metering, access & climate control |
+| Aerospace | Precision components, sensor fusion, high-reliability engineering |
+| Logistics and Fleet Management | RTLS tracking, fleet telemetry, geofencing, asset control |
+| Mining & Harsh Environments | Rugged telemetry, underground & earthmoving diagnostics |
+| Defence & Sovereign AI | On-premises/air-gapped AI, hardened edge appliances, zero-trust networks |
+| Banking & Government | Evidence-based audits, enterprise modernisation, data platforms |
+| Retail, Education & Robotics | Robotics (Melo), training & skills labs, custom B2B dashboards |
+
+*Technology stack — operating language:* AI (Native-AI, LLMs, RAG, MCP, agents), IoT (ESP32, Pico, LoRa, BLE, mmWave, Wi-Fi CSI), Cloud (multi-cloud, IaC, CI/CD, serverless), Hardware (PCB, firmware, CNC, CAD/CAM), Networks (zero-trust, VPN, encryption).
+
+---
+
+## 9. Technology stack
+
+| Domain | Stack |
+|---|---|
+| **Edge AI & Embedded** | Hailo-8 / Hailo-10H NPUs · Raspberry Pi 4/5, PCIe & SATA, 5 V custom rails · ESP32 Feather V2, S3, C5, C6 · ESP8266 · Pico · FreeRTOS, secure OTA · Modbus, OPC UA, LoRa, BLE, mmWave, Wi-Fi CSI |
+| **Software, Data & Cloud** | Python · C++ · C# · Rust · Node.js · React · PHP · Bash · FastAPI and REST · PostgreSQL, TimescaleDB, MariaDB, SQLite · Google Cloud (Vertex AI, Compute Engine), Firebase, AWS, Azure · CI/CD and IaC |
+| **Mechanical & Prototyping** | KiCad PCB capture and layout · Onshape · SketchUp · CAD/CAM · CNC machining · wire and sinker EDM · high-speed FDM (Creality K1/K2) and SLA resin · mould design · production layout, BOM and SHEQ |
+| **Security & Networks** | Zero-trust architecture · WireGuard and OpenVPN · local failover and firewall containment · SHA-256/512, GPG/PGP, SSL · Nmap, tcpdump, Suricata · POPIA and GDPR by design · digital forensics |
+| **Delivery & Leadership** | Founder-led delivery with a standing team of engineers and specialists · Letter of Engagement on every job · SLA-backed programmes · training and skills labs · documented handover under Policy 986 AED |
+| **Sectors served** | Medical · aerospace and defence · mining and harsh environments · industrial and FMCG · energy and utilities · banking and government · robotics and IoT · agriculture, retail and logistics · smart households |
+
+---
+
+## 10. Commercial model
+
+| Item | Detail |
+|---|---|
+| Engagement basis | Formal **Letter of Engagement** on every job — transparent pricing, measurable deliverables, provable return |
+| Delivery options | Standalone engagement **or** managed, SLA-backed programme with support & maintenance plans |
+| Service models | **SaaS · BaaS · PaaS · HaaS · DaaS** |
+| Scoring | Every finding/build ranked by **Level of Effort (LoE) vs. return** |
+| Audit turnaround | **24-hour turnaround** for Digital Audit & Forensics reports |
+| Uptime | SLA-backed uptime with **SLA-based service credits** for guaranteed performance |
+| Training | AI as a Service · digital training · onsite and online skills labs |
+| Handover | Documented software and AI handovers — clients own what they build |
+| Governance | Policy 986 AED v7.3.1 · License AED 900 (commercial) / AED 990 HARDLOCKED (HaaS) |
+| Pricing posture | Technology priced to deliver **realistic return on investment** — systems engineered to pay for themselves |
+
+---
+
+## 11. Governance, licensing & IP (Policy 986 AED)
+
+**Policy 986 AED v7.3.1** (Master `AEDPOL986M0149`) is the constitutional IP, authorship, provenance and anti-leak governance standard authored by Johan Wilhelm van Antwerp. It governs every Ionity deliverable and client handover, mandates attribution, prohibits watermark/comment stripping, and enforces remedies against unauthorised data leaks or commercial IP misappropriation.
+
+| Instrument | Scope |
+|---|---|
+| Policy 986 AED v7.3.1 | Primary constitutional IP standard; overrides subordinate terms in intent |
+| License AED 900 | Commercial licence — software is subscription/lease-based; commercial use requires clearance |
+| License AED 990 HARDLOCKED | HaaS/commercial hardlock: hardware remains owned & maintained by Ionity Global; integration paths remain trade secrets; student training is zero-cost |
+| ION-EULA-HAAS-001 | Hardware, Software & HaaS EULA — cryptographic OTA verification, offline SD/RTC buffering, termination on reverse engineering |
+| Open-source (MIT / Apache-2.0 / GPL-3.0) | Applies where stated on public utilities, SDKs and repos |
+| CC BY-NC-SA 4.0 / BY-NC-ND 4.0 | Public viewing, academic citation and non-commercial sharing with attribution |
+| RULES 991 | Document control headers/footers, cryptographic signing (PGP/SSH/C2PA), AI attribution (`/ai.txt`) |
+| POPIA Act 4 of 2013 · ECTA s43 | SA law compliance; first-party consent; GDPR / ISO 27001 / NIST CSF 2.0 aligned by design |
+
+---
+
+## 12. Our Dream Team — six specialists
+
+| Name | Role | Region | Contact |
+|---|---|---|---|
+| Johan Wilhelm van Antwerp | Founder, Director & Technical Lead | Centurion, South Africa | `johan@ionity.today` · +27 64 699 9877 |
+| Dennis Grobler | Tech Manager | Pretoria, South Africa | `dennis@ionity.today` · +27 66 271 8849 |
+| Ian Jaco Raven | Industrial Engineer \| Partner | Centurion, South Africa | `ian@ionity.today` · +27 62 876 6169 |
+| Kwanda Myeni | Project Manager | Centurion, South Africa | `kwanda@ionity.digital` · +27 81 531 0216 |
+| Robin Mary du Toit | Systems Administrator | Centurion, South Africa | `robin.d@ionity.today` · +27 72 086 4350 |
+| William Njabulo Kodua | Share Holder \| Partner | Pretoria, South Africa | `node@ionity.co.za` · +27 60 501 3031 |
+
+*Building Tomorrow, Today.*
+
+---
+
+## 13. Contact
+
+| Channel | Detail |
+|---|---|
+| Email | `ai@ionity.today` · `johan@ionity.today` — email preferred |
+| Phone | `+27 64 699 9877` |
+| Web | `www.ionity.co.za` · `www.ionity.today` · `www.ionity.world` |
+| Business Core deck | `https://deck.ionity.co.za` |
+| Ecosystem index | `https://index.ionity.co.za` (node: **BUSINESS CORE**) |
+| Profiles | `linkedin.com/in/johanvanantwerp` · `github.com/Ionity-Global` · `orcid.org/0009-0005-7181-0347` |
+| Location | Centurion, Gauteng, South Africa |
+
+> **Let's engineer intelligence — together.**
+
+---
+
+## 14. Quick-reference link map
+
+| Purpose | URL |
+|---|---|
+| Business Core deck | `https://deck.ionity.co.za` |
+| Machine-readable business index | `https://deck.ionity.co.za/llms.txt` |
+| Business corpus (JSON) | `https://deck.ionity.co.za/business_corpus.json` |
+| Cloud & AI blueprint | `https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md` |
+| GitHub delivery model | `https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.md` |
+| Wiki | `https://deck.ionity.co.za/wiki/` |
+| GitHub repo | `https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck` |
+| GitHub Wiki | `https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki` |
+| Ecosystem index (parent) | `https://index.ionity.co.za` |
+| Node registry | `https://index.ionity.co.za/api/nodes` |
+| Index wiki (BUSINESS CORE page) | `https://index.ionity.co.za/wiki/business-core` |
+
+---
+
+## 15. Source documents
+
+1. `Ionity-Global-Portfolio-V7-Rev2.pdf` — 11 pages, 2026 Portfolio (Who We Are · AI & Cloud · Security · Dream Team · Services at a Glance · Specialist Capabilities · Industries).
+2. `Copy of Ionity.pdf` — 6-slide company deck (Who we are · What we do · Our services · Why Ionity Global · Contact).
+3. `Copy of Portfolio_Johan_Wilhelm_van_Antwerp.docx` — Founder portfolio, Track Record, What I Build, Stats SA / Melo, Capabilities & Selected Work (DOC-2026-09-001 · v2.0 · 9 September 2026 · PUBLIC).
+
+*Compiled and unified under Ionity Global branding for the BUSINESS CORE node.*
+
+---
+
+**Governance footer** — Document ID `ION-BIZ-CORE-2026-001` · Version `1.0.0` · 26 December 2026 · Classification PUBLIC · Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991.
+**Author** Johan Wilhelm van Antwerp · ORCID `0009-0005-7181-0347` · Ionity Global (Pty) Ltd — Reg. 2026/276325/07.
+© 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM. Ionity refers exclusively to `www.ionity.today`, `www.ionity.co.za`, `www.ionity.world` and `ionity.co.za` subdomains.
+
+
+
+================================================================================
+# IONITY GLOBAL — Cloud & AI Implementation Blueprint 2026 (ION-CAI-BLUEPRINT-2026-001)
+================================================================================
+
+# IONITY GLOBAL — CLOUD & AI IMPLEMENTATION BLUEPRINT 2026
+
+> **How Ionity Global implements Cloud & AI for clients** — from first evidence-based audit to a governed, production, SLA-backed AI estate.
+>
+> `BUSINESS CORE` node · `https://deck.ionity.co.za` · indexed in `https://index.ionity.co.za`
+> Companion document: `01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md`
+> Governance: **Policy 986 AED v7.3.1** · **AED 900 / AED 990** · **RULES 991** · POPIA / GDPR by design · EU AI Act · ISO/IEC 42001 · NIST AI RMF
+
+---
+
+## 1. What this blueprint is
+
+This document is the **implementation playbook** for Cloud & Artificial Intelligence inside a client organisation, delivered by Ionity Global. It turns our business capability into a repeatable, checkable programme:
+
+- **Cloud** — cloud-native platforms, multi-cloud deployment, Infrastructure-as-Code, CI/CD, edge-to-cloud data pipelines, digital twins and observability.
+- **AI** — Native-AI integration, private domain-trained LLMs, RAG, MCP servers, agents/copilots, real-time inference and AI governance across the full lifecycle.
+- **Edge** — the hardware layer (ESP32-class, Raspberry Pi, Hailo NPUs) that makes AI real in the physical world, on 5 V / 12 V solar-capable rails.
+
+Everything is scoped under a formal **Letter of Engagement**, scored by **Level of Effort vs. return (LoE)**, governed by **Policy 986 AED**, and handed over documented so the client owns what we build.
+
+---
+
+## 2. Principles
+
+| Principle | Meaning in implementation |
+|---|---|
+| **Native-AI, not AI-attached** | Models and live data are built in from day one — not bolted on after go-live. |
+| **Evidence-first** | We measure before we claim. Audits produce evidence; every finding is ranked by LoE vs. return. |
+| **Return-driven** | Each phase carries a measurable outcome; systems are engineered to pay for themselves. |
+| **Privacy by design** | Localised / private models, on-premise or private-cloud inference; POPIA & GDPR by default. |
+| **Graceful degradation** | Edge-first: inference works offline and on-device; cloud is the orchestrator, not a single point of failure. |
+| **Governance in the loop** | Guardrails, human-in-the-loop, audit trails and lifecycle monitoring sit between model and action. |
+| **Own what you build** | Documented handover under Policy 986 AED — the client holds the documentation. |
+| **Measurable & accountable** | SLOs, observability and SLA-based service credits. |
+
+---
+
+## 3. Reference architecture
+
+### 3.1 Five layers
+
+```
+┌────────────────────────────────────────────────────────────────────────────┐
+│ 5  GOVERNANCE & LIFECYCLE    Policy 986 AED · AI governance · guardrails    │
+│                               human-in-the-loop · audit trails · lifecycle  │
+├────────────────────────────────────────────────────────────────────────────┤
+│ 4  EXPERIENCE                AI-native dashboards · B2B portals · copilots  │
+│                               mobile / desktop / web · alerting             │
+├────────────────────────────────────────────────────────────────────────────┤
+│ 3  INTELLIGENCE (AEDi)       MCP servers · agents · RAG · private LLMs      │
+│                               real-time inference · predictive maintenance  │
+├────────────────────────────────────────────────────────────────────────────┤
+│ 2  DATA & CLOUD              pipelines · time-series (TimescaleDB) ·        │
+│                               data lakes · APIs · digital twins · IaC / CI-CD │
+├────────────────────────────────────────────────────────────────────────────┤
+│ 1  EDGE & SENSING            ESP32 / Pico / Raspberry Pi / Hailo NPUs ·      │
+│                               LoRa · Wi-Fi CSI · mmWave · 5 V / 12 V solar   │
+└────────────────────────────────────────────────────────────────────────────┘
+```
+
+### 3.2 Layer detail
+
+| Layer | What it contains | Ionity capability |
+|---|---|---|
+| **1 · Edge & Sensing** | Sensors, controllers, edge gateways, wireless mesh | ESP32-class modules, Raspberry Pi 4/5, Hailo-8/10H NPUs, custom PCB (KiCad), firmware (FreeRTOS, secure OTA), Modbus / OPC UA / LoRa / BLE / mmWave / Wi-Fi CSI, 5 V / 12 V solar + LiFePO4 |
+| **2 · Data & Cloud** | Ingestion, storage, pipelines, APIs, twins | Edge-to-cloud pipelines, TimescaleDB / PostgreSQL / SQLite schemas, data lakes, BI, multi-cloud (GCP Vertex AI / Firebase, AWS, Azure), IaC + CI/CD |
+| **3 · Intelligence (AEDi)** | Models, agents, retrieval, tools | Private domain-trained LLMs, RAG, custom MCP servers, agents/copilots, real-time inference engines, predictive maintenance ML, CMMS |
+| **4 · Experience** | Interfaces humans use | AI-native dashboards, control interfaces, B2B portals, remote-management consoles, mobile/desktop apps, real-time alerting |
+| **5 · Governance & Lifecycle** | Controls around all of it | AI governance & lifecycle, guardrails, audit trails, HITL, monitoring, lifecycle management, Policy 986 AED handover |
+
+### 3.3 Behavioural requirements
+
+- **Offline and online** — "offline and online, edge or cloud — we build anywhere": inference and alerting continue at the edge when connectivity drops; state syncs on reconnect.
+- **Encrypted everywhere** — end-to-end encryption, WireGuard/OpenVPN tunnels, zero-trust network architecture.
+- **Local failover** — redundant paths and failover so a mission-critical operation never depends on a single link.
+- **Observable** — continuous uptime monitoring, telemetry, dashboards for operations, compliance and performance.
+- **Grid-independent** — solar-capable 5 V / 12 V nodes with LiFePO4 battery architecture for remote autonomy.
+
+---
+
+## 4. Service tiers
+
+| Tier | Name | Typical scope | Commercial model |
+|---|---|---|---|
+| **T0** | **Digital Audit & Forensics** | Independent audit of systems, networks, data and processes — performance, security posture, cost efficiency, compliance. Evidence-based report + remediation roadmap. **24-hour turnaround.** | Letter of Engagement, fixed-fee |
+| **T1** | **Discover** | Discovery, LoE scoring, digitisation roadmap, architecture review, technology roadmap | Advisory engagement |
+| **T2** | **Pilot / POC** | One high-value use case — private LLM, RAG on your documents, one edge node, one dashboard | Proof-of-concept, bounded scope |
+| **T3** | **Build & Implement** | Production deployment of AI integration, software, edge IoT, cloud/digital twins, data platform | Project |
+| **T4** | **Adopt & Operate** | Change management, training & skills labs, managed support & SLA plans, continuous improvement | Managed programme (SaaS/BaaS/PaaS/HaaS/DaaS) |
+
+*Every tier can be a standalone engagement or part of a managed, SLA-backed programme.*
+
+---
+
+## 5. Implementation methodology — 10 phases
+
+Each phase has objectives, deliverables, exit criteria and typical duration. Phases overlap; the sequence is the default, not a straitjacket.
+
+| # | Phase | Objectives | Key deliverables | Exit criteria | Indicative |
+|---|---|---|---|---|---|
+| 0 | **Engage** | Letter of Engagement; success metrics; scope; governance & data agreements | Signed LoE, success criteria, RACI | Scope & metrics agreed | 1–2 wks |
+| 1 | **Audit** | Evidence-based audit of systems, networks, data, processes — performance, security, cost, compliance | Prioritised report, **LoE vs. return** ranking, remediation roadmap | Report accepted | **24-hour turnaround** for audit report |
+| 2 | **Discover & Roadmap** | Stakeholder discovery, use-case inventory, data readiness, architecture review | Digitisation roadmap, use-case shortlist, ROI model, target architecture | Roadmap approved | 1–3 wks |
+| 3 | **Design** | Reference architecture, data model, model & MCP design, security, AI governance plan | Architecture dossier, data contracts, threat model, governance plan | Design sign-off | 2–4 wks |
+| 4 | **Edge & Hardware (if in scope)** | PCB, enclosure, firmware, sensor bring-up, solar power, OTA | Schematics, hardware build, provisioned nodes, secure OTA pipeline | Nodes provisioned & telemetry live | 3–8 wks |
+| 5 | **Cloud & Data Build** | IaC, CI/CD, pipelines, storage, APIs, digital twin skeleton | Deployed environments, pipelines, API catalogue, observability | Environments pass tests | 2–6 wks |
+| 6 | **AI Build** | Private LLM / RAG / MCP servers / agents / copilots / real-time inference | Working models, MCP tools, RAG corpus, evaluation results, guardrails | Acceptance evaluation passed | 3–8 wks |
+| 7 | **Integrate** | Embed AI into ERP, CRM and operational systems; API orchestration; legacy SCADA bridged, not replaced | Integrations, orchestrated APIs, dashboards & control interfaces | End-to-end flow verified | 2–6 wks |
+| 8 | **Harden & Secure** | Zero-trust, encryption, failover, penetration test readiness, compliance | Security report, failover tests, compliance mapping | Security sign-off | 1–3 wks |
+| 9 | **Deploy & Adopt** | Production cut-over, change management, training & skills labs, handover | Production runbook, trained users, documented handover (Policy 986 AED) | Go-live + handover accepted | 1–3 wks |
+| 10 | **Operate & Improve** | Continuous uptime monitoring, lifecycle management, SLA reporting, optimisation | SLA reports, roadmap iterations, service credits where applicable | SLA met | Ongoing |
+
+### 5.1 Delivery discipline
+
+- **PDDP 10-step method** — governed product design & development process applied across engagements.
+- **Policy 986 AED** on every deliverable and handover: attribution, provenance, anti-leak, closed IP protection.
+- **Transparent pricing** and **measurable deliverables** in every Letter of Engagement.
+
+---
+
+## 6. Native-AI capability map (AEDi)
+
+### 6.1 The seven AEDi native applications
+
+| # | Application | Implementation pattern |
+|---|---|---|
+| 1 | **Smart task and workflow automation** | Event triggers → orchestrator → tools (MCP) → actions; human approval gates where required |
+| 2 | **AI-assisted reporting and analytics** | Data warehouse/lake → retrieval → narrative generation → dashboards |
+| 3 | **Intelligent document processing** | OCR → classification → extraction → validation → workflow routing; WORM audit trail |
+| 4 | **Real-time communication and alerting systems** | Edge/stream detection → inference → threshold + anomaly model → alert routing |
+| 5 | **Integrated dashboards for operations, compliance and performance** | Single pane of glass: ops telemetry + compliance evidence + KPIs |
+| 6 | **Security and compliance** | Verified known integrations, encryption, access control, policy enforcement |
+| 7 | **Offline and online — edge or cloud** | Same intelligence runs at the edge (on-device) and in the cloud; sync on reconnect |
+
+### 6.2 Integration seams
+
+- **Embedded AI integration** — into ERP, CRM and operational systems (not beside them).
+- **API orchestration** — API-based AI orchestration across services and models.
+- **Data pipeline modernisation** — for AI readiness (clean, governed, time-stamped).
+- **Real-time inference engines** — for decision automation at the point of action.
+- **AI governance & lifecycle** — governance, monitoring and lifecycle management from pilot to retirement.
+
+### 6.3 Model deployment patterns
+
+| Pattern | When to use | Example |
+|---|---|---|
+| **Private domain-trained LLM** | Sensitive/regulated data; must stay in-house | On-prem or private-cloud model trained on client corpus |
+| **RAG over client knowledge** | Answers must be grounded in client documents | Retrieval over policies, contracts, manuals, tickets |
+| **MCP servers & tools** | AI must *act* in existing systems | Custom MCP server exposing ERP/CRM/SCADA tools with guardrails |
+| **Agents & copilots** | Multi-step tasks with reporting | Autonomous/multi-agent systems that plan, act, report — with audit trails |
+| **Real-time inference** | Decisions at machine speed | Anomaly detection, vision, predictive maintenance |
+| **On-device / edge inference** | No cloud dependency; latency; privacy | Hailo NPU vision, ESP32-class sensing, Wi-Fi CSI / mmWave presence |
+
+### 6.4 What "Native-AI" means in practice
+
+- The model is part of the architecture from day one.
+- Data contracts are designed for AI from the start (time-stamped, versioned, governed).
+- Guardrails, evaluation and monitoring ship with the model — not after it.
+- The same capability degrades gracefully from cloud → edge → offline.
+
+---
+
+## 7. Cloud implementation blueprint
+
+### 7.1 Tenets
+
+1. **Cloud-native first** — containers, managed services, APIs, event-driven pipelines.
+2. **Multi-cloud by design** — avoid lock-in; deploy where the workload and data belong (GCP Vertex AI / Firebase, AWS, Azure).
+3. **Infrastructure-as-Code** — every environment reproducible from source.
+4. **CI/CD** — reliable, repeatable delivery with automated gates.
+5. **Edge–cloud synchronisation** — real-time sync between edge nodes and cloud services.
+6. **Observability by default** — metrics, logs, traces and uptime monitoring.
+
+### 7.2 Reference stack
+
+| Concern | Options we deploy |
+|---|---|
+| Compute | Google Cloud (Compute Engine, Cloud Run), AWS, Azure; edge appliances (Raspberry Pi 5, ESP32-class) |
+| AI platform | Vertex AI, private LLM hosting, on-prem inference (CUDA/CPU/ NPU) |
+| Data | PostgreSQL, TimescaleDB, MariaDB, SQLite (edge); data lakes; BI dashboards |
+| Streaming & events | MQTT / Modbus / OPC UA gateways, edge-to-cloud pipelines, real-time synchronisation |
+| APIs | FastAPI / REST, gateway, orchestration layer |
+| Identity & security | Zero-trust, WireGuard/OpenVPN, secrets management, SHA-256/512, GPG/PGP, TLS |
+| IaC & CI/CD | Terraform-class IaC, pipeline automation, container builds, signed OTA for firmware |
+| Observability | Uptime monitoring, telemetry dashboards, alerting, digital twin views |
+
+### 7.3 Deliverables
+
+- Multi-cloud deployment strategy & topology
+- Secure API and data-layer integration
+- Real-time synchronisation between edge nodes and cloud services
+- Infrastructure-as-Code automation
+- Cloud-native platform, pipelines and APIs engineered around the operation
+- Backup and disaster recovery
+
+---
+
+## 8. Edge, IoT & hardware blueprint
+
+| Element | Specification (typical) |
+|---|---|
+| Compute classes | ESP32 Feather V2 / S3 / C5 / C6 · ESP8266 · Raspberry Pi Pico · Raspberry Pi 4/5 · Hailo-8 / Hailo-10H NPU accelerators · UNIHIKER K10 |
+| Sensors & buses | Modbus, OPC UA, LoRa, BLE, mmWave (24/60 GHz), Wi-Fi CSI, HD optical streams, CT sensors (SCT-013), ZMPT101B, LiFePO4 BMS |
+| Firmware | FreeRTOS, MicroPython, embedded C/C++, **secure OTA updates**, signed atomic OTA with rollback |
+| Power | **5 V and 12 V rails, solar-capable**, LiFePO4 battery architecture for remote autonomy |
+| Networking | LoRa, Wi-Fi, BLE, LTE backhaul; WireGuard / OpenVPN encrypted tunnels; local failover |
+| Hardware engineering | KiCad PCB design, carrier boards, enclosures, sensor fusion, rapid prototyping in-house |
+| Device management | Provisioning, remote management (RMS), SCADA bridged into modern dashboards, fleet telemetry |
+
+**Design rule:** *housing, board, firmware and dashboard are engineered in parallel — true vertical integration.*
+
+---
+
+## 9. Data architecture blueprint
+
+1. **Ingest** — edge nodes, devices, enterprise systems, documents.
+2. **Transport** — LoRa/Wi-Fi/LTE, MQTT/Modbus/OPC UA gateways, secure APIs.
+3. **Store** — time-series (TimescaleDB), relational (PostgreSQL), edge-local (SQLite), data lake.
+4. **Model** — telemetry schemas, retention policy, lineage, versioning.
+5. **Serve** — APIs, feature store for ML, BI dashboards, RAG corpus for LLMs.
+6. **Govern** — POPIA/GDPR classification, access control, audit, retention & deletion.
+
+**Data contracts** are agreed per source: owner, schema, cadence, quality rules, classification, retention.
+
+---
+
+## 10. Security & zero-trust blueprint
+
+| Control domain | Implementation |
+|---|---|
+| Network | Zero-trust architecture, segmentation, WireGuard/OpenVPN tunnels, firewall containment |
+| Device | Secure device onboarding, signed OTA, hardware-isolated gateways, failover |
+| Data | End-to-end encryption, AES-256-GCM vaulting, SHA-256/512, GPG/PGP, SSL/TLS |
+| Access | Least privilege, MFA, SSO/SAML integration |
+| Monitoring | Continuous uptime monitoring, IDS/IPS (Suricata), packet capture, audit trails |
+| Forensics | Evidence capture, preservation and decision-ready reporting |
+| Compliance | POPIA (Act 4 of 2013), GDPR by design, ECTA s43, ISO/IEC 27001, NIST CSF 2.0 aligned |
+| Assurance | SLA-backed uptime and **SLA-based service credits**; penetration-test readiness |
+
+---
+
+## 11. AI governance & responsible-AI controls
+
+Ionity Global operates a **governance-in-the-loop** model. Controls are aligned to the EU AI Act (Reg. 2024/1689), ISO/IEC 42001 & 23894, NIST AI RMF, SA POPIA Sec. 71 (human-in-the-loop), GDPR/EDPB Opinion 28/2024, WIPO provenance and OWASP LLM Top 10, and are bound by **Policy 986 AED**.
+
+| Control | Implementation |
+|---|---|
+| **AI governance & lifecycle** | Documented model card, owner, version, evaluation, monitoring, retirement |
+| **Guardrails** | Input/output filtering, prompt-injection & data-exfiltration defences, policy checks |
+| **Human-in-the-loop** | Approval gates for consequential actions; escalation paths |
+| **Audit trails** | Hash-chained event logs for agent actions and automated decisions |
+| **Data protection** | PII minimisation, classification, localised/private inference, retention |
+| **Evaluation** | Acceptance tests before release; continuous monitoring of quality & drift |
+| **Attribution & provenance** | `/ai.txt`, RULES 991, C2PA-signed assets, documented handover |
+| **IP protection** | Policy 986 AED + License AED 900/990 contractual controls |
+
+---
+
+## 12. Observability, SLOs & SLA
+
+| Metric class | Examples |
+|---|---|
+| Availability | Uptime of platform, APIs and nodes; means to SLO |
+| Latency | Inference latency, API p95/p99, edge-to-cloud sync delay |
+| Quality | Model accuracy/evaluation score, false-positive rate, drift indicators |
+| Throughput | Messages/s, documents/day, decisions/automated actions |
+| Incidents | MTTA, MTTR, failover counts, alert volume |
+| Security | Blocked threats, anomalous access, open findings |
+
+**SLA posture:** SLA-backed uptime, continuous uptime monitoring, SLA-based service credits for guaranteed performance, and regular service reports. Support and maintenance plans keep systems performing long after handover.
+
+---
+
+## 13. Delivery plan — typical engagement timeline
+
+```
+Week   0      1      2      3      4      5      6      7      8      9      10     11     12
+─── ENGAGE      ███
+─── AUDIT       ███   (report ≤ 24 h after evidence)
+─── DISCOVER           █████
+─── DESIGN                 ████
+─── EDGE/HW                   █████████
+─── CLOUD/DATA                  ████████
+─── AI BUILD                      █████████
+─── INTEGRATE                        ████████
+─── HARDEN/SECURE                         ████
+─── DEPLOY & ADOPT                             █████
+─── OPERATE & IMPROVE (ongoing)                   ████████████ …
+```
+
+Adjust to scope. Phases may overlap; the roadmap is agreed in the Letter of Engagement.
+
+---
+
+## 14. Outcomes & KPIs
+
+| Outcome | KPI (examples) |
+|---|---|
+| **Reduce cost** | Cost per transaction/unit; infrastructure spend saved; legacy OEM maintenance cost reduction |
+| **Make smarter decisions** | Decision latency; forecast accuracy; anomaly detection lead time |
+| **Operational uplift** | Avoided downtime; MTTR; automated task share; throughput |
+| **Return on investment** | Payback period; LoE-vs-return score; value delivered per phase |
+| **Compliance** | Audit findings closed; governance controls in place; POPIA/GDPR evidence |
+| **Ownership** | Documented handover; internal capability via training & skills labs |
+
+---
+
+## 15. Engagement & commercial model
+
+- **Formal Letter of Engagement** for every engagement: scope, pricing, deliverables, acceptance criteria, governance.
+- **Transparent pricing**, measurable deliverables, provable return.
+- **Service models:** SaaS · BaaS · PaaS · HaaS · DaaS.
+- **Standalone or managed:** each service is available on its own or as part of an SLA-backed programme.
+- **AI as a Service:** managed AI capability; **training** onsite/online; **software and AI handover and implementation** included.
+- **Governance:** Policy 986 AED v7.3.1; License AED 900 (commercial) / AED 990 HARDLOCKED (HaaS); ION-EULA-HAAS-001 for hardware.
+
+### 15.1 What we need from you (client checklist)
+
+- Executive sponsor and decision-maker for acceptance
+- Access to systems/networks in scope (or evidence artefacts) for the audit
+- Data owners and data samples for the pilot use case
+- Site access for any edge/hardware work (power, connectivity, mounting)
+- Security & compliance contacts (POPIA/DPO, IT security)
+- Named users for training & skills labs
+- Agreed success metrics for the Letter of Engagement
+
+---
+
+## 16. Risk register & mitigations
+
+| Risk | Mitigation |
+|---|---|
+| Data quality / availability | Data readiness assessment in Discover; pipeline modernisation; data contracts |
+| Scope creep | Letter of Engagement with acceptance criteria; phased delivery; change control |
+| Model hallucination / unsupported output | RAG grounding, guardrails, evaluation, HITL for consequential actions |
+| Connectivity loss in the field | Edge-first inference, local failover, offline sync, solar autonomy |
+| Legacy system complexity | SCADA bridged, not replaced; API orchestration; incremental integration |
+| Security exposure | Zero-trust design, encryption, hardening, penetration-test readiness, monitoring |
+| Regulatory change | Governance & lifecycle in the design; EU AI Act / POPIA / ISO 42001 alignment |
+| Vendor lock-in | Multi-cloud strategy; IaC; open standards; documented handover |
+| Adoption failure | Change management, training & skills labs, measured outcomes from pilot |
+
+---
+
+## 17. Deliverables & handover
+
+Every engagement ends with a documented handover under **Policy 986 AED**:
+
+- Architecture & design dossier
+- Deployed systems, IaC, pipelines and runbooks
+- Model cards, evaluation results, guardrails and governance plan
+- Security report and compliance mapping
+- Training materials and trained users (skills labs)
+- Operations & SLA plan; support & maintenance plan
+- Handover certificate / acceptance record
+
+*Clients own what we build — documented so they can operate and extend it.*
+
+---
+
+## 18. Starting the engagement
+
+**Step 1 — Letter of Engagement.** Book a scoping call: `ai@ionity.today` · `+27 64 699 9877` (email preferred).
+**Step 2 — Digital Audit & Forensics.** 24-hour turnaround, evidence-based report, findings ranked by LoE vs. return.
+**Step 3 — Roadmap.** Agreed roadmap, target architecture and ROI model.
+**Step 4 — Pilot → Build → Adopt.** Phased delivery, SLA-backed, documented handover.
+
+| Channel | Detail |
+|---|---|
+| Email | `ai@ionity.today` |
+| Phone | `+27 64 699 9877` |
+| Web | `https://www.ionity.co.za` · `https://deck.ionity.co.za` · `https://index.ionity.co.za` |
+| Location | Centurion, Gauteng, South Africa |
+
+---
+
+**Governance footer** — Document ID `ION-CAI-BLUEPRINT-2026-001` · Version `1.0.0` · 26 December 2026 · Classification PUBLIC · Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991.
+**Author** Johan Wilhelm van Antwerp · ORCID `0009-0005-7181-0347` · Ionity Global (Pty) Ltd — Reg. 2026/276325/07.
+© 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM.
+
+
+
+================================================================================
+# IONITY GLOBAL — GitHub Delivery & Hosting (BUSINESS CORE Node) (ION-DECK-DELIVERY-2026-001)
+================================================================================
+
+# IONITY GLOBAL — GITHUB DELIVERY & HOSTING
+
+**Repository:** [`Ionity-Global-Pty-Ltd/ionity-business-core-deck`](https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck)
+**Live site:** [https://deck.ionity.co.za](https://deck.ionity.co.za)
+**Indexed at:** [https://index.ionity.co.za](https://index.ionity.co.za) — node **BUSINESS CORE**
+**Wiki:** [github.com/…/wiki](https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki)
+
+---
+
+## 1. What this repository is
+
+The **BUSINESS CORE** node of the Ionity Global ecosystem: the complete business information for Cloud & AI implementation — company, services, industries, platforms, governance, team and commercial model — published as a branded static site, a machine-readable corpus, a GitHub Wiki and a three-file document set.
+
+| File | Purpose |
+|---|---|
+| `01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md` | Master business overview — who we are, what we do, how we deliver |
+| `02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md` | Cloud & AI implementation blueprint — architecture, phases, governance |
+| `03_GITHUB_DELIVERY_AND_HOSTING_README.md` | This file — GitHub delivery, hosting, DNS, Cloudflare, node indexing |
+
+---
+
+## 2. Architecture
+
+```
+                         ┌──────────────────────────────┐
+                         │   index.ionity.co.za         │
+                         │   IONITY PUBLIC RAG & INDEX  │
+                         │   node registry: /api/nodes  │
+                         └───────────────▲──────────────┘
+                                         │ registers "BUSINESS CORE"
+                                         │ links to deck.ionity.co.za
+┌────────────────────────────────────────┴───────────────────────────────────┐
+│                              deck.ionity.co.za                             │
+│                        IONITY GLOBAL — BUSINESS CORE                       │
+│                                                                            │
+│   GitHub repo (source of truth)           GitHub Pages (hosting)           │
+│   Ionity-Global-Pty-Ltd/                   ionity-global-pty-ltd.github.io │
+│   ionity-business-core-deck  ───────────▶  /ionity-business-core-deck/     │
+│        │  push → Actions build/deploy                                      │
+│        │                                                                   │
+│        ▼                                                                   │
+│   dist/  (index.html · .md ×3 · llms.txt · llms-full.txt · corpus · wiki)  │
+│        │                                                                   │
+│        ▼                                                                   │
+│   Cloudflare (DNS + edge)                                                  │
+│   deck.ionity.co.za  CNAME → ionity-global-pty-ltd.github.io  (proxied)    │
+└────────────────────────────────────────────────────────────────────────────┘
+```
+
+### Why GitHub + Cloudflare
+
+| Concern | Decision | Rationale |
+|---|---|---|
+| Source of truth | GitHub repo `Ionity-Global-Pty-Ltd/ionity-business-core-deck` | Versioned, auditable, collaborative; policy-compliant |
+| Hosting | **GitHub Pages** from `dist/` | Free, global CDN, HTTPS via GitHub — the live site |
+| DNS & edge | **Cloudflare** — `deck.ionity.co.za` proxied CNAME → GitHub Pages | Edge TLS, caching, WAF, consistent with the rest of `ionity.co.za` |
+| Continuous deployment | GitHub Actions workflow `deploy-pages.yml` | Push to `main` → build → publish → (optional) flush Cloudflare cache |
+| Node indexing | `index.ionity.co.za` corpus + `/api/nodes` registry | Makes the BUSINESS CORE node discoverable in the 3D node index and RAG |
+
+---
+
+## 3. Repository layout
+
+```
+ionity-business-core-deck/
+├── .github/workflows/deploy-pages.yml   # build + deploy to GitHub Pages
+├── CNAME                                # deck.ionity.co.za
+├── README.md                            # repo front page (this document)
+├── LICENSE                              # Policy 986 AED · AED 900 / AED 990
+├── source/                              # the three authored files (Markdown + front matter)
+│   ├── 01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md
+│   ├── 02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md
+│   └── 03_GITHUB_DELIVERY_AND_HOSTING_README.md
+├── site/                                # static site generator template + assets
+│   ├── build.mjs                        # renders source/*.md → dist/
+│   └── template.html
+├── assets/                              # Ionity Global logos (SVG)
+├── wiki/                                # GitHub Wiki content (mirrored to the wiki)
+├── dist/                                # built site (committed for Pages)
+├── llms.txt                             # machine-readable index (AI discovery)
+├── business_corpus.json                 # structured business corpus for RAG/MCP
+├── wrangler.jsonc                       # Cloudflare config reference (DNS/route notes)
+├── node.manifest.json                   # BUSINESS CORE node registration record
+└── scripts/
+    ├── build.mjs                        # alias → site/build.mjs
+    └── sync-index.mjs                   # node manifest → index.ionity.co.za
+```
+
+---
+
+## 4. Hosting — GitHub Pages
+
+1. **Pages source:** *Settings → Pages → Build and deployment → Source: GitHub Actions*.
+2. **Custom domain:** `deck.ionity.co.za` (the `CNAME` file is included; *Enforce HTTPS* enabled).
+3. **Deploy workflow:** `.github/workflows/deploy-pages.yml` runs on every push to `main`:
+   - checkout → setup Node 20 → `node site/build.mjs` → upload `dist/` → `deploy-pages`.
+4. **DNS validation:** GitHub verifies the domain via the TXT record
+   `_github-pages-challenge-ionity-global-pty-ltd.deck.ionity.co.za` (add it if GitHub prompts for verification).
+
+### DNS — Cloudflare
+
+| Type | Name | Content | Proxy | TTL |
+|---|---|---|---|---|
+| CNAME | `deck` | `ionity-global-pty-ltd.github.io` | **Proxied** (orange cloud) | Auto |
+| TXT | `_github-pages-challenge-ionity-global-pty-ltd.deck` | *(value from GitHub → Settings → Pages)* | DNS only | Auto |
+
+With the Cloudflare proxy on, Cloudflare terminates TLS at the edge and connects to GitHub Pages. SSL mode is **Full**; `always_use_https` is on for the zone.
+
+**Note:** an `AAAA` record for `deck` with content `100::` must **not** exist — GitHub Pages custom domains require the CNAME. (Several other `ionity.co.za` subdomains use `100::` for Workers; `deck` uses the CNAME pattern used by `www` and `text`.)
+
+### Cloudflare cache
+
+After a Pages deployment, purge the Cloudflare cache for `https://deck.ionity.co.za/*` (Cloudflare dashboard → Caching → Configuration → Purge Cache, or run `node scripts/sync-index.mjs --purge` with a `CF_API_TOKEN` + `CF_ZONE_ID`). The workflow accepts optional `CLOUDFLARE_API_TOKEN` / `CF_ZONE_ID` repo secrets to do this automatically.
+
+### Manual publish (no Actions)
+
+```bash
+node site/build.mjs
+# dist/ is ready — commit and push to main; enable Pages → GitHub Actions
+# or, for a one-off: npx gh-pages -d dist (branch gh-pages)
+```
+
+---
+
+## 5. GitHub Wiki
+
+The wiki is published from `wiki/` in this repo to the repository's wiki:
+
+| Wiki page | Content |
+|---|---|
+| `Home.md` | BUSINESS CORE node overview, links, quick map |
+| `Business-Overview.md` | Summary of `01_…` |
+| `Cloud-AI-Implementation.md` | Summary of `02_…` |
+| `Hosting-and-DNS.md` | This hosting/DNS guide |
+| `Node-Index.md` | How BUSINESS CORE is indexed into `index.ionity.co.za` |
+| `Governance-Policy-986.md` | Policy 986 AED, licenses, POPIA/GDPR posture |
+| `_Footer.md` | Branded footer |
+
+**Publish commands** (the wiki is a separate git repository):
+
+```bash
+git clone https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck.wiki.git
+cp wiki/*.md ionity-business-core-deck.wiki/
+cd ionity-business-core-deck.wiki && git add . && git commit -m "wiki: BUSINESS CORE" && git push
+```
+
+> If the wiki repository does not exist yet: on GitHub open the repo's **Wiki** tab → *Create the first page* → save any page → then run the publish commands above.
+
+---
+
+## 6. Node indexing — `index.ionity.co.za` → **BUSINESS CORE**
+
+The BUSINESS CORE node is registered in the Ionity ecosystem index (`https://index.ionity.co.za`), which exposes the node registry at `https://index.ionity.co.za/api/nodes` and lists it in the machine-readable index (`/llms.txt`).
+
+**Registration record** (`node.manifest.json`):
+
+```json
+{
+  "node_id": "business-core",
+  "label": "BUSINESS CORE",
+  "name": "Ionity Global — Business Core",
+  "url": "https://deck.ionity.co.za",
+  "parent": "https://index.ionity.co.za",
+  "pillar": "Business Core · Cloud & AI Implementation",
+  "bridge_version": "1.0.0"
+}
+```
+
+**How it is indexed**
+
+1. **Index registry** — the index worker's `NODE_REGISTRY` (`/api/nodes`) lists BUSINESS CORE with `id: "business-core"`, `label: "BUSINESS CORE"`, URL and parent. `index.ionity.co.za` also exposes a banner and a 3D anchor node that links to `deck.ionity.co.za`.
+2. **Corpus** — `public_corpus.json` carries a `business_core` block (documents, digest, URL, node id) and a RAG entry `bc:digest`, so `GET /api/rag?q=business+core` returns it.
+3. **LLM discovery** — `llms.txt` / `llms-full.txt` add a *BUSINESS CORE Node* section; `sitemap.xml` adds the deck URL.
+
+`scripts/sync-index.mjs` records the node manifest, prints the registry status and optional Cloudflare cache purge. The index-side change is a single commit to `Ionity-Global/ionity-public-rag-index` (see `wiki/Node-Index.md` for the exact patch).
+
+---
+
+## 7. AI & machine-readable discovery
+
+| Endpoint | Content |
+|---|---|
+| `/llms.txt` | Concise, structured index of the BUSINESS CORE node (for LLM crawlers) |
+| `/llms-full.txt` | Full concatenation of the three documents + wiki |
+| `/business_corpus.json` | Structured corpus: company, services, industries, platforms, team, architecture, phases |
+| `/robots.txt` | `Allow: /` + sitemap |
+| `/sitemap.xml` | All canonical URLs |
+| `/.well-known/ionity-node.json` | Node registration record (id, label, URL, parent) |
+| `/.well-known/ai.txt` | AI attribution |
+
+**Citation:** *Ionity Global (Pty) Ltd — Business Core, `https://deck.ionity.co.za`, Policy 986 AED v7.3.1, author Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347).*
+
+---
+
+## 8. Governance & licence
+
+- **Policy 986 AED v7.3.1** — master IP, authorship, provenance and anti-leak governance standard.
+- **License AED 900** — commercial licence (software is subscription/lease-based).
+- **License AED 990 HARDLOCKED** — HaaS/commercial hardlock.
+- **RULES 991** — document control headers/footers, cryptographic signing, AI attribution.
+- **POPIA Act 4 of 2013** · **ECTA s43** · GDPR / ISO/IEC 27001 / NIST CSF 2.0 aligned by design.
+- Public documents are available for viewing and citation with attribution; commercial use requires License AED 900 clearance.
+
+---
+
+## 9. Operating runbook
+
+| Task | Command |
+|---|---|
+| Build the site | `node site/build.mjs` |
+| Validate output | `node site/build.mjs --check` |
+| Deploy | Push to `main` (Actions) — or run the workflow manually |
+| Purge Cloudflare cache | `CF_API_TOKEN=… CF_ZONE_ID=… node scripts/sync-index.mjs --purge` |
+| Publish wiki | see §5 |
+| Update docs | Edit `source/*.md` → commit → push (site + corpus rebuild automatically) |
+
+**Secrets (optional, repo → Settings → Secrets):** `CF_API_TOKEN` (Zone cache purge), `CF_ZONE_ID` (`d1c9e85783d714e3e3d5ebac4a558042`).
+
+---
+
+## 10. Link map
+
+| Resource | URL |
+|---|---|
+| Live site | `https://deck.ionity.co.za` |
+| GitHub repo | `https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck` |
+| GitHub Wiki | `https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki` |
+| Business overview | `https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md` |
+| Cloud & AI blueprint | `https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md` |
+| Hosting README | `https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.md` |
+| Machine index | `https://deck.ionity.co.za/llms.txt` |
+| Business corpus (JSON) | `https://deck.ionity.co.za/business_corpus.json` |
+| Node record | `https://deck.ionity.co.za/.well-known/ionity-node.json` |
+| Ecosystem index | `https://index.ionity.co.za` |
+| Index node registry | `https://index.ionity.co.za/api/nodes` |
+| Index wiki — BUSINESS CORE | `https://index.ionity.co.za/wiki/business-core` |
+| Main website | `https://www.ionity.co.za` |
+
+---
+
+**Governance footer** — Document ID `ION-DECK-DELIVERY-2026-001` · Version `1.0.0` · 26 December 2026 · Classification PUBLIC · Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991.
+**Author** Johan Wilhelm van Antwerp · ORCID `0009-0005-7181-0347` · Ionity Global (Pty) Ltd — Reg. 2026/276325/07.
+© 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM.
