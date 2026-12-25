@@ -4,9 +4,9 @@
 > Organisation: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) · Centurion, Gauteng, South Africa · ai@ionity.today · +27 64 699 9877
 
 ## Documents
-- [IONITY GLOBAL — Business Overview 2026](https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md) — ION-BIZ-CORE-2026-001 · v1.0.0 · 2026-12-26
-- [IONITY GLOBAL — Cloud & AI Implementation Blueprint 2026](https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md) — ION-CAI-BLUEPRINT-2026-001 · v1.0.0 · 2026-12-26
-- [IONITY GLOBAL — GitHub Delivery & Hosting (BUSINESS CORE Node)](https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.md) — ION-DECK-DELIVERY-2026-001 · v1.0.0 · 2026-12-26
+- [IONITY GLOBAL — Business Overview 2026](https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md) — PDF: https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.pdf · Word: https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.docx — ION-BIZ-CORE-2026-001 · v1.0.0 · 2026-12-26
+- [IONITY GLOBAL — Cloud & AI Implementation Blueprint 2026](https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md) — PDF: https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.pdf · Word: https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.docx — ION-CAI-BLUEPRINT-2026-001 · v1.0.0 · 2026-12-26
+- [IONITY GLOBAL — GitHub Delivery & Hosting (BUSINESS CORE Node)](https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.md) — PDF: https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.pdf · Word: https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.docx — ION-DECK-DELIVERY-2026-001 · v1.0.0 · 2026-12-26
 
 ## Machine-readable
 - https://deck.ionity.co.za/llms.txt

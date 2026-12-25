@@ -173,7 +173,7 @@ function buildCorpus(docs) {
 function buildLlmsTxt(docs) {
   let out = `# Ionity Global — BUSINESS CORE (node)\n> ${NODE_DOMAIN} · indexed in ${INDEX_DOMAIN} as node "BUSINESS CORE"\n> Governance: Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991 · Author: Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347)\n> Organisation: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) · Centurion, Gauteng, South Africa · ai@ionity.today · +27 64 699 9877\n\n`;
   out += `## Documents\n`;
-  for (const d of docs) out += `- [${d.meta.title}](${NODE_DOMAIN}/${d.file}) — ${d.meta.document_id} · v${d.meta.version} · ${d.meta.published}\n`;
+  for (const d of docs) out += `- [${d.meta.title}](${NODE_DOMAIN}/${d.file}) — PDF: ${NODE_DOMAIN}/${d.file.replace(/\.md$/, ".pdf")} · Word: ${NODE_DOMAIN}/${d.file.replace(/\.md$/, ".docx")} — ${d.meta.document_id} · v${d.meta.version} · ${d.meta.published}\n`;
   out += `\n## Machine-readable\n- ${NODE_DOMAIN}/llms.txt\n- ${NODE_DOMAIN}/llms-full.txt\n- ${NODE_DOMAIN}/business_corpus.json\n- ${NODE_DOMAIN}/.well-known/ionity-node.json\n- ${NODE_DOMAIN}/sitemap.xml\n- ${INDEX_DOMAIN}/api/nodes (node registry)\n- ${INDEX_DOMAIN}/api/rag?q=business+core\n- ${INDEX_DOMAIN}/wiki/business-core\n\n## Source\n- ${REPO_URL}\n- ${REPO_URL}/wiki\n\n## Headings\n`;
   for (const d of docs) {
     out += `\n### ${d.meta.title}\n`;
@@ -227,7 +227,8 @@ const lastmod = "2026-12-26";
 const urls = ["/", ...DOCS.map((d) => `/${d.file}`), "/llms.txt", "/llms-full.txt", "/business_corpus.json", "/.well-known/ionity-node.json", "/wiki/"];
 fs.writeFileSync(path.join(DIST, "sitemap.xml"),
 `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-urls.map((u) => `  <url><loc>${NODE_DOMAIN}${u}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n") + `\n</urlset>\n`);
+urls.map((u) => `  <url><loc>${NODE_DOMAIN}${u}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n") +
+  "\n" + DOCS.map((d) => `  <url><loc>${NODE_DOMAIN}/${d.file.replace(/\.md$/, ".pdf")}</loc><lastmod>${lastmod}</lastmod></url>\n  <url><loc>${NODE_DOMAIN}/${d.file.replace(/\.md$/, ".docx")}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n") + `\n</urlset>\n`);
 
 /* ----------------------------------------------------------------- wiki */
 const wikiSrc = path.join(ROOT, "wiki");
@@ -251,8 +252,19 @@ for (const metaFile of ["README.md", "LICENSE", "node.manifest.json", "wrangler.
   if (fs.existsSync(p)) fs.copyFileSync(p, path.join(DIST, metaFile));
 }
 
+/* ------------------------------------------- PDF + Word documents → dist */
+const docsDir = path.join(ROOT, "docs");
+if (fs.existsSync(docsDir)) {
+  let n = 0;
+  for (const f of fs.readdirSync(docsDir)) {
+    if (/\.(pdf|docx)$/i.test(f)) { fs.copyFileSync(path.join(docsDir, f), path.join(DIST, f)); n++; }
+  }
+  console.log(`[build] ${n} PDF/DOCX documents copied from docs/`);
+}
+
 /* --------------------------------------------------------------- check */
-const need = ["index.html", "CNAME", "llms.txt", "llms-full.txt", "business_corpus.json", "sitemap.xml", "robots.txt", ".well-known/ionity-node.json", ...DOCS.map((d) => d.file)];
+const need = ["index.html", "CNAME", "llms.txt", "llms-full.txt", "business_corpus.json", "sitemap.xml", "robots.txt", ".well-known/ionity-node.json", ...DOCS.map((d) => d.file),
+  ...DOCS.map((d) => d.file.replace(/\.md$/, ".pdf")), ...DOCS.map((d) => d.file.replace(/\.md$/, ".docx"))];
 const missing = need.filter((f) => !fs.existsSync(path.join(DIST, f)));
 const placeholderLeft = /\{\{DOC\d\}\}/.test(fs.readFileSync(path.join(DIST, "index.html"), "utf8"));
 console.log(`[build] ${docs.length} documents → ${DIST}`);
